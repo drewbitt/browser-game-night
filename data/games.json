@@ -609,7 +609,8 @@
    "notes": "~1,470 licensed games; Premium unlocks some tables",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-28",
+   "login": true
   },
   {
    "name": "Yucata",
@@ -622,7 +623,8 @@
    "notes": "Free, turn-based, licensed",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-28",
+   "login": true
   },
   {
    "name": "Mattle",
@@ -674,7 +676,8 @@
    "notes": "German portal, huge catalogue",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-28",
+   "login": true
   },
   {
    "name": "PlayOK",
@@ -752,7 +755,8 @@
    "notes": "Official Dominion",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-28",
+   "login": true
   },
   {
    "name": "Terra Mystica",
@@ -1064,7 +1068,8 @@
    "notes": "2,500 titles; account required, free tier limits tables",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-28",
+   "login": true
   },
   {
    "name": "Gem Merchant",
@@ -1088,6 +1093,90 @@
    "cost": "free",
    "provenance": "clone",
    "notes": "Wordle race and other room-code word games",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Casual Arena",
+   "url": "https://www.casualarena.com/",
+   "category": "board",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Pool, cards, boards; account needed",
+   "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Playboard.gg",
+   "url": "https://playboard.gg/en",
+   "category": "board",
+   "players": "2–4",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Room code board games, guest play allowed",
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Taboo Party",
+   "url": "https://tabooparty.online/",
+   "category": "word",
+   "players": "4+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Taboo, room code, guest play",
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Undercover Word",
+   "url": "https://undercoverword.com/",
+   "category": "deduction",
+   "players": "4–10",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Undercover / Who's the Spy, guest play",
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Herd Games",
+   "url": "https://herdgamesonline.com/",
+   "category": "party",
+   "players": "2–20",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Match the Herd, trivia; account needed",
+   "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "GameSocial",
+   "url": "https://gamesocial.io/",
+   "category": "party",
+   "players": "1–8",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Party games on phones; account needed",
+   "login": true,
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-28"

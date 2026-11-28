@@ -35,6 +35,8 @@ def main() -> None:
         for g in rows:
             name = f"[{g['name']}]({g['url']})" if g.get("status") != "dead" else g["name"]
             note = g["notes"] + (" · paid tier" if g["cost"] != "free" else "")
+            if g.get("login"):
+                note = "needs an account · " + note
             if g.get("status") not in (None, "ok"):
                 note = f"**down** · " + note
             out.append(f"| {name} | {g['players']} | {MODE.get(g['mode'], g['mode'])} | "

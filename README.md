@@ -1,6 +1,6 @@
 # Browser game night
 
-84 links, re-probed 2026-11-28.
+90 links, re-probed 2026-11-28.
 
 ## Word
 
@@ -19,6 +19,7 @@
 | [Scattergories Online](https://scattergoriesonline.net/) | varies | phones | clone | Share link; signup for extra categories |
 | [Serpentine](https://serpentinegame.com/) | 2+ | lobby | clone | Real-time Boggle racing |
 | [Taboo (word generator)](https://playtaboo.com/) | 2+ | 1 screen | clone | No rooms; screen-share the word |
+| [Taboo Party](https://tabooparty.online/) | 4+ | phones | clone | Taboo, room code, guest play |
 
 ## Drawing
 
@@ -52,6 +53,7 @@
 | [Sus Party](https://susparty.com/) | 3–20+ | phones | original | Among Us IRL with real-world tasks |
 | [Traitors](https://snakeout.tannerkrewson.com/) | 3–10 | phones | clone | Ex-Snakeout; Resistance-style, no elimination |
 | [Ultimafia](https://ultimafia.com/) | 4+ | lobby | original | Mafia variants |
+| [Undercover Word](https://undercoverword.com/) | 4–10 | phones | clone | Undercover / Who's the Spy, guest play |
 | [Wavelength Game](https://wavelengthgame.app/) | varies | phones | clone | Wavelength, no sign-up |
 | [werewolv.es](https://werewolv.es/) | 4+ | lobby | original | Real-time Werewolf |
 
@@ -68,7 +70,9 @@
 | [FunClubGroup](https://funclubgroup.com/) | varies | phones | original | Trivia, bingo, spin wheel, no signup |
 | [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games, 5-char code, AI solo mode |
 | [GameBuddies](https://gamebuddies.io/) | 2+ | phones | clone | Bingo, Letter Rush, Schooled!, WereBuddies |
+| [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games on phones; account needed |
 | [GamingCouch](https://gamingcouch.com/) | 1–8 | 1 screen | original | Phone-as-controller arcade |
+| [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, trivia; account needed |
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | TV + phones as controllers, 14 games |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
 | [PLAYROOM](https://playroom-game.com/en) | varies | phones | original | 9 games in English, 4-letter code, multilingual |
@@ -83,12 +87,14 @@
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [Board Gaming Hub](https://boardgaminghub.com/) | varies | 1 screen | original | 36 solo browser board/puzzle games |
+| [Casual Arena](https://www.casualarena.com/) | 2+ | phones | original | needs an account · Pool, cards, boards; account needed |
 | [Colonist](https://colonist.io/) | varies | phones | clone | Catan clone, fastest matchmaking |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
 | [Foony](https://foony.com/games/hearts) | 3–6 | phones | original | Hearts and other classic cards, no signup |
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yatzy, Categories, GeoGuess |
 | [Play Lounge](https://playlounge.live/) | 2+ | phones | original | Two-player board games, room code |
+| [Playboard.gg](https://playboard.gg/en) | 2–4 | phones | original | Room code board games, guest play allowed |
 | [PlayingCards.io](https://playingcards.io/) | 1–20 | phones | original | Room codes, custom tables · paid tier |
 | [Richup](https://richup.io/) | 2–8 | phones | clone | Monopoly clone |
 | [Set with Friends](https://setwithfriends.com/) | 2+ | phones | clone | Real-time Set |
@@ -101,20 +107,20 @@
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [18xx.games](https://18xx.games) | 2–12 | async | clone | 18xx rail games |
-| [Board Game Arena](https://boardgamearena.com/) | varies | phones | official | ~1,470 licensed games; Premium unlocks some tables · paid tier |
+| [Board Game Arena](https://boardgamearena.com/) | varies | phones | official | needs an account · ~1,470 licensed games; Premium unlocks some tables · paid tier |
 | [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Server-based board games |
-| [BrettspielWelt](http://www.brettspielwelt.de/Spiele/) | 2+ | lobby | official | German portal, huge catalogue |
-| [Dominion Online](https://dominion.games/) | 2–4 | phones | official | Official Dominion · paid tier |
+| [BrettspielWelt](http://www.brettspielwelt.de/Spiele/) | 2+ | lobby | official | needs an account · German portal, huge catalogue |
+| [Dominion Online](https://dominion.games/) | 2–4 | phones | official | needs an account · Official Dominion · paid tier |
 | [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | phones | original | Open-source board games |
 | [FunNode](https://www.funnode.com) | 2+ | lobby | original | Liar's dice, hearts, pool |
 | [Hanab Live](https://hanab.live) | 2–5 | phones | clone | Hanabi |
 | [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | clone | Innovation |
 | [Mattle](https://mattle.online/) | varies | phones | clone | Splendor, 6 nimmt!, Take 5 reimplementations + clock tool |
 | [PlayOK](https://www.playok.com/) | 2+ | lobby | original | Classic card/board games |
-| [Tabletopia](https://tabletopia.com/) | 2+ | phones | official | 2,500 titles; account required, free tier limits tables |
+| [Tabletopia](https://tabletopia.com/) | 2+ | phones | official | needs an account · 2,500 titles; account required, free tier limits tables |
 | [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | clone | Terra Mystica |
 | [VirtualTabletop.io](https://virtualtabletop.io/) | varies | phones | original | Browser game table, room codes |
-| [Yucata](https://www.yucata.de/en) | varies | async | official | Free, turn-based, licensed |
+| [Yucata](https://www.yucata.de/en) | varies | async | official | needs an account · Free, turn-based, licensed |
 
 Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; a weekly action commits the result.
 
