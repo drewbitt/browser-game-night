@@ -1,15 +1,17 @@
 # Browser game night
 
-94 games, 94 live, re-probed 2026-11-28.
+109 games, 109 live, re-probed 2026-11-28.
 
 ## Word
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [5 Second Rule](https://5second.app/) | 2+ | 1 screen | clone | Prompt generator |
+| [Boggle Wizard](https://bogglewizard.net/) | varies | phones | clone | Boggle 3x3 and 4x4; guest play, custom matches |
 | [Charades (generator)](https://charades.app/) | 2+ | 1 screen | original | Word generator, teams |
 | [Codenames (Horsepaste)](https://www.horsepaste.com/) | varies | phones | clone | Alt word lists |
 | [Codenames (official)](https://codenames.game/) | varies | phones | official | Czech Games Edition build; share room URL |
+| [eWord Challenge](https://www.ewordchallenge.net/) | varies | phones | clone | Boggle; guest play or invite friends to a private game |
 | [FateRound](https://fateround.com/games/wordle) | 2+ | phones | clone | Wordle race and other room-code word games |
 | [Fishbowl / Salad Bowl](https://fishbowl-game.com/) | 4+ | phones | original | Site states 4 minimum |
 | [Internet Scrabble Club](https://www.isc.ro/) | 2–4 | lobby | clone | Serious Scrabble, signup + invites |
@@ -18,6 +20,7 @@
 | [One Word](https://oneword.games/) | 3–7 | phones | clone | Just One, cleaner UI |
 | [Scattergories Online](https://scattergoriesonline.net/) | varies | phones | clone | Share link; signup for extra categories |
 | [Serpentine](https://serpentinegame.com/) | 2+ | lobby | clone | Real-time Boggle racing |
+| [StopotS](https://stopots.com/en/) | varies | phones | clone | Stop / Scattergories category race, rounds at a time |
 | [Taboo (word generator)](https://playtaboo.com/) | 2+ | 1 screen | clone | No rooms; screen-share the word |
 | [Taboo Party](https://tabooparty.online/) | 4+ | phones | clone | Taboo, room code, guest play |
 
@@ -64,6 +67,7 @@
 | [Blip Party](https://www.blipparty.com/) | 1–8 | phones | original | 61 games, 4-letter code, no account |
 | [Boardly](https://boardly.online/) | varies | phones | original | 12 games, share link, bots |
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | phones | clone | Unofficial table for the 2025 SdJ winner |
+| [Cards Against Formality](https://www.cardsagainstformality.io/) | varies | phones | clone | Unofficial CAH; make a room, share the link; 23 languages |
 | [Flip 7 (flip7cards)](https://flip7cards.com/) | 3–8 | phones | clone | Account required; solo capped at 5 games/hour, multiplayer free |
 | [Flip 7 (OnRender)](https://flip7-8s4c.onrender.com) | 3–8 | phones | clone | No login; ships 100-card deck (official 94) |
 | [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | 1 screen | clone | One device, 2–8, first to 200 |
@@ -71,13 +75,16 @@
 | [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games, 5-char code, AI solo mode |
 | [GameBuddies](https://gamebuddies.io/) | 2+ | phones | clone | Bingo, Letter Rush, Schooled!, WereBuddies |
 | [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games played on phones |
+| [GameWave](https://gamewave.fun/) | 2–10 | phones | clone | Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up |
 | [GamingCouch](https://gamingcouch.com/) | 1–8 | 1 screen | original | Phone-as-controller arcade |
 | [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, team trivia |
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | TV + phones as controllers, 14 games |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
+| [Out of Context](https://outofcontext.party/) | 2+ | phones | original | Jackbox- and Telestrations-style mini-game suite |
 | [PlayNinja](https://playninja.co/games) | varies | phones | original | Party games incl. No Thanks!; link only, no account |
 | [PLAYROOM](https://playroom-game.com/en) | varies | phones | original | 9 games in English, 4-letter code, multilingual |
 | [Rocketcrab](https://rocketcrab.com/) | 2+ | phones | original | Platform of phone party games, actively maintained |
+| [Scam With Your Friends](https://scam.gamefun.world/) | 1–4 | phones | clone | Co-op call-centre sim for up to four; voice chat built in |
 | [Slorp](https://slorp.net/) | 1–10 | phones | original | 11 games, no accounts |
 | [Table Party](https://tableparty.io/) | varies | phones | clone | 51 games incl. Art Fraud, Spectrum, Clover, Thorns (Skull), Secret Dictator, Word Bomb |
 | [Tavernly](https://tavernly.io/) | varies | phones | clone | 49 clone titles, rooms + bots |
@@ -87,6 +94,8 @@
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
+| [Azul Tiles](https://www.azultiles.com/) | 2–4 | lobby | clone | Azul; create a game or join the open-games list |
+| [Backgammon Galaxy](https://backgammongalaxy.com/) | 2 | lobby | original | Backgammon; live lobby and tournaments |
 | [Bloob.io](https://bloob.io/) | 2+ | phones | original | Yacht (Yahtzee), battleship, checkers, cribbage; invite links |
 | [Board Gaming Hub](https://boardgaminghub.com/) | varies | 1 screen | original | 36 solo browser board/puzzle games |
 | [BuddyBoardGames](https://buddyboardgames.com/) | varies | phones | original | ~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts, Cribbage; room links, no sign-in |
@@ -96,13 +105,19 @@
 | [Foony](https://foony.com/games/hearts) | 3–6 | phones | original | Hearts and other classic cards, no signup |
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yatzy, Categories, GeoGuess |
+| [Lichess](https://lichess.org/) | 2 | lobby | original | Chess; ad-free and open source, no paywalls |
+| [Mahjong4Friends](https://mahjong4friends.com/) | 4 | phones | original | American (NMJL) or Chinese mahjong; rooms or bots |
 | [PaperGames.io](https://papergames.io/en/) | 2+ | phones | original | Chess, checkers, battleship, connect 4, backgammon, reversi |
 | [Play Lounge](https://playlounge.live/) | 2+ | phones | original | Two-player board games, room code |
 | [Playboard.gg](https://playboard.gg/en) | 2–4 | phones | original | Room code board games, guest play allowed |
+| [PlayDrift Dominoes](https://dominoes.playdrift.com/) | varies | lobby | original | Dominoes with strangers: draw, block, all-fives |
+| [PlayHex](https://playhex.org/) | 2 | lobby | original | Hex; open source, play people or bots |
 | [PlayingCards.io](https://playingcards.io/) | 1–20 | phones | original | Room codes, custom tables · paid tier |
 | [Richup](https://richup.io/) | 2–8 | phones | clone | Monopoly clone |
 | [Set with Friends](https://setwithfriends.com/) | 2+ | phones | clone | Real-time Set |
 | [Simple Card Games](https://www.simplecardgames.com/) | 2–4 | phones | original | Spades, hearts, euchre, no sign-up |
+| [Swords and Ravens](https://swordsandravens.net/) | 3–6 | async | clone | needs an account · A Game of Thrones BG, 2nd ed plus all three expansions |
+| [Table Mahjong](https://tablemahjong.com/online-mahjong/) | 4 | phones | original | Hong Kong mahjong; private rooms, no account |
 | [Trickster Cards](https://www.trickstercards.com/) | 2–8 | phones | original | Euchre/Hearts/Spades/500 + video chat |
 | [Uno Freak](https://play.unofreak.com/) | 2–10 | phones | clone | UNO clone |
 
@@ -156,11 +171,13 @@ Nothing else from the 2026 lists is on Board Game Arena.
 
 | App | Players | Platform | Price | Notes |
 |---|---|---|---|---|
+| [Charades](https://apps.apple.com/us/app/charades-family-party-game/id1453837845) | 2+ | iOS | Free | One phone passed around, team scoring |
 | [Chwazi](https://play.google.com/store/apps/details?id=com.tendadigital.chwaziApp) | — | both | Free | Fingers on screen, picks who starts |
 | [Codenames](https://www.czechgames.com/games/codenames-app/) | 2–8+ | both | $4.99 | Official CGE app |
 | [Evil Apples](https://www.evilapples.com/) | 3+ | both | Free | Cards Against Humanity style, adult |
 | [Jackbox Party Essentials](https://www.netflix.com/games/82089527) | 3–8 | TV or browser | Netflix plan | Fibbage 4, Drawful 2, Quiplash 3; phones as controllers |
 | [MiniMix](https://minimix.games/) | varies | Android | Free | 12 party mini games, Android only |
+| [Plato](https://apps.apple.com/us/app/plato-fun-multiplayer-games/id1054747306) | varies | iOS, Android, web | Free | 50+ games: chess, ludo, cards, social deduction |
 | [Psych!](https://play.google.com/store/apps/details?id=com.wb.goog.ellen.psych) | 3–8 | both | Free | Bluffing trivia, Warner Bros |
 | [Spaceteam](https://sleepingbeastgames.com/projects/spaceteam/) | 2–4 | both | Free | Shout commands at each other, same wifi |
 | [Wavelength](https://www.wavelength.zone/) | 2–10+ | both | Free, packs $0.99–4.99 | Publisher's own app; 610 spectrum cards, no ads |

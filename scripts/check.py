@@ -17,7 +17,7 @@ import render  # noqa: E402
 CATS = {c for c, _ in render.CATS}
 MODES = set(render.MODE)
 PROVS = set(render.PROV)
-PLAYERS = re.compile(r"^(?:varies|\d+\+|\d+[–-]\d+\+?|—)$")
+PLAYERS = re.compile(r"^(?:varies|\d+|\d+\+|\d+[–-]\d+\+?|—)$")
 REQUIRED = ("name", "url", "category", "players", "mode", "cost", "provenance", "notes")
 errors = []
 
@@ -53,7 +53,7 @@ def main() -> int:
         if not str(g.get("notes", "")).strip():
             err(f"{n}: empty notes")
         if not PLAYERS.match(str(g.get("players", ""))):
-            err(f"{n}: players {g.get('players')!r} is not 'N–M', 'N+', 'varies' or '—'")
+            err(f"{n}: players {g.get('players')!r} is not 'N', 'N–M', 'N+', 'varies' or '—'")
         for field, cap in (("name", 44), ("players", 10), ("notes", 130)):
             v = str(g.get(field, ""))
             if len(v) > cap:
