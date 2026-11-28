@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""Trial-by-fire tests for the link classifier: a real local HTTP server, no mocks."""
+import json, sys, threading, time
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import verify  # noqa: E402
+
+PAGES = {
+    "/ok": (200, "<title>Game Night - play with friends</title>"),
+    "/gate": (200, "<title>Just a moment...</title>"),
+    "/casino": (200, "<title>Best Casino Bonus 2026</title>"),
+    "/sloth": (200, "<title>Sloth Party Game - play free</title>"),
+    "/de": (200, "<title>Was ist total bei sportwetten Verkauf</title>"),
+    "/hotstreak": (200, "<title>Hot Streak! A slot-car racing game</title>"),
+    "/empty": (200, ""),
+    "/404": (404, "<title>Not found</title>"),
+    "/410": (410, ""),
+    "/500": (500, ""),
+    "/429": (429, ""),
+    "/403": (403, ""),
+}
+
+
+class H(BaseHTTPRequestHandler):
+    def do_GET(self):
+        if self.path == "/redirect":
+            self.send_response(302); self.send_header("Location", "/ok"); self.end_headers(); return
+        if self.path == "/hang":
+            time.sleep(3); return
+        code, body = PAGES.get(self.path, (404, ""))
+        b = body.encode()
+        self.send_response(code); self.send_header("Content-Type", "text/html"); self.end_headers()
+        self.wfile.write(b)
+
+    def log_message(self, *a):
+        pass
+
+
+srv = ThreadingHTTPServer(("127.0.0.1", 0), H)
+port = srv.server_address[1]
+threading.Thread(target=srv.serve_forever, daemon=True).start()
+base = f"http://127.0.0.1:{port}"
+
+fails = 0
+
+
+def check(label, got, want):
+    global fails
+    if got != want:
+        fails += 1
+        print(f"FAIL {label}: got {got}, want {want}")
+    else:
+        print(f"  ok {label} = {got}")
+
+
+for path, want in [
+    ("/ok", "ok"), ("/gate", "flaky"), ("/casino", "hijack"), ("/sloth", "ok"), ("/de", "hijack"),
+    ("/hotstreak", "ok"), ("/empty", "ok"), ("/404", "dead"), ("/410", "dead"),
+    ("/500", "flaky"), ("/429", "flaky"), ("/403", "flaky"), ("/redirect", "ok"),
+]:
+    check(path, verify.probe(base + path, timeout=5)[0], want)
+
+check("/hang (timeout)", verify.probe(base + "/hang", timeout=1)[0], "flaky")
+
+srv2 = ThreadingHTTPServer(("127.0.0.1", 0), H)
+dead_port = srv2.server_address[1]
+srv2.server_close()
+check("connection refused", verify.probe(f"http://127.0.0.1:{dead_port}/", timeout=3)[0], "dead")
+check("bad domain", verify.probe("http://this-domain-should-not-exist-4823.invalid/", timeout=5)[0], "dead")
+
+# live regression: the two domains this repo documented as resold
+for host in ("https://www.boiteajeux.net/", "http://www.michaelschacht.net/"):
+    try:
+        got = verify.probe(host, timeout=15)[0]
+        check(f"live {host}", got, "hijack")
+    except Exception as e:
+        print(f"  skip {host}: {e}")
+
+# data invariants
+data = json.loads((Path(__file__).resolve().parent.parent / "data/games.json").read_text())
+cats = {c for c, _ in __import__("render").CATS}
+modes = set(__import__("render").MODE)
+provs = set(__import__("render").PROV)
+names = [g["name"] for g in data["games"]]
+urls = [g["url"].rstrip("/").lower() for g in data["games"]]
+
+for g in data["games"]:
+    if g["category"] not in cats:
+        fails += 1; print(f"FAIL unknown category {g['category']!r} on {g['name']} (row vanishes silently)")
+    if g["mode"] not in modes:
+        fails += 1; print(f"FAIL unknown mode {g['mode']!r} on {g['name']}")
+    if g["provenance"] not in provs:
+        fails += 1; print(f"FAIL unknown provenance {g['provenance']!r} on {g['name']}")
+    if not g["url"].startswith("https://") and "brettspielwelt" not in g["url"]:
+        fails += 1; print(f"FAIL not https: {g['name']} {g['url']}")
+    if not g.get("notes"):
+        fails += 1; print(f"FAIL empty notes: {g['name']}")
+    for field in ("players", "notes", "name"):
+        if "|" in str(g[field]):
+            fails += 1; print(f"FAIL pipe in {field} breaks the table: {g['name']}")
+
+dupes = {n for n in names if names.count(n) > 1}
+if dupes:
+    fails += 1; print(f"FAIL duplicate names: {dupes}")
+dupe_urls = {u for u in urls if urls.count(u) > 1}
+if dupe_urls:
+    fails += 1; print(f"FAIL duplicate urls: {dupe_urls}")
+
+print(f"\n{'FAILED ' + str(fails) if fails else 'all checks passed'}")
+sys.exit(1 if fails else 0)

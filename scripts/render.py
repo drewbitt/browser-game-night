@@ -19,12 +19,22 @@ MODE = {"room": "phones", "one-screen": "1 screen", "lobby": "lobby", "async": "
 PROV = {"official": "official", "clone": "clone", "original": "original"}
 
 
+def cell(v) -> str:
+    """Table cells must not contain pipes or newlines."""
+    return " ".join(str(v).split()).replace("|", "\\|")
+
+
 def main() -> None:
     data = json.loads(DATA.read_text())
-    games = data["games"]
-    checked = max((g.get("last_checked") or "") for g in games)
+    all_games = data["games"]
+    known = {c for c, _ in CATS}
+    games = [g for g in all_games if g["category"] in known]   # header must count what is drawn
+    checked = max([g["last_checked"] for g in games if g.get("last_checked")] or [""])
     ok = sum(1 for g in games if g.get("status") in (None, "ok", "flaky"))
 
+    unknown = sorted({g["category"] for g in all_games} - known)
+    if unknown:
+        print(f"warning: {len(unknown)} categor(ies) not rendered: {unknown}")
     out = ["# Browser game night", "", f"{ok} links, re-probed {checked}.", ""]
     for key, title in CATS:
         rows = [g for g in games if g["category"] == key]
@@ -39,8 +49,8 @@ def main() -> None:
                 note = "needs an account · " + note
             if g.get("status") in ("dead", "hijack"):
                 note = "**down** · " + note
-            out.append(f"| {name} | {g['players']} | {MODE.get(g['mode'], g['mode'])} | "
-                       f"{PROV.get(g['provenance'], g['provenance'])} | {note} |")
+            out.append(f"| {cell(name)} | {cell(g['players'])} | {cell(MODE.get(g['mode'], g['mode']))} | "
+                       f"{cell(PROV.get(g['provenance'], g['provenance']))} | {cell(note)} |")
         out.append("")
 
     out += ["Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; "
@@ -61,7 +71,8 @@ def main() -> None:
         out += ["## Spiel des Jahres 2026", "", "| Game | Award | Digital |", "|---|---|---|"]
         for s in sdj:
             where = f"[Board Game Arena]({s['where']})" if s["where"] else "not on Board Game Arena"
-            out.append(f"| {s['name']} | {s['award']} | {where} · {s['note']} |")
+            note = s["note"] + (" · **down**" if s.get("status") in ("dead", "hijack") else "")
+            out.append(f"| {cell(s['name'])} | {cell(s['award'])} | {cell(where)} · {cell(note)} |")
         out += ["", "Nothing else from the 2026 lists is on Board Game Arena.", ""]
 
     apps = data.get("apps") or []
@@ -69,8 +80,9 @@ def main() -> None:
         out += ["## Apps", "", "| App | Players | Platform | Price | Notes |", "|---|---|---|---|---|"]
         for a in sorted(apps, key=lambda x: (x.get("status") != "ok", x["name"].lower())):
             name = f"[{a['name']}]({a['url']})" if a.get("status") != "dead" else a["name"]
-            note = a["notes"] if a.get("status") in (None, "ok") else "**down** · " + a["notes"]
-            out.append(f"| {name} | {a['players']} | {a['platform']} | {a['price']} | {note} |")
+            note = a["notes"] if a.get("status") in (None, "ok", "flaky") else "**down** · " + a["notes"]
+            out.append(f"| {cell(name)} | {cell(a['players'])} | {cell(a['platform'])} | "
+                       f"{cell(a['price'])} | {cell(note)} |")
         out.append("")
 
     (ROOT / "README.md").write_text("\n".join(out) + "\n")

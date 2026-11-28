@@ -1178,7 +1178,7 @@
    "notes": "Party games played on phones",
    "login": true,
    "http": 200,
-   "status": "flaky",
+   "status": "ok",
    "last_checked": "2026-11-28"
   },
   {
@@ -1459,25 +1459,33 @@
    "name": "Take Time",
    "award": "SdJ recommended",
    "where": "https://boardgamearena.com/gamepanel?game=taketime",
-   "note": "premium tables"
+   "note": "premium tables",
+   "status": "ok",
+   "http": 200
   },
   {
    "name": "Toy Battle",
    "award": "SdJ recommended",
    "where": "https://boardgamearena.com/gamepanel?game=toybattle",
-   "note": "premium tables"
+   "note": "premium tables",
+   "status": "ok",
+   "http": 200
   },
   {
    "name": "Frosted Blooms",
    "award": "Kennerspiel recommended",
    "where": "https://boardgamearena.com/gamepanel?game=frostedblooms",
-   "note": "free tables"
+   "note": "free tables",
+   "status": "ok",
+   "http": 200
   },
   {
    "name": "Tag Team",
    "award": "Kennerspiel recommended",
    "where": "https://boardgamearena.com/gamepanel?game=tagteam",
-   "note": "premium tables"
+   "note": "premium tables",
+   "status": "ok",
+   "http": 200
   }
  ],
  "bga": {
