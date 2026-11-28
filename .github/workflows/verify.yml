@@ -1,0 +1,35 @@
+name: verify-links
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"   # Mondays, 04:17 UTC
+  workflow_dispatch:
+  push:
+    paths: ["data/games.json", "scripts/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probe every link
+        run: python3 scripts/verify.py
+      - name: Regenerate README
+        run: python3 scripts/render.py
+      - name: Commit drift
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "link-bot"
+            git config user.email "link-bot@users.noreply.github.com"
+            git add -A
+            git commit -m "chore: weekly link probe $(date -u +%F)"
+            git push
+          else
+            echo "no drift"
+          fi
