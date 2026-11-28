@@ -70,9 +70,9 @@
 | [FunClubGroup](https://funclubgroup.com/) | varies | phones | original | Trivia, bingo, spin wheel, no signup |
 | [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games, 5-char code, AI solo mode |
 | [GameBuddies](https://gamebuddies.io/) | 2+ | phones | clone | Bingo, Letter Rush, Schooled!, WereBuddies |
-| [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games on phones; account needed |
+| [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games played on phones |
 | [GamingCouch](https://gamingcouch.com/) | 1–8 | 1 screen | original | Phone-as-controller arcade |
-| [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, trivia; account needed |
+| [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, team trivia |
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | TV + phones as controllers, 14 games |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
 | [PLAYROOM](https://playroom-game.com/en) | varies | phones | original | 9 games in English, 4-letter code, multilingual |
@@ -87,7 +87,7 @@
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [Board Gaming Hub](https://boardgaminghub.com/) | varies | 1 screen | original | 36 solo browser board/puzzle games |
-| [Casual Arena](https://www.casualarena.com/) | 2+ | phones | original | needs an account · Pool, cards, boards; account needed |
+| [Casual Arena](https://www.casualarena.com/) | 2+ | phones | original | needs an account · Pool, cards and board games |
 | [Colonist](https://colonist.io/) | varies | phones | clone | Catan clone, fastest matchmaking |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
 | [Foony](https://foony.com/games/hearts) | 3–6 | phones | original | Hearts and other classic cards, no signup |
@@ -117,10 +117,10 @@
 | [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | clone | Innovation |
 | [Mattle](https://mattle.online/) | varies | phones | clone | Splendor, 6 nimmt!, Take 5 reimplementations + clock tool |
 | [PlayOK](https://www.playok.com/) | 2+ | lobby | original | Classic card/board games |
-| [Tabletopia](https://tabletopia.com/) | 2+ | phones | official | needs an account · 2,500 titles; account required, free tier limits tables |
+| [Tabletopia](https://tabletopia.com/) | 2+ | phones | official | needs an account · 2,500 titles; free tier limits tables |
 | [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | clone | Terra Mystica |
 | [VirtualTabletop.io](https://virtualtabletop.io/) | varies | phones | original | Browser game table, room codes |
-| [Yucata](https://www.yucata.de/en) | varies | async | official | needs an account · Free, turn-based, licensed |
+| [Yucata](https://www.yucata.de/en) | varies | async | official | needs an account · Turn-based, licensed catalogue |
 
 Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; a weekly action commits the result.
 
