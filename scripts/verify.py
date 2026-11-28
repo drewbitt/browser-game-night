@@ -117,6 +117,12 @@ def main(argv) -> int:
         rows = [r for r in (data.get(key) or []) if r.get(field)]
         for status, n in probe_rows(rows, key=field, timeout=15, workers=workers).items():
             counts[f"{key}_{status}"] = n
+    dead = data.get("dead") or []
+    if "--dead" in argv:
+        rez = probe_rows(dead, timeout=10)
+        counts["dead_" + "list"] = 0
+        for k, v in rez.items():
+            counts[f"deadlist_{k}"] = v
     DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
     print(f"{today}: " + ", ".join(f"{k}={v}" for k, v in sorted(counts.items())))
     for g in data["games"]:
@@ -124,9 +130,6 @@ def main(argv) -> int:
             extra = f" -> {g['redirect']}" if g.get("redirect") else ""
             print(f"  {g['status']:6} {g['http']:>3} {g['url']}{extra}")
     if "--dead" in argv:
-        dead = data.get("dead") or []
-        rez = probe_rows(dead, timeout=10)
-        print("dead list: " + (", ".join(f"{k}={v}" for k, v in sorted(rez.items())) or "empty"))
         for d in dead:
             if d["status"] == "ok":
                 print(f"  came back: {d['url']}")

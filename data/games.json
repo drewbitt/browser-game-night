@@ -1238,112 +1238,156 @@
   {
    "url": "https://fake-artist.herokuapp.com/",
    "why": "404 (Heroku free tier gone)",
-   "use": "imposketch.io or Table Party → Art Fraud"
+   "use": "imposketch.io or Table Party → Art Fraud",
+   "status": "dead",
+   "http": 404
   },
   {
    "url": "https://insider-online.herokuapp.com/",
    "why": "404",
-   "use": "no live replacement"
+   "use": "no live replacement",
+   "status": "dead",
+   "http": 404
   },
   {
    "url": "https://skull.games/",
    "why": "domain gone",
-   "use": "tableparty.io/thorns"
+   "use": "tableparty.io/thorns",
+   "status": "dead",
+   "http": 0
   },
   {
    "url": "https://hanabi.cards/",
    "why": "TLS dead",
-   "use": "hanab.live"
+   "use": "hanab.live",
+   "status": "dead",
+   "http": 0
   },
   {
    "url": "https://cosel.io",
    "why": "domain gone",
-   "use": "drawphone or brokenpicturephone"
+   "use": "drawphone or brokenpicturephone",
+   "status": "dead",
+   "http": 0
   },
   {
    "url": "https://categories-with-friends.herokuapp.com/",
    "why": "404",
-   "use": "scattergoriesonline.net"
+   "use": "scattergoriesonline.net",
+   "status": "dead",
+   "http": 404
   },
   {
    "url": "https://boardgames.gigalixirapp.com/",
    "why": "404",
-   "use": "scattergoriesonline.net"
+   "use": "scattergoriesonline.net",
+   "status": "dead",
+   "http": 404
   },
   {
    "url": "https://allbad.cards/",
    "why": "domain gone",
-   "use": "bad.cards"
+   "use": "bad.cards",
+   "status": "flaky",
+   "http": 0
   },
   {
    "url": "https://avalongame.online/",
    "why": "domain gone",
-   "use": "avalon.fun"
+   "use": "avalon.fun",
+   "status": "dead",
+   "http": 0
   },
   {
    "url": "https://codenames.dport.me/",
    "why": "domain gone",
-   "use": "horsepaste.com"
+   "use": "horsepaste.com",
+   "status": "dead",
+   "http": 0
   },
   {
    "url": "http://play.boardgamecore.net",
    "why": "domain gone",
-   "use": "Food Chain Magnate: no free implementation"
+   "use": "Food Chain Magnate: no free implementation",
+   "status": "dead",
+   "http": 0
   },
   {
    "url": "https://playagricola.com/",
    "why": "connection refused",
-   "use": "none"
+   "use": "none",
+   "status": "dead",
+   "http": 0
   },
   {
    "url": "https://pyx-2.pretendyoure.xyz/zy/game.jsp",
    "why": "522",
-   "use": "pyx-1.pretendyoure.xyz"
+   "use": "pyx-1.pretendyoure.xyz",
+   "status": "flaky",
+   "http": 0
   },
   {
    "url": "http://www.mabiweb.com/",
    "why": "domain gone",
-   "use": "yucata.de"
+   "use": "yucata.de",
+   "status": "dead",
+   "http": 0
   },
   {
    "url": "http://brass.orderofthehammer.com/",
    "why": "domain gone",
-   "use": "BGA (Brass: Birmingham)"
+   "use": "BGA (Brass: Birmingham)",
+   "status": "dead",
+   "http": 0
   },
   {
    "url": "http://www.boiteajeux.net/",
    "why": "HIJACKED — now casino affiliate spam",
-   "use": "yucata.de"
+   "use": "yucata.de",
+   "status": "hijack",
+   "http": 200
   },
   {
    "url": "https://www.michaelschacht.net/pbm/",
    "why": "HIJACKED — betting spam",
-   "use": "yucata.de"
+   "use": "yucata.de",
+   "status": "hijack",
+   "http": 200
   },
   {
    "url": "https://superdupergames.org/",
    "why": "shut down 2023 (tombstone page)",
-   "use": "yucata.de"
+   "use": "yucata.de",
+   "status": "closed",
+   "http": 200
   },
   {
    "url": "https://rootshirechess.glitch.me/",
    "why": "410 gone",
-   "use": "lichess.org"
+   "use": "lichess.org",
+   "status": "dead",
+   "http": 410
   },
   {
    "url": "https://outpost18.netlify.com/",
    "why": "404",
-   "use": "18xx.games"
+   "use": "18xx.games",
+   "status": "dead",
+   "http": 404
   },
   {
    "url": "https://virtualquiz.app/",
    "why": "502",
-   "use": "quizwitz or kahoot"
+   "use": "quizwitz or kahoot",
+   "status": "flaky",
+   "http": 502
   },
   {
    "url": "http://anagrams.jonmarkgo.com/",
    "why": "timeout/moved",
-   "use": "serpentinegame.com"
+   "use": "serpentinegame.com",
+   "status": "flaky",
+   "http": 0
   }
  ],
  "apps": [

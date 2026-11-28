@@ -36,13 +36,15 @@ jobs:
         run: python3 scripts/render.py
       - name: Commit drift
         run: |
-          if [ -n "$(git status --porcelain)" ]; then
-            git config user.name "Andrew"
-            git config user.email "andrew@drewbitt.com"
-            git add -A
-            git commit -m "chore: weekly link probe $(date -u +%F)"
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
-            git push
-          else
-            echo "no drift"
+          if [ -z "$(git status --porcelain)" ]; then echo "no drift"; exit 0; fi
+          if [ "${{ github.event_name }}" = "push" ]; then
+            echo "drift found; the weekly run commits it so pushes never race the bot"
+            git --no-pager diff --stat
+            exit 0
           fi
+          git config user.name "Andrew"
+          git config user.email "andrew@drewbitt.com"
+          git add -A
+          git commit -m "chore: weekly link probe $(date -u +%F)"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push
