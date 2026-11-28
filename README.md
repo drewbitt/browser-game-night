@@ -1,6 +1,6 @@
 # Browser game night
 
-83 links, re-probed 2026-11-27. Free to play; four have optional paid tiers. Most are room-code games: one person opens a room, everyone else joins on their phone.
+83 links, re-probed 2026-11-28. Free to play; four have optional paid tiers. Most are room-code games: one person opens a room, everyone else joins on their phone.
 
 `room` = own device per player · `screen` = one shared display · `lobby` = public matchmaking · `async` = turn-based · `official` = publisher build · `fan` = unofficial · `clone` = unlicensed reimplementation. Players is the range the site states; `varies` means it doesn't state one.
 

@@ -44,7 +44,7 @@ def probe(url: str):
 def main() -> int:
     data = json.loads(DATA.read_text())
     games = data["games"]
-    today = datetime.date.today().isoformat()
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     with ThreadPoolExecutor(max_workers=16) as ex:
         results = list(ex.map(lambda g: probe(g["url"]), games))
     counts = {}
