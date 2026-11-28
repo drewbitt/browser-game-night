@@ -1,6 +1,6 @@
 # Browser game night
 
-109 games, 109 live, re-probed 2026-11-28.
+117 games, 117 live, re-probed 2026-11-28.
 
 ## Word
 
@@ -44,14 +44,17 @@
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [Avalon.fun](https://avalon.fun/) | 5–10 | phones | clone | Simpler Avalon |
+| [Clocktower Online](https://clocktower.online/) | varies | phones | clone | Blood on the Clocktower town square and grimoire for the storyteller |
 | [Coup Online](https://www.chickenkoup.com/) | 2–6 | phones | clone | Coup, share code |
 | [Decrypto (screen-share)](https://whoawhoa.github.io/decrypto/) | 3–8 | 1 screen | clone | Codes only; screen-share and note-take |
+| [Kaboom](https://www.playkaboom.com/) | varies | phones | clone | Two Rooms and a Boom; roles dealt to each phone |
 | [Longwave](https://longwave.web.app/) | 2+ | phones | clone | Wavelength, share link |
 | [mafia.gg](https://mafia.gg/) | 4+ | lobby | original | Text-based Mafia |
 | [netgames.io](https://netgames.io/games/) | varies | phones | clone | 7 games: Werewolf 3–21, Avalon 5–10, Secret Sith 5–10, Spyfall, Codewords, Enigma, Love Letter 2–4 |
 | [One Night (browser)](https://onuw-online.com/) | 3–12 | phones | clone | Free browser ONUW; Bezier's iOS app is also free |
 | [Pro Avalon](https://www.proavalon.com) | 5–10 | lobby | clone | Avalon with persistent lobbies |
 | [Secret Hitler (ethanl)](https://secret.ethanl.ee/) | 5–10 | phones | clone | Board-view implementation |
+| [Spyfall (spyfall.ch)](https://spyfall.ch/en) | varies | phones | clone | No signup, quick lobby, rounds in the browser |
 | [SpyPals](https://spypals.com/) | 3–12 | phones | original | Imposter, Traitor and friends |
 | [Sus Party](https://susparty.com/) | 3–20+ | phones | original | Among Us IRL with real-world tasks |
 | [Traitors](https://snakeout.tannerkrewson.com/) | 3–10 | phones | clone | Ex-Snakeout; Resistance-style, no elimination |
@@ -78,6 +81,7 @@
 | [GameWave](https://gamewave.fun/) | 2–10 | phones | clone | Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up |
 | [GamingCouch](https://gamingcouch.com/) | 1–8 | 1 screen | original | Phone-as-controller arcade |
 | [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, team trivia |
+| [Huddle](https://www.huddlenight.com/games) | 2–12 | phones | original | 7 games incl. Spyfall, Wavelength, ITO; 4-digit code, no signup |
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | TV + phones as controllers, 14 games |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
 | [Out of Context](https://outofcontext.party/) | 2+ | phones | original | Jackbox- and Telestrations-style mini-game suite |
@@ -101,12 +105,16 @@
 | [BuddyBoardGames](https://buddyboardgames.com/) | varies | phones | original | ~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts, Cribbage; room links, no sign-in |
 | [Casual Arena](https://www.casualarena.com/) | 2+ | phones | original | needs an account · Pool, cards and board games |
 | [Colonist](https://colonist.io/) | varies | phones | clone | Catan clone, fastest matchmaking |
+| [Conquer Club](https://www.conquerclub.com/) | varies | async | clone | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
 | [Foony](https://foony.com/games/hearts) | 3–6 | phones | original | Hearts and other classic cards, no signup |
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yatzy, Categories, GeoGuess |
+| [Liar's Dice Project](https://liarsdiceproject.com/) | varies | phones | original | Guest seat, create or join a room |
 | [Lichess](https://lichess.org/) | 2 | lobby | original | Chess; ad-free and open source, no paywalls |
 | [Mahjong4Friends](https://mahjong4friends.com/) | 4 | phones | original | American (NMJL) or Chinese mahjong; rooms or bots |
+| [Monopoly (monopoly-game.io)](https://monopoly-game.io/en) | 2–5 | lobby | clone | Guest play, no registration; real-time rooms |
+| [opolyx](https://www.opolyx.com/) | varies | lobby | clone | Monopoly-style with nine modes, friends or bots |
 | [PaperGames.io](https://papergames.io/en/) | 2+ | phones | original | Chess, checkers, battleship, connect 4, backgammon, reversi |
 | [Play Lounge](https://playlounge.live/) | 2+ | phones | original | Two-player board games, room code |
 | [Playboard.gg](https://playboard.gg/en) | 2–4 | phones | original | Room code board games, guest play allowed |
