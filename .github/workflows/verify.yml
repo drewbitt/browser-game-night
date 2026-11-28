@@ -29,8 +29,9 @@ jobs:
         run: |
           python3 tests/test_probe.py
           python3 tests/test_render.py
+          python3 tests/test_fuzz.py
       - name: Probe every link
-        run: python3 scripts/verify.py
+        run: python3 scripts/verify.py --dead
       - name: Regenerate README
         run: python3 scripts/render.py
       - name: Commit drift
