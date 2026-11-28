@@ -1706,20 +1706,6 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-28"
-  },
-  {
-   "name": "GamesByEmail",
-   "url": "http://gamesbyemail.com/",
-   "category": "platform",
-   "players": "varies",
-   "mode": "async",
-   "cost": "free",
-   "provenance": "original",
-   "notes": "Correspondence chess, backgammon and variants; play by turn",
-   "login": true,
-   "status": "ok",
-   "http": 200,
-   "last_checked": "2026-11-28"
   }
  ],
  "dead": [

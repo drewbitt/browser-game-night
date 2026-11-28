@@ -1,6 +1,6 @@
 # Browser game night
 
-131 games, 131 live, re-probed 2026-11-28.
+130 games, 130 live, re-probed 2026-11-28.
 
 ## Word
 
@@ -152,7 +152,6 @@
 | [Dominion Online](https://dominion.games/) | 2–4 | phones | official | needs an account · Official Dominion · paid tier |
 | [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | phones | original | Open-source board games |
 | [FunNode](https://www.funnode.com) | 2+ | lobby | original | Liar's dice, hearts, pool |
-| [GamesByEmail](http://gamesbyemail.com/) | varies | async | original | needs an account · Correspondence chess, backgammon and variants; play by turn |
 | [Hanab Live](https://hanab.live) | 2–5 | phones | clone | Hanabi |
 | [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | clone | Innovation |
 | [Mattle](https://mattle.online/) | varies | phones | clone | Splendor, 6 nimmt!, Take 5 reimplementations + clock tool |
