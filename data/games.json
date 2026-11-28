@@ -1260,7 +1260,7 @@
    "url": "https://hanabi.cards/",
    "why": "TLS dead",
    "use": "hanab.live",
-   "status": "dead",
+   "status": "flaky",
    "http": 0
   },
   {
