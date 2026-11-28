@@ -1180,6 +1180,58 @@
    "http": 200,
    "status": "flaky",
    "last_checked": "2026-11-28"
+  },
+  {
+   "name": "BuddyBoardGames",
+   "url": "https://buddyboardgames.com/",
+   "category": "board",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts, Cribbage; room links, no sign-in",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "PaperGames.io",
+   "url": "https://papergames.io/en/",
+   "category": "board",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Chess, checkers, battleship, connect 4, backgammon, reversi",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Bloob.io",
+   "url": "https://bloob.io/",
+   "category": "board",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Yacht (Yahtzee), battleship, checkers, cribbage; invite links",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "PlayNinja",
+   "url": "https://playninja.co/games",
+   "category": "party",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Party games incl. No Thanks!; link only, no account",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
   }
  ],
  "dead": [

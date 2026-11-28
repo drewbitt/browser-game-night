@@ -52,7 +52,9 @@ def main() -> None:
                 "Licensed tables anyone with a free account can open — no Premium:", ""]
         out.append(", ".join(f"{x['name']}" for x in bga["free"]) + ".")
         out += ["", "Premium-only tables of the same kind: "
-                + ", ".join(x["name"] for x in bga["premium"]) + ".", ""]
+                + ", ".join(x["name"] for x in bga["premium"]) + ".", "",
+                "BGA always needs an account. The cards-and-boards rows above cover most of "
+                "these without one.", ""]
 
     sdj = data.get("sdj2026") or []
     if sdj:

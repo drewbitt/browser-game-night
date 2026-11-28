@@ -1,6 +1,6 @@
 # Browser game night
 
-89 links, re-probed 2026-11-28.
+93 links, re-probed 2026-11-28.
 
 ## Word
 
@@ -74,6 +74,7 @@
 | [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, team trivia |
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | TV + phones as controllers, 14 games |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
+| [PlayNinja](https://playninja.co/games) | varies | phones | original | Party games incl. No Thanks!; link only, no account |
 | [PLAYROOM](https://playroom-game.com/en) | varies | phones | original | 9 games in English, 4-letter code, multilingual |
 | [Rocketcrab](https://rocketcrab.com/) | 2+ | phones | original | Platform of phone party games, actively maintained |
 | [Slorp](https://slorp.net/) | 1–10 | phones | original | 11 games, no accounts |
@@ -86,13 +87,16 @@
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
+| [Bloob.io](https://bloob.io/) | 2+ | phones | original | Yacht (Yahtzee), battleship, checkers, cribbage; invite links |
 | [Board Gaming Hub](https://boardgaminghub.com/) | varies | 1 screen | original | 36 solo browser board/puzzle games |
+| [BuddyBoardGames](https://buddyboardgames.com/) | varies | phones | original | ~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts, Cribbage; room links, no sign-in |
 | [Casual Arena](https://www.casualarena.com/) | 2+ | phones | original | needs an account · Pool, cards and board games |
 | [Colonist](https://colonist.io/) | varies | phones | clone | Catan clone, fastest matchmaking |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
 | [Foony](https://foony.com/games/hearts) | 3–6 | phones | original | Hearts and other classic cards, no signup |
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yatzy, Categories, GeoGuess |
+| [PaperGames.io](https://papergames.io/en/) | 2+ | phones | original | Chess, checkers, battleship, connect 4, backgammon, reversi |
 | [Play Lounge](https://playlounge.live/) | 2+ | phones | original | Two-player board games, room code |
 | [Playboard.gg](https://playboard.gg/en) | 2–4 | phones | original | Room code board games, guest play allowed |
 | [PlayingCards.io](https://playingcards.io/) | 1–20 | phones | original | Room codes, custom tables · paid tier |
@@ -131,6 +135,8 @@ Licensed tables anyone with a free account can open — no Premium:
 6 nimmt!, Yahtzee, The Crew, The Crew: Mission Deep Sea, No Thanks!, Concept, Connect 4, Battleships Pencil & Paper, Dobble Connect.
 
 Premium-only tables of the same kind: Splendor, Ticket to Ride, Carcassonne, Sushi Go!, King of Tokyo, Love Letter, For Sale.
+
+BGA always needs an account. The cards-and-boards rows above cover most of these without one.
 
 ## Spiel des Jahres 2026
 
