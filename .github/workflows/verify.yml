@@ -25,8 +25,8 @@ jobs:
       - name: Commit drift
         run: |
           if [ -n "$(git status --porcelain)" ]; then
-            git config user.name "link-bot"
-            git config user.email "link-bot@users.noreply.github.com"
+            git config user.name "Andrew"
+            git config user.email "andrew@drewbitt.com"
             git add -A
             git commit -m "chore: weekly link probe $(date -u +%F)"
             git push
