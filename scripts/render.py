@@ -44,6 +44,14 @@ def main() -> None:
     out += ["Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; "
             "a weekly action commits the result.", ""]
 
+    bga = data.get("bga") or {}
+    if bga:
+        out += ["## Free on Board Game Arena", "",
+                "Licensed tables anyone with a free account can open — no Premium:", ""]
+        out.append(", ".join(f"{x['name']}" for x in bga["free"]) + ".")
+        out += ["", "Premium-only tables of the same kind: "
+                + ", ".join(x["name"] for x in bga["premium"]) + ".", ""]
+
     sdj = data.get("sdj2026") or []
     if sdj:
         out += ["## Spiel des Jahres 2026", "", "| Game | Award | Digital |", "|---|---|---|"]

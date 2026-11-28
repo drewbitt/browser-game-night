@@ -1,6 +1,6 @@
 # Browser game night
 
-82 links, re-probed 2026-11-28.
+84 links, re-probed 2026-11-28.
 
 ## Word
 
@@ -10,6 +10,7 @@
 | [Charades (generator)](https://charades.app/) | 2+ | 1 screen | original | Word generator, teams |
 | [Codenames (Horsepaste)](https://www.horsepaste.com/) | varies | phones | clone | Alt word lists |
 | [Codenames (official)](https://codenames.game/) | varies | phones | official | Czech Games Edition build; share room URL |
+| [FateRound](https://fateround.com/games/wordle) | 2+ | phones | clone | Wordle race and other room-code word games |
 | [Fishbowl / Salad Bowl](https://fishbowl-game.com/) | 4+ | phones | original | Site states 4 minimum |
 | [Internet Scrabble Club](https://www.isc.ro/) | 2–4 | lobby | clone | Serious Scrabble, signup + invites |
 | [Just One](https://just1.herokuapp.com/) | 3+ | phones | clone | Co-op clue-giving; the classic clone |
@@ -61,7 +62,7 @@
 | [Blip Party](https://www.blipparty.com/) | 1–8 | phones | original | 61 games, 4-letter code, no account |
 | [Boardly](https://boardly.online/) | varies | phones | original | 12 games, share link, bots |
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | phones | clone | Unofficial table for the 2025 SdJ winner |
-| [Flip 7 (flip7cards)](https://flip7cards.com/) | varies | phones | clone | Account required; solo capped at 5 games/hour, multiplayer free |
+| [Flip 7 (flip7cards)](https://flip7cards.com/) | 3–8 | phones | clone | Account required; solo capped at 5 games/hour, multiplayer free |
 | [Flip 7 (OnRender)](https://flip7-8s4c.onrender.com) | 3–8 | phones | clone | No login; ships 100-card deck (official 94) |
 | [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | 1 screen | clone | One device, 2–8, first to 200 |
 | [FunClubGroup](https://funclubgroup.com/) | varies | phones | original | Trivia, bingo, spin wheel, no signup |
@@ -85,6 +86,7 @@
 | [Colonist](https://colonist.io/) | varies | phones | clone | Catan clone, fastest matchmaking |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
 | [Foony](https://foony.com/games/hearts) | 3–6 | phones | original | Hearts and other classic cards, no signup |
+| [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yatzy, Categories, GeoGuess |
 | [Play Lounge](https://playlounge.live/) | 2+ | phones | original | Two-player board games, room code |
 | [PlayingCards.io](https://playingcards.io/) | 1–20 | phones | original | Room codes, custom tables · paid tier |
@@ -115,6 +117,14 @@
 | [Yucata](https://www.yucata.de/en) | varies | async | official | Free, turn-based, licensed |
 
 Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; a weekly action commits the result.
+
+## Free on Board Game Arena
+
+Licensed tables anyone with a free account can open — no Premium:
+
+6 nimmt!, Yahtzee, The Crew, The Crew: Mission Deep Sea, No Thanks!, Concept, Connect 4, Battleships Pencil & Paper, Dobble Connect.
+
+Premium-only tables of the same kind: Splendor, Ticket to Ride, Carcassonne, Sushi Go!, King of Tokyo, Love Letter, For Sale.
 
 ## Spiel des Jahres 2026
 

@@ -1031,7 +1031,7 @@
    "name": "Flip 7 (flip7cards)",
    "url": "https://flip7cards.com/",
    "category": "party",
-   "players": "varies",
+   "players": "3–8",
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
@@ -1062,6 +1062,32 @@
    "cost": "free",
    "provenance": "official",
    "notes": "2,500 titles; account required, free tier limits tables",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Gem Merchant",
+   "url": "https://gemerchant.org/",
+   "category": "board",
+   "players": "2–4",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Splendor, bots or friends, no sign-up",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "FateRound",
+   "url": "https://fateround.com/games/wordle",
+   "category": "word",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Wordle race and other room-code word games",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-28"
@@ -1312,5 +1338,75 @@
    "where": "https://boardgamearena.com/gamepanel?game=tagteam",
    "note": "premium tables"
   }
- ]
+ ],
+ "bga": {
+  "free": [
+   {
+    "name": "6 nimmt!",
+    "plays": 9011727
+   },
+   {
+    "name": "Yahtzee",
+    "plays": 18495442
+   },
+   {
+    "name": "The Crew",
+    "plays": 567925
+   },
+   {
+    "name": "The Crew: Mission Deep Sea",
+    "plays": 347579
+   },
+   {
+    "name": "No Thanks!",
+    "plays": 433947
+   },
+   {
+    "name": "Concept",
+    "plays": 165353
+   },
+   {
+    "name": "Connect 4",
+    "plays": 4744575
+   },
+   {
+    "name": "Battleships Pencil & Paper",
+    "plays": 733978
+   },
+   {
+    "name": "Dobble Connect",
+    "plays": 31231
+   }
+  ],
+  "premium": [
+   {
+    "name": "Splendor",
+    "plays": 11400530
+   },
+   {
+    "name": "Ticket to Ride",
+    "plays": 18438957
+   },
+   {
+    "name": "Carcassonne",
+    "plays": 15987221
+   },
+   {
+    "name": "Sushi Go!",
+    "plays": 3959350
+   },
+   {
+    "name": "King of Tokyo",
+    "plays": 3056167
+   },
+   {
+    "name": "Love Letter",
+    "plays": 940989
+   },
+   {
+    "name": "For Sale",
+    "plays": 881299
+   }
+  ]
+ }
 }
