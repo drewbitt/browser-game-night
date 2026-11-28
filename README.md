@@ -1,6 +1,6 @@
 # Browser game night
 
-126 games, 126 live, re-probed 2026-11-28.
+127 games, 127 live, re-probed 2026-11-28.
 
 ## Word
 
@@ -103,6 +103,7 @@
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [247 Checkers](https://247checkers.com/) | 2 | phones | original | Checkers against a friend or the computer; no sign-in |
+| [4 in a Row](https://4inarow.online/) | 2 | phones | clone | Four in a Row: friend link, one screen, or random opponent |
 | [Azul Tiles](https://www.azultiles.com/) | 2–4 | lobby | clone | Azul; create a game or join the open-games list |
 | [Backgammon Galaxy](https://backgammongalaxy.com/) | 2 | lobby | original | Backgammon; live lobby and tournaments |
 | [Bloob.io](https://bloob.io/) | 2+ | phones | original | Yacht (Yahtzee), battleship, checkers, cribbage; invite links |
@@ -192,6 +193,7 @@ Nothing else from the 2026 lists is on Board Game Arena.
 | [Chwazi](https://play.google.com/store/apps/details?id=com.tendadigital.chwaziApp) | — | both | Free | Fingers on screen, picks who starts |
 | [Codenames](https://www.czechgames.com/games/codenames-app/) | 2–8+ | both | $4.99 | Official CGE app |
 | [Evil Apples](https://www.evilapples.com/) | 3+ | both | Free | Cards Against Humanity style, adult |
+| [Heads Up!](https://apps.apple.com/us/app/heads-up/id623592465) | 2+ | iOS, Android | $1.99 | One phone on the forehead, team scoring |
 | [Jackbox Party Essentials](https://www.netflix.com/games/82089527) | 3–8 | TV or browser | Netflix plan | Fibbage 4, Drawful 2, Quiplash 3; phones as controllers |
 | [MiniMix](https://minimix.games/) | varies | Android | Free | 12 party mini games, Android only |
 | [Plato](https://apps.apple.com/us/app/plato-fun-multiplayer-games/id1054747306) | varies | iOS, Android, web | Free | 50+ games: chess, ludo, cards, social deduction |

@@ -1653,6 +1653,19 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-28"
+  },
+  {
+   "name": "4 in a Row",
+   "url": "https://4inarow.online/",
+   "category": "board",
+   "players": "2",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Four in a Row: friend link, one screen, or random opponent",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
   }
  ],
  "dead": [
@@ -1816,6 +1829,13 @@
    "use": "BGA carries Carcassonne",
    "status": "hijack",
    "http": 200
+  },
+  {
+   "url": "https://hotstreak.online/",
+   "why": "casino/slots squatter, not the Spiel des Jahres game",
+   "use": "Take Time and Toy Battle are on BGA; Hot Streak has no free web build",
+   "status": "hijack",
+   "http": 200
   }
  ],
  "apps": [
@@ -1924,6 +1944,16 @@
    "platform": "iOS",
    "price": "Free",
    "notes": "One phone passed around, team scoring",
+   "status": "ok",
+   "http": 301
+  },
+  {
+   "name": "Heads Up!",
+   "url": "https://apps.apple.com/us/app/heads-up/id623592465",
+   "players": "2+",
+   "platform": "iOS, Android",
+   "price": "$1.99",
+   "notes": "One phone on the forehead, team scoring",
    "status": "ok",
    "http": 301
   }
