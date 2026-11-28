@@ -15,6 +15,8 @@ import re
 import ssl
 import sys
 import datetime
+import os
+import threading
 import urllib.request
 import urllib.error
 from concurrent.futures import ThreadPoolExecutor
@@ -42,6 +44,42 @@ CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
 
+# Cloudflare and friends challenge Python's TLS fingerprint before the page is ever
+# served: urllib offers no ALPN h2 and a cipher list no browser has. impit presents a
+# real Chrome fingerprint, so "does this link work" gets answered the way a reader's
+# browser answers it. Optional: falls back to urllib, and VERIFY_TRANSPORT=urllib forces it.
+TRANSPORT = os.environ.get("VERIFY_TRANSPORT", "auto")
+if TRANSPORT != "urllib":
+    try:
+        import impit
+    except ImportError:
+        impit = None
+else:
+    impit = None
+_local = threading.local()
+
+
+def client():
+    if impit is None:
+        return None
+    c = getattr(_local, "client", None)
+    if c is None:
+        c = _local.client = impit.Client(browser="chrome136", follow_redirects=True)
+    return c
+
+
+def fetch(url: str, timeout: float, transport: str = "auto"):
+    """Return (status_code, body, final_url). Raises only if every transport fails."""
+    c = None if transport == "urllib" else client()
+    if c is not None:
+        try:
+            r = c.get(url, timeout=timeout)
+            return r.status_code, r.text, str(r.url)
+        except Exception:
+            pass                      # one transport's quirk is not proof of death
+    r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout, context=CTX)
+    return r.status, r.read(80000).decode("utf8", "ignore"), r.geturl()
+
 
 def regdom(url_or_host: str) -> str:
     """Registrable-ish domain: drops scheme, path, port, www, and two-part TLDs."""
@@ -61,33 +99,36 @@ def title_of(body: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(m.group(1))).strip()[:100] if m else ""
 
 
-def probe(url: str, timeout: float = 20):
+def probe(url: str, timeout: float = 20, transport: str = "auto"):
     """Return (status, http_code, title, final_regdom)."""
     try:
-        r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout, context=CTX)
-        body = r.read(80000).decode("utf8", "ignore")
-        title = title_of(body)
-        final = regdom(r.geturl())
-        if BAD_TITLE.search(title):
-            status = "hijack"
-        elif GATE.search(title):
-            status = "flaky"          # bot wall, not proof of death
-        elif (TOMBSTONE.search(title) or (len(body) < 5000 and TOMBSTONE.search(body))
-              or any(int(y) < datetime.date.today().year for y in YEAR_RANGE.findall(title))):
-            status = "closed"         # 200, but the page says the site ended
-        elif final and final != regdom(url):
-            status = "moved"          # answering, but not on the domain listed
-        else:
-            status = "ok"
-        return status, r.status, title, final
+        code, body, final_url = fetch(url, timeout, transport)
     except urllib.error.HTTPError as e:
-        return ("dead" if e.code in (404, 410, 451) else "flaky"), e.code, "", None
+        code, body, final_url = e.code, "", None
     except Exception as e:  # DNS, refused, timeout, TLS
         msg = str(e)
         dead = ("Name or service not known" in msg or "No address associated" in msg
                 or "Name does not resolve" in msg or "Connection refused" in msg
                 or "EOF occurred" in msg or "Connection reset" in msg)
         return ("dead" if dead else "flaky"), 0, type(e).__name__, None
+    if code in (404, 410, 451):
+        return "dead", code, "", None
+    if code in (403, 429) or code >= 500:
+        return "flaky", code, "", None
+    title = title_of(body)
+    final = regdom(final_url) if final_url else None
+    if BAD_TITLE.search(title):
+        status = "hijack"
+    elif GATE.search(title):
+        status = "flaky"          # bot wall, not proof of death
+    elif (TOMBSTONE.search(title) or (len(body) < 5000 and TOMBSTONE.search(body))
+          or any(int(y) < datetime.date.today().year for y in YEAR_RANGE.findall(title))):
+        status = "closed"         # 200, but the page says the site ended
+    elif final and final != regdom(url):
+        status = "moved"          # answering, but not on the domain listed
+    else:
+        status = "ok"
+    return status, code, title, final
 
 
 def probe_rows(rows, key="url", timeout=20, workers=16):
@@ -132,6 +173,17 @@ def main(argv) -> int:
         for d in dead:
             if d["status"] == "ok":
                 print(f"  came back: {d['url']}")
+    if "--compare" in argv:
+        if impit is None:
+            print("compare: impit not installed, nothing to compare")
+        else:
+            diff = [(g["name"], g["url"],
+                     probe(g["url"], 15, "urllib")[0], probe(g["url"], 15, "impit")[0])
+                    for g in data["games"]]
+            diff = [d for d in diff if d[2] != d[3]]
+            print(f"compare: {len(diff)} of {len(data['games'])} differ between urllib and impit")
+            for name, url, a, b in diff:
+                print(f"  {name}: urllib={a} impit={b} {url}")
     return 0
 
 
