@@ -44,10 +44,11 @@ CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
 
-# Cloudflare and friends challenge Python's TLS fingerprint before the page is ever
-# served: urllib offers no ALPN h2 and a cipher list no browser has. impit presents a
-# real Chrome fingerprint, so "does this link work" gets answered the way a reader's
-# browser answers it. Optional: falls back to urllib, and VERIFY_TRANSPORT=urllib forces it.
+# urllib presents TLS1.3 with no h2 ALPN and a cipher list no browser has
+# (ja4 t13d171100_...), so WAFs can tell it apart. impit sends Chrome 136's fingerprint
+# (t13d1516h2_...). Optional, and measured: on these 94 links from GitHub runners the two
+# transports disagreed 0 times, so CI does not install it. Run --compare if a site starts
+# reporting flaky and the cause might be fingerprinting rather than a JS challenge.
 TRANSPORT = os.environ.get("VERIFY_TRANSPORT", "auto")
 if TRANSPORT != "urllib":
     try:
@@ -166,7 +167,7 @@ def main(argv) -> int:
     DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
     print(f"{today}: " + ", ".join(f"{k}={v}" for k, v in sorted(counts.items())))
     for g in data["games"]:
-        if g["status"] not in ("ok", "flaky"):
+        if g["status"] not in ("ok",):
             extra = f" -> {g['redirect']}" if g.get("redirect") else ""
             print(f"  {g['status']:6} {g['http']:>3} {g['url']}{extra}")
     if "--dead" in argv:
