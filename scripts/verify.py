@@ -173,7 +173,7 @@ def main(argv) -> int:
     if "--dead" in argv:
         for d in dead:
             if d["status"] == "ok":
-                print(f"  came back: {d['url']}")
+                print(f"  serving 200 again, check by hand: {d['url']}")
     if "--compare" in argv:
         if impit is None:
             print("compare: impit not installed, nothing to compare")
