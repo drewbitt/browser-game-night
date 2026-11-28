@@ -53,19 +53,6 @@
    "last_checked": "2026-11-28"
   },
   {
-   "name": "Codenames Green",
-   "url": "https://www.codenamesgreen.com/",
-   "category": "word",
-   "players": "varies",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "Word-list variant",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
    "name": "Letter Jam (official)",
    "url": "https://letterjam.game/",
    "category": "word",
@@ -261,97 +248,6 @@
    "last_checked": "2026-11-28"
   },
   {
-   "name": "netgames Werewolf",
-   "url": "https://netgames.io/games/onu-werewolf/",
-   "category": "deduction",
-   "players": "3–21",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "One Night Ultimate Werewolf",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
-   "name": "netgames Avalon",
-   "url": "https://netgames.io/games/avalon/",
-   "category": "deduction",
-   "players": "5–10",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "Resistance: Avalon",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
-   "name": "netgames Secret Sith",
-   "url": "https://netgames.io/games/secret-sith/",
-   "category": "deduction",
-   "players": "5–10",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "Secret Hitler reskin",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
-   "name": "netgames Spyfall",
-   "url": "https://netgames.io/games/spyfall/",
-   "category": "deduction",
-   "players": "3+",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "Find the spy",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
-   "name": "netgames Codewords",
-   "url": "https://netgames.io/games/codewords/",
-   "category": "deduction",
-   "players": "4+",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "Team Codenames race",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
-   "name": "netgames Enigma",
-   "url": "https://netgames.io/games/enigma/",
-   "category": "deduction",
-   "players": "4+",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "Decrypto-style",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
-   "name": "netgames Love Letter",
-   "url": "https://netgames.io/games/love-letter/",
-   "category": "deduction",
-   "players": "2–4",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "Card deduction",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
    "name": "Traitors",
    "url": "https://snakeout.tannerkrewson.com/",
    "category": "deduction",
@@ -456,7 +352,7 @@
    "last_checked": "2026-11-28"
   },
   {
-   "name": "Decrypto (fan)",
+   "name": "Decrypto (screen-share)",
    "url": "https://whoawhoa.github.io/decrypto/",
    "category": "deduction",
    "players": "3–8",
@@ -482,32 +378,6 @@
    "last_checked": "2026-11-28"
   },
   {
-   "name": "Here to There",
-   "url": "https://heretothere.app",
-   "category": "deduction",
-   "players": "2+",
-   "mode": "one-screen",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "Wavelength-style, screen-share",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
-   "name": "Telewave",
-   "url": "https://gjeuken.github.io/telewave/",
-   "category": "deduction",
-   "players": "2+",
-   "mode": "one-screen",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "Wavelength-style",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
    "name": "Table Party",
    "url": "https://tableparty.io/",
    "category": "party",
@@ -515,7 +385,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "51 games: Art Fraud, Spectrum, Clover, Thorns, Word Bomb",
+   "notes": "51 games incl. Art Fraud, Spectrum, Clover, Thorns (Skull), Secret Dictator, Word Bomb",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-28"
@@ -620,19 +490,6 @@
    "cost": "free",
    "provenance": "clone",
    "notes": "One device, 2–8, first to 200",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
-   "name": "Thorns (Skull)",
-   "url": "https://tableparty.io/thorns",
-   "category": "party",
-   "players": "3–6",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "Skull clone inside Table Party",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-28"
@@ -1153,6 +1010,19 @@
    "cost": "free",
    "provenance": "clone",
    "notes": "Wavelength, no sign-up",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "netgames.io",
+   "url": "https://netgames.io/games/",
+   "category": "deduction",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "7 games: Werewolf 3–21, Avalon 5–10, Secret Sith 5–10, Spyfall, Codewords, Enigma, Love Letter 2–4",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-28"

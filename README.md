@@ -1,6 +1,6 @@
 # Browser game night
 
-89 links, re-probed 2026-11-28. 6 official builds, 40 independent, 43 unlicensed. Free to play; four have optional paid tiers.
+79 links, re-probed 2026-11-28. 6 official builds, 40 independent, 33 unlicensed. Free to play; four have optional paid tiers.
 Most are room-code games: one person opens a room, everyone else joins on their phone.
 
 `room` = own device per player · `screen` = one shared display · `lobby` = public matchmaking · `async` = turn-based · `official` = publisher build · `clone` = unlicensed copy of a published game · `original` = independent rules. Players is the range the site states; `varies` means it doesn't state one.
@@ -13,7 +13,6 @@ Most are room-code games: one person opens a room, everyone else joins on their 
 | [Charades (generator)](https://charades.app/) | 2+ | screen | original | Word generator, teams |
 | [Codenames (Horsepaste)](https://www.horsepaste.com/) | varies | room | clone | Alt word lists |
 | [Codenames (official)](https://codenames.game/) | varies | room | official | Czech Games Edition build; share room URL |
-| [Codenames Green](https://www.codenamesgreen.com/) | varies | room | clone | Word-list variant |
 | [Fishbowl / Salad Bowl](https://fishbowl-game.com/) | 4+ | room | original | Site states 4 minimum |
 | [Internet Scrabble Club](https://www.isc.ro/) | 2–4 | lobby | clone | Serious Scrabble, signup + invites |
 | [Just One](https://just1.herokuapp.com/) | 3+ | room | clone | Co-op clue-giving; the classic clone |
@@ -44,22 +43,14 @@ Most are room-code games: one person opens a room, everyone else joins on their 
 |---|---|---|---|---|
 | [Avalon.fun](https://avalon.fun/) | 5–10 | room | clone | Simpler Avalon |
 | [Coup Online](https://www.chickenkoup.com/) | 2–6 | room | clone | Coup, share code |
-| [Decrypto (fan)](https://whoawhoa.github.io/decrypto/) | 3–8 | screen | clone | Codes only; screen-share and note-take |
-| [Here to There](https://heretothere.app) | 2+ | screen | clone | Wavelength-style, screen-share |
+| [Decrypto (screen-share)](https://whoawhoa.github.io/decrypto/) | 3–8 | screen | clone | Codes only; screen-share and note-take |
 | [Longwave](https://longwave.web.app/) | 2+ | room | clone | Wavelength, share link |
 | [mafia.gg](https://mafia.gg/) | 4+ | lobby | original | Text-based Mafia |
-| [netgames Avalon](https://netgames.io/games/avalon/) | 5–10 | room | clone | Resistance: Avalon |
-| [netgames Codewords](https://netgames.io/games/codewords/) | 4+ | room | clone | Team Codenames race |
-| [netgames Enigma](https://netgames.io/games/enigma/) | 4+ | room | clone | Decrypto-style |
-| [netgames Love Letter](https://netgames.io/games/love-letter/) | 2–4 | room | clone | Card deduction |
-| [netgames Secret Sith](https://netgames.io/games/secret-sith/) | 5–10 | room | clone | Secret Hitler reskin |
-| [netgames Spyfall](https://netgames.io/games/spyfall/) | 3+ | room | clone | Find the spy |
-| [netgames Werewolf](https://netgames.io/games/onu-werewolf/) | 3–21 | room | clone | One Night Ultimate Werewolf |
+| [netgames.io](https://netgames.io/games/) | varies | room | clone | 7 games: Werewolf 3–21, Avalon 5–10, Secret Sith 5–10, Spyfall, Codewords, Enigma, Love Letter 2–4 |
 | [Pro Avalon](https://www.proavalon.com) | 5–10 | lobby | clone | Avalon with persistent lobbies |
 | [Secret Hitler (ethanl)](https://secret.ethanl.ee/) | 5–10 | room | clone | Board-view implementation |
 | [SpyPals](https://spypals.com/) | 3–12 | room | original | Imposter, Traitor and friends |
 | [Sus Party](https://susparty.com/) | 3–20+ | room | original | Among Us IRL with real-world tasks |
-| [Telewave](https://gjeuken.github.io/telewave/) | 2+ | screen | clone | Wavelength-style |
 | [Traitors](https://snakeout.tannerkrewson.com/) | 3–10 | room | clone | Ex-Snakeout; Resistance-style, no elimination |
 | [Ultimafia](https://ultimafia.com/) | 4+ | lobby | original | Mafia variants |
 | [Wavelength Game](https://wavelengthgame.app/) | varies | room | clone | Wavelength, no sign-up |
@@ -83,9 +74,8 @@ Most are room-code games: one person opens a room, everyone else joins on their 
 | [PLAYROOM](https://playroom-game.com/en) | varies | room | original | 9 games in English, 4-letter code, multilingual |
 | [Rocketcrab](https://rocketcrab.com/) | 2+ | room | original | Platform of phone party games, actively maintained |
 | [Slorp](https://slorp.net/) | 1–10 | room | original | 11 games, no accounts |
-| [Table Party](https://tableparty.io/) | varies | room | clone | 51 games: Art Fraud, Spectrum, Clover, Thorns, Word Bomb |
+| [Table Party](https://tableparty.io/) | varies | room | clone | 51 games incl. Art Fraud, Spectrum, Clover, Thorns (Skull), Secret Dictator, Word Bomb |
 | [Tavernly](https://tavernly.io/) | varies | room | clone | 49 clone titles, rooms + bots |
-| [Thorns (Skull)](https://tableparty.io/thorns) | 3–6 | room | clone | Skull clone inside Table Party |
 | [Twentyroll](https://twentyroll.com/) | 2–12 | room | original | 6 games, one code; host account; $3.99 night pass · paid tier |
 
 ## Cards and boards
