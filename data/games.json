@@ -1026,6 +1026,19 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Flip 7 (flip7cards)",
+   "url": "https://flip7cards.com/",
+   "category": "party",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Account required; solo capped at 5 games/hour, multiplayer free",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
   }
  ],
  "dead": [
