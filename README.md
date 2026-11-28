@@ -1,6 +1,6 @@
 # Browser game night
 
-94 links, re-probed 2026-11-28.
+94 games, 94 live, re-probed 2026-11-28.
 
 ## Word
 
@@ -162,6 +162,6 @@ Nothing else from the 2026 lists is on Board Game Arena.
 | [Jackbox Party Essentials](https://www.netflix.com/games/82089527) | 3–8 | TV or browser | Netflix plan | Fibbage 4, Drawful 2, Quiplash 3; phones as controllers |
 | [MiniMix](https://minimix.games/) | varies | Android | Free | 12 party mini games, Android only |
 | [Psych!](https://play.google.com/store/apps/details?id=com.wb.goog.ellen.psych) | 3–8 | both | Free | Bluffing trivia, Warner Bros |
-| [Spaceteam](https://spaceteam.ca/) | 2–4 | both | Free | Shout commands at each other, same wifi |
+| [Spaceteam](https://sleepingbeastgames.com/projects/spaceteam/) | 2–4 | both | Free | Shout commands at each other, same wifi |
 | [Wavelength](https://www.wavelength.zone/) | 2–10+ | both | Free, packs $0.99–4.99 | Publisher's own app; 610 spectrum cards, no ads |
 

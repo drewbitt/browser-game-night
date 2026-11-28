@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
-"""Lint data/games.json before probing. Catches the failures that don't announce themselves:
-rows that vanish from the README, duplicate entries, invalid enum values, unescaped table pipes."""
-import json, sys
+"""Lint data/games.json before probing.
+
+Catches the failures that never announce themselves: rows that vanish from the README,
+duplicates under a different URL spelling, invalid enum values, table-breaking pipes,
+wrong-shaped player ranges.
+"""
+import json
+import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -11,11 +17,19 @@ import render  # noqa: E402
 CATS = {c for c, _ in render.CATS}
 MODES = set(render.MODE)
 PROVS = set(render.PROV)
+PLAYERS = re.compile(r"^(?:varies|\d+\+|\d+[–-]\d+\+?|—)$")
+REQUIRED = ("name", "url", "category", "players", "mode", "cost", "provenance", "notes")
 errors = []
 
 
 def err(msg):
     errors.append(msg)
+
+
+def norm_url(url: str) -> str:
+    """Same site written two ways is still the same site."""
+    u = re.sub(r"^https?://", "", str(url).lower()).rstrip("/")
+    return re.sub(r"^www\.", "", u)
 
 
 def main() -> int:
@@ -24,38 +38,68 @@ def main() -> int:
     seen_names, seen_urls = {}, {}
 
     for g in games:
-        n = g.get("name", "<unnamed>")
+        n = str(g.get("name", "<unnamed>"))[:60]
+        missing = [k for k in REQUIRED if k not in g]
+        if missing:
+            err(f"{n}: missing {missing}")
         if g.get("category") not in CATS:
             err(f"{n}: category {g.get('category')!r} is not in render.CATS — row would disappear")
         if g.get("mode") not in MODES:
             err(f"{n}: mode {g.get('mode')!r} is not in render.MODE")
         if g.get("provenance") not in PROVS:
             err(f"{n}: provenance {g.get('provenance')!r} is not in render.PROV")
-        if not g.get("url", "").startswith(("http://", "https://")):
+        if not re.match(r"^https?://[^\s]+\.[^\s]+$", str(g.get("url", ""))):
             err(f"{n}: bad url {g.get('url')!r}")
-        if not g.get("notes"):
+        if not str(g.get("notes", "")).strip():
             err(f"{n}: empty notes")
-        for field in ("name", "players", "notes"):
-            if "|" in str(g.get(field, "")):
-                err(f"{n}: pipe in {field} breaks the markdown table")
-        key = g.get("url", "").rstrip("/").lower()
+        if not PLAYERS.match(str(g.get("players", ""))):
+            err(f"{n}: players {g.get('players')!r} is not 'N–M', 'N+', 'varies' or '—'")
+        for field, cap in (("name", 44), ("players", 10), ("notes", 130)):
+            v = str(g.get(field, ""))
+            if len(v) > cap:
+                err(f"{n}: {field} is {len(v)} chars, cap {cap} — table gets unreadable")
+            if "|" in v or "\n" in v:
+                err(f"{n}: {field} contains a pipe or newline and breaks the table")
+        key = norm_url(g.get("url", ""))
         if key in seen_urls:
             err(f"{n}: same url as {seen_urls[key]}")
         seen_urls[key] = n
         if n in seen_names:
             err(f"{n}: duplicate name")
         seen_names[n] = True
+        if g.get("login") not in (None, True, False):
+            err(f"{n}: login must be true/false/absent")
 
     for a in data.get("apps") or []:
-        if "|" in a.get("notes", "") or "|" in a.get("name", ""):
-            err(f"app {a.get('name')}: pipe breaks the table")
+        n = str(a.get("name", "<unnamed>"))
+        for k in ("name", "url", "players", "platform", "price", "notes"):
+            if k not in a:
+                err(f"app {n}: missing {k}")
+        for k in ("name", "notes", "platform", "price"):
+            if "|" in str(a.get(k, "")) or "\n" in str(a.get(k, "")):
+                err(f"app {n}: {k} breaks the table")
+
+    for w in data.get("sdj2026") or []:
+        n = str(w.get("name", "?"))
+        for k in ("name", "award", "note"):
+            if not w.get(k):
+                err(f"award row {n}: missing {k}")
+        if w.get("where") and not str(w["where"]).startswith("http"):
+            err(f"award row {n}: where is not a url")
+
+    bga = data.get("bga") or {}
+    for bucket in ("free", "premium"):
+        for x in bga.get(bucket) or []:
+            if not x.get("name"):
+                err(f"bga.{bucket}: entry without a name")
 
     if errors:
         print(f"{len(errors)} data problem(s):")
         for e in errors:
             print("  " + e)
         return 1
-    print(f"data ok: {len(games)} games, {len(data.get('apps') or [])} apps")
+    print(f"data ok: {len(games)} games, {len(data.get('apps') or [])} apps, "
+          f"{len(data.get('sdj2026') or [])} award rows")
     return 0
 
 

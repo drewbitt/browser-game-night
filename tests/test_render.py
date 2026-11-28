@@ -58,7 +58,8 @@ check("every row has exactly 6 pipes (5 columns)", all(l.count("|") - l.count(r"
 header = out1.splitlines()[2]
 body = out1.split("## Apps")[0]
 rendered = len([l for l in body.splitlines() if l.startswith("| [") or l.startswith("| Pipe")])
-check("header count matches rendered rows", header.startswith(f"{rendered} links"), f"{header} vs {rendered} rows")
+total = int(header.split()[0])
+check("header total matches rendered rows", total == rendered, f"{header} vs {rendered} rows")
 
 print(f"\n{'FAILED ' + str(fails) if fails else 'all render checks passed'}")
 sys.exit(1 if fails else 0)

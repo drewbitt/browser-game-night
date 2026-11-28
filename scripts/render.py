@@ -20,8 +20,14 @@ PROV = {"official": "official", "clone": "clone", "original": "original"}
 
 
 def cell(v) -> str:
-    """Table cells must not contain pipes or newlines."""
-    return " ".join(str(v).split()).replace("|", "\\|")
+    """Plain table cell: no pipes, no newlines, no bracket that could close a link."""
+    return (" ".join(str(v).split())
+            .replace("|", "\\|").replace("[", "\\[").replace("]", "\\]"))
+
+
+def link(label, url) -> str:
+    """A link whose label is escaped but whose target is left intact."""
+    return f"[{cell(label)}]({url})"
 
 
 def main() -> None:
@@ -30,26 +36,29 @@ def main() -> None:
     known = {c for c, _ in CATS}
     games = [g for g in all_games if g["category"] in known]   # header must count what is drawn
     checked = max([g["last_checked"] for g in games if g.get("last_checked")] or [""])
-    ok = sum(1 for g in games if g.get("status") in (None, "ok", "flaky"))
+    ok = sum(1 for g in games if g.get("status") in (None, "ok", "flaky", "moved"))
 
     unknown = sorted({g["category"] for g in all_games} - known)
     if unknown:
         print(f"warning: {len(unknown)} categor(ies) not rendered: {unknown}")
-    out = ["# Browser game night", "", f"{ok} links, re-probed {checked}.", ""]
+    out = ["# Browser game night", "",
+           f"{len(games)} games, {ok} live, re-probed {checked}.", ""]
     for key, title in CATS:
         rows = [g for g in games if g["category"] == key]
         if not rows:
             continue
-        rows.sort(key=lambda g: (g.get("status") != "ok", g["name"].lower()))
+        rows.sort(key=lambda g: (g.get("status") not in (None, "ok", "moved", "flaky"), g["name"].lower()))
         out += [f"## {title}", "", "| Game | Players | How | Type | Notes |", "|---|---|---|---|---|"]
         for g in rows:
-            name = f"[{g['name']}]({g['url']})" if g.get("status") != "dead" else g["name"]
+            name = link(g["name"], g["url"]) if g.get("status") != "dead" else cell(g["name"])
             note = g["notes"] + (" · paid tier" if g["cost"] != "free" else "")
             if g.get("login"):
                 note = "needs an account · " + note
-            if g.get("status") in ("dead", "hijack"):
+            if g.get("status") in ("dead", "hijack", "closed"):
                 note = "**down** · " + note
-            out.append(f"| {cell(name)} | {cell(g['players'])} | {cell(MODE.get(g['mode'], g['mode']))} | "
+            elif g.get("status") == "moved":
+                note = f"**moved** · redirects to {g.get('redirect', '?')} · " + note
+            out.append(f"| {name} | {cell(g['players'])} | {cell(MODE.get(g['mode'], g['mode']))} | "
                        f"{cell(PROV.get(g['provenance'], g['provenance']))} | {cell(note)} |")
         out.append("")
 
@@ -70,18 +79,26 @@ def main() -> None:
     if sdj:
         out += ["## Spiel des Jahres 2026", "", "| Game | Award | Digital |", "|---|---|---|"]
         for s in sdj:
-            where = f"[Board Game Arena]({s['where']})" if s["where"] else "not on Board Game Arena"
-            note = s["note"] + (" · **down**" if s.get("status") in ("dead", "hijack") else "")
-            out.append(f"| {cell(s['name'])} | {cell(s['award'])} | {cell(where)} · {cell(note)} |")
+            where = link("Board Game Arena", s["where"]) if s["where"] else "not on Board Game Arena"
+            tag = {"dead": " · **down**", "hijack": " · **down**", "closed": " · **closed**"}.get(s.get("status"), "")
+            if s.get("status") == "moved":
+                tag = f" · **moved** to {s.get('redirect', '?')}"
+            note = s["note"] + tag
+            out.append(f"| {cell(s['name'])} | {cell(s['award'])} | {where} · {cell(note)} |")
         out += ["", "Nothing else from the 2026 lists is on Board Game Arena.", ""]
 
     apps = data.get("apps") or []
     if apps:
         out += ["## Apps", "", "| App | Players | Platform | Price | Notes |", "|---|---|---|---|---|"]
         for a in sorted(apps, key=lambda x: (x.get("status") != "ok", x["name"].lower())):
-            name = f"[{a['name']}]({a['url']})" if a.get("status") != "dead" else a["name"]
-            note = a["notes"] if a.get("status") in (None, "ok", "flaky") else "**down** · " + a["notes"]
-            out.append(f"| {cell(name)} | {cell(a['players'])} | {cell(a['platform'])} | "
+            name = link(a["name"], a["url"]) if a.get("status") != "dead" else cell(a["name"])
+            if a.get("status") in ("dead", "hijack", "closed"):
+                note = "**down** · " + a["notes"]
+            elif a.get("status") == "moved":
+                note = f"**moved** · redirects to {a.get('redirect', '?')} · " + a["notes"]
+            else:
+                note = a["notes"]
+            out.append(f"| {name} | {cell(a['players'])} | {cell(a['platform'])} | "
                        f"{cell(a['price'])} | {cell(note)} |")
         out.append("")
 

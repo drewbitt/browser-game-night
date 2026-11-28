@@ -13,6 +13,7 @@ PAGES = {
     "/casino": (200, "<title>Best Casino Bonus 2026</title>"),
     "/sloth": (200, "<title>Sloth Party Game - play free</title>"),
     "/de": (200, "<title>Was ist total bei sportwetten Verkauf</title>"),
+    "/tomb": (200, "<title>Game Night (2005&ndash;2023)</title>\n<p>We have shut down.</p>"),
     "/hotstreak": (200, "<title>Hot Streak! A slot-car racing game</title>"),
     "/empty": (200, ""),
     "/404": (404, "<title>Not found</title>"),
@@ -27,6 +28,9 @@ class H(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/redirect":
             self.send_response(302); self.send_header("Location", "/ok"); self.end_headers(); return
+        if self.path == "/offsite":
+            self.send_response(302); self.send_header("Location", f"http://localhost:{self.server.server_address[1]}/ok")
+            self.end_headers(); return
         if self.path == "/hang":
             time.sleep(3); return
         code, body = PAGES.get(self.path, (404, ""))
@@ -56,9 +60,9 @@ def check(label, got, want):
 
 
 for path, want in [
-    ("/ok", "ok"), ("/gate", "flaky"), ("/casino", "hijack"), ("/sloth", "ok"), ("/de", "hijack"),
+    ("/ok", "ok"), ("/gate", "flaky"), ("/casino", "hijack"), ("/sloth", "ok"), ("/de", "hijack"), ("/tomb", "closed"),
     ("/hotstreak", "ok"), ("/empty", "ok"), ("/404", "dead"), ("/410", "dead"),
-    ("/500", "flaky"), ("/429", "flaky"), ("/403", "flaky"), ("/redirect", "ok"),
+    ("/offsite", "moved"), ("/500", "flaky"), ("/429", "flaky"), ("/403", "flaky"), ("/redirect", "ok"),
 ]:
     check(path, verify.probe(base + path, timeout=5)[0], want)
 
