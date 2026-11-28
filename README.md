@@ -1,6 +1,6 @@
 # Browser game night
 
-120 games, 120 live, re-probed 2026-11-28.
+126 games, 126 live, re-probed 2026-11-28.
 
 ## Word
 
@@ -17,6 +17,7 @@
 | [Internet Scrabble Club](https://www.isc.ro/) | 2–4 | lobby | clone | Serious Scrabble, signup + invites |
 | [Just One](https://just1.herokuapp.com/) | 3+ | phones | clone | Co-op clue-giving; the classic clone |
 | [Letter Jam (official)](https://letterjam.game/) | 2–6 | phones | official | Co-op word building by CGE |
+| [Nanagrams](https://nanagrams.io/) | 2–8 | phones | clone | Bananagrams; up to 8 with voice chat, no sign-up |
 | [One Word](https://oneword.games/) | 3–7 | phones | clone | Just One, cleaner UI |
 | [Scattergories Online](https://scattergoriesonline.net/) | varies | phones | clone | Share link; signup for extra categories |
 | [Serpentine](https://serpentinegame.com/) | 2+ | lobby | clone | Real-time Boggle racing |
@@ -31,6 +32,7 @@
 | [Broken Picturephone](https://www.brokenpicturephone.com/) | varies | phones | original | No timer, visible backlog |
 | [DoodleGuesser](https://doodleguesser.com/) | 2–8 | phones | original | 80-second turns, invite link |
 | [Drawasaurus](https://www.drawasaurus.org) | varies | phones | original | Custom words, extra settings |
+| [Drawception](https://drawception.com/) | varies | async | original | Picture telephone with strangers, ten-minute rounds |
 | [Drawgame.io](https://drawgame.io/) | 2–8 | phones | original | Draw and guess, no ads |
 | [Drawphone](https://drawphone.tannerkrewson.com/) | varies | phones | original | Code join, adjustable timer, no colour |
 | [Gartic Phone](https://garticphone.com/) | varies | phones | original | Telephone drawing; the family default |
@@ -57,6 +59,7 @@
 | [Spyfall (spyfall.ch)](https://spyfall.ch/en) | varies | phones | clone | No signup, quick lobby, rounds in the browser |
 | [SpyPals](https://spypals.com/) | 3–12 | phones | original | Imposter, Traitor and friends |
 | [Sus Party](https://susparty.com/) | 3–20+ | phones | original | Among Us IRL with real-world tasks |
+| [Town of Salem](https://www.townofsalem.io/) | varies | lobby | original | needs an account · Mafia-style role chaos in public queues |
 | [Traitors](https://snakeout.tannerkrewson.com/) | 3–10 | phones | clone | Ex-Snakeout; Resistance-style, no elimination |
 | [Ultimafia](https://ultimafia.com/) | 4+ | lobby | original | Mafia variants |
 | [Undercover Word](https://undercoverword.com/) | 4–10 | phones | clone | Undercover / Who's the Spy, guest play |
@@ -93,6 +96,7 @@
 | [Table Party](https://tableparty.io/) | varies | phones | clone | 51 games incl. Art Fraud, Spectrum, Clover, Thorns (Skull), Secret Dictator, Word Bomb |
 | [Tavernly](https://tavernly.io/) | varies | phones | clone | 49 clone titles, rooms + bots |
 | [Twentyroll](https://twentyroll.com/) | 2–12 | phones | original | 6 games, one code; host account; $3.99 night pass · paid tier |
+| [Wits & Wagers](https://witswagers.live/) | varies | phones | clone | Betting trivia: closest guess wins, no need to be right |
 
 ## Cards and boards
 
@@ -123,6 +127,7 @@
 | [PlayDrift Dominoes](https://dominoes.playdrift.com/) | varies | lobby | original | Dominoes with strangers: draw, block, all-fives |
 | [PlayHex](https://playhex.org/) | 2 | lobby | original | Hex; open source, play people or bots |
 | [PlayingCards.io](https://playingcards.io/) | 1–20 | phones | original | Room codes, custom tables · paid tier |
+| [Qwixx Online](https://qwixx.online/) | varies | 1 screen | clone | Roll-and-write sheets on one device; unaffiliated build |
 | [Richup](https://richup.io/) | 2–8 | phones | clone | Monopoly clone |
 | [Set with Friends](https://setwithfriends.com/) | 2+ | phones | clone | Real-time Set |
 | [Simple Card Games](https://www.simplecardgames.com/) | 2–4 | phones | original | Spades, hearts, euchre, no sign-up |
@@ -147,6 +152,7 @@
 | [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | clone | Innovation |
 | [Mattle](https://mattle.online/) | varies | phones | clone | Splendor, 6 nimmt!, Take 5 reimplementations + clock tool |
 | [PlayOK](https://www.playok.com/) | 2+ | lobby | original | Classic card/board games |
+| [Screentop](https://screentop.gg/) | varies | lobby | original | needs an account · Browser tabletop: Ahoy, Beacon Patrol, Codex, City of Winter |
 | [Tabletopia](https://tabletopia.com/) | 2+ | phones | official | needs an account · 2,500 titles; free tier limits tables |
 | [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | clone | Terra Mystica |
 | [VirtualTabletop.io](https://virtualtabletop.io/) | varies | phones | original | Browser game table, room codes |

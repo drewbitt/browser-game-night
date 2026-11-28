@@ -1573,6 +1573,86 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Screentop",
+   "url": "https://screentop.gg/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Browser tabletop: Ahoy, Beacon Patrol, Codex, City of Winter",
+   "login": true,
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Nanagrams",
+   "url": "https://nanagrams.io/",
+   "category": "word",
+   "players": "2–8",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Bananagrams; up to 8 with voice chat, no sign-up",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Qwixx Online",
+   "url": "https://qwixx.online/",
+   "category": "board",
+   "players": "varies",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Roll-and-write sheets on one device; unaffiliated build",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Drawception",
+   "url": "https://drawception.com/",
+   "category": "drawing",
+   "players": "varies",
+   "mode": "async",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Picture telephone with strangers, ten-minute rounds",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Town of Salem",
+   "url": "https://www.townofsalem.io/",
+   "category": "deduction",
+   "players": "varies",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Mafia-style role chaos in public queues",
+   "login": true,
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Wits & Wagers",
+   "url": "https://witswagers.live/",
+   "category": "party",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Betting trivia: closest guess wins, no need to be right",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
   }
  ],
  "dead": [
@@ -1729,6 +1809,13 @@
    "use": "serpentinegame.com",
    "status": "flaky",
    "http": 0
+  },
+  {
+   "url": "https://carcassonne.online/",
+   "why": "domain resold — now a French real-estate sim",
+   "use": "BGA carries Carcassonne",
+   "status": "hijack",
+   "http": 200
   }
  ],
  "apps": [
