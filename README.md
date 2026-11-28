@@ -1,6 +1,6 @@
 # Browser game night
 
-130 games, 130 live, re-probed 2026-11-28.
+134 games, 134 live, re-probed 2026-11-28.
 
 ## Word
 
@@ -24,6 +24,7 @@
 | [StopotS](https://stopots.com/en/) | varies | phones | clone | Stop / Scattergories category race, rounds at a time |
 | [Taboo (word generator)](https://playtaboo.com/) | 2+ | 1 screen | clone | No rooms; screen-share the word |
 | [Taboo Party](https://tabooparty.online/) | 4+ | phones | clone | Taboo, room code, guest play |
+| [The Wiki Game](https://www.thewikigame.com/) | varies | phones | original | Wikipedia link race, room codes |
 
 ## Drawing
 
@@ -37,6 +38,7 @@
 | [Drawphone](https://drawphone.tannerkrewson.com/) | varies | phones | original | Code join, adjustable timer, no colour |
 | [Gartic Phone](https://garticphone.com/) | varies | phones | original | Telephone drawing; the family default |
 | [Imposketch](https://imposketch.io/) | 3–8 | phones | original | Impostor drawing, ~4 min rounds, QR join |
+| [LetsDrawIt](https://letsdraw.it/) | varies | phones | original | Guess n Draw, drawing contest and copy-the-picture, rooms |
 | [Sketch with Friends](https://sketchwithfriends.com/) | 2–10 | phones | original | Pictionary, party modifiers |
 | [Sketchful.io](https://sketchful.io/) | varies | phones | original | Skribbl alternative, custom words |
 | [skribbl.io](https://skribbl.io/) | 2–20 | phones | original | Private rooms, custom words, 20 languages |
@@ -49,6 +51,7 @@
 | [Clocktower Online](https://clocktower.online/) | varies | phones | clone | Blood on the Clocktower town square and grimoire for the storyteller |
 | [Coup Online](https://www.chickenkoup.com/) | 2–6 | phones | clone | Coup, share code |
 | [Decrypto (screen-share)](https://whoawhoa.github.io/decrypto/) | 3–8 | 1 screen | clone | Codes only; screen-share and note-take |
+| [Decryptr](https://www.decryptr.io/) | varies | phones | clone | Decrypto by invite link; type a nickname, no account |
 | [Kaboom](https://www.playkaboom.com/) | varies | phones | clone | Two Rooms and a Boom; roles dealt to each phone |
 | [Longwave](https://longwave.web.app/) | 2+ | phones | clone | Wavelength, share link |
 | [mafia.gg](https://mafia.gg/) | 4+ | lobby | original | Text-based Mafia |
@@ -91,6 +94,7 @@
 | [Out of Context](https://outofcontext.party/) | 2+ | phones | original | Jackbox- and Telestrations-style mini-game suite |
 | [PlayNinja](https://playninja.co/games) | varies | phones | original | Party games incl. No Thanks!; link only, no account |
 | [PLAYROOM](https://playroom-game.com/en) | varies | phones | original | 9 games in English, 4-letter code, multilingual |
+| [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) | varies | phones | clone | Cards Against Humanity clone; the long-running one |
 | [Quack Stanley](https://quackstanley.net/) | varies | phones | original | Snake Oil-style pitch game; phones in the room, no install |
 | [Rocketcrab](https://rocketcrab.com/) | 2+ | phones | original | Platform of phone party games, actively maintained |
 | [Scam With Your Friends](https://scam.gamefun.world/) | 1–4 | phones | clone | Co-op call-centre sim for up to four; voice chat built in |

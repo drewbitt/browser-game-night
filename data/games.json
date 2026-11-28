@@ -1706,6 +1706,58 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-28"
+  },
+  {
+   "name": "LetsDrawIt",
+   "url": "https://letsdraw.it/",
+   "category": "drawing",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Guess n Draw, drawing contest and copy-the-picture, rooms",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Decryptr",
+   "url": "https://www.decryptr.io/",
+   "category": "deduction",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Decrypto by invite link; type a nickname, no account",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Pretend You're Xyzzy",
+   "url": "https://pyx-1.pretendyoure.xyz/",
+   "category": "party",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Cards Against Humanity clone; the long-running one",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "The Wiki Game",
+   "url": "https://www.thewikigame.com/",
+   "category": "word",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Wikipedia link race, room codes",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
   }
  ],
  "dead": [
@@ -1761,7 +1813,7 @@
   {
    "url": "https://allbad.cards/",
    "why": "domain gone",
-   "use": "bad.cards",
+   "use": "now at pyx-1.pretendyoure.xyz",
    "status": "flaky",
    "http": 0
   },
@@ -1874,6 +1926,13 @@
    "url": "https://hotstreak.online/",
    "why": "casino/slots squatter, not the Spiel des Jahres game",
    "use": "Take Time and Toy Battle are on BGA; Hot Streak has no free web build",
+   "status": "hijack",
+   "http": 200
+  },
+  {
+   "url": "https://apppearl.com/",
+   "why": "Norwegian casino affiliate site; was listed as a game host",
+   "use": "no replacement needed",
    "status": "hijack",
    "http": 200
   }
