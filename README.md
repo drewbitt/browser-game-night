@@ -1,6 +1,6 @@
 # Browser game night
 
-140 games, 140 live, re-probed 2026-11-28.
+149 games, 149 live, re-probed 2026-11-28.
 
 ## Word
 
@@ -8,23 +8,32 @@
 |---|---|---|---|---|
 | [5 Second Rule](https://5second.app/) | 2+ | 1 screen | clone | Prompt generator |
 | [Boggle Wizard](https://bogglewizard.net/) | varies | phones | clone | Boggle 3x3 and 4x4; guest play, custom matches |
+| [Chameleon (Find the Fox)](https://find-the-fox.com/) | 3–12 | phones | clone | Everyone shares the secret word but the chameleon |
 | [Charades (generator)](https://charades.app/) | 2+ | 1 screen | original | Word generator, teams |
 | [Codenames (Horsepaste)](https://www.horsepaste.com/) | varies | phones | clone | Horsepaste word lists, no account |
 | [Codenames (official)](https://codenames.game/) | varies | phones | official | Czech Games Edition build; share room URL |
+| [Cross with Friends](https://www.crosswithfriends.com/) | varies | phones | original | Co-op crossword solving in real time |
+| [Crosswords Arena](https://crosswordsarena.com/en) | 2 | phones | original | Head-to-head crossword duel, two players |
 | [eWord Challenge](https://www.ewordchallenge.net/) | varies | phones | clone | Boggle; guest play or invite friends to a private game |
 | [FateRound](https://fateround.com/games/wordle) | 2+ | phones | clone | Wordle race and other room-code word games |
 | [Fishbowl / Salad Bowl](https://fishbowl-game.com/) | 4+ | phones | original | Site states 4 minimum |
+| [Imposter](https://imposter.app/online/) | varies | phones | original | Secret word, clues, one player bluffing; room codes |
 | [Internet Scrabble Club](https://www.isc.ro/) | 2–4 | lobby | clone | Serious Scrabble, signup + invites |
 | [Just One](https://just1.herokuapp.com/) | 3+ | phones | clone | Co-op clue-giving; the classic clone |
 | [Letter Jam (official)](https://letterjam.game/) | 2–6 | phones | official | Co-op word building by CGE |
+| [Lexulous](https://lexulous.com/) | varies | async | clone | Scrabble-style, turn by turn or by email |
 | [Nanagrams](https://nanagrams.io/) | 2–8 | phones | clone | Bananagrams; up to 8 with voice chat, no sign-up |
 | [One Word](https://oneword.games/) | 3–7 | phones | clone | Just One, cleaner UI |
+| [Planet Crossword](https://hovercats.gg/) | varies | phones | original | Collaborative crossword; free to play |
+| [PlayScrabble](https://playscrabble.com/) | varies | phones | clone | Scrabble vs friends, strangers or the computer |
+| [Quiz & Bluff](https://quizandbluff.com/en/) | varies | phones | clone | Balderdash by another name; no account needed |
 | [Scattergories Online](https://scattergoriesonline.net/) | varies | phones | clone | Share link; signup for extra categories |
 | [Serpentine](https://serpentinegame.com/) | 2+ | lobby | clone | Real-time Boggle racing |
 | [StopotS](https://stopots.com/en/) | varies | phones | clone | Stop / Scattergories category race, rounds at a time |
 | [Taboo (word generator)](https://playtaboo.com/) | 2+ | 1 screen | clone | No rooms; screen-share the word |
 | [Taboo Party](https://tabooparty.online/) | 4+ | phones | clone | Taboo, room code, guest play |
 | [The Wiki Game](https://www.thewikigame.com/) | varies | phones | original | Wikipedia link race, room codes |
+| [Woogles](https://woogles.io/) | 2 | lobby | original | Competitive Scrabble rulesets, free and open source |
 
 ## Drawing
 
