@@ -17,6 +17,7 @@ DATA = ROOT / "data" / "games.json"
 UA = {"User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
                     "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"}
 BAD_TITLE = re.compile(r"casino|betting|bookmaker|slot|porn|escort|viagra|loan|rehab", re.I)
+GATE = re.compile(r"just a moment|one moment, please|attention required|access denied|captcha|verify you are human|cloudflare", re.I)
 CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
@@ -28,7 +29,12 @@ def probe(url: str):
         body = r.read(80000).decode("utf8", "ignore")
         m = re.search(r"<title[^>]*>(.*?)</title>", body, re.S | re.I)
         title = re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
-        status = "hijack" if BAD_TITLE.search(title) else "ok"
+        if BAD_TITLE.search(title):
+            status = "hijack"
+        elif GATE.search(title):
+            status = "flaky"          # bot wall, not proof of death
+        else:
+            status = "ok"
         return status, r.status, title[:100]
     except urllib.error.HTTPError as e:
         status = "dead" if e.code in (404, 410, 451) else "flaky"
@@ -49,7 +55,7 @@ def main() -> int:
         results = list(ex.map(lambda g: probe(g["url"]), games))
     counts = {}
     for g, (status, code, title) in zip(games, results):
-        g["status"], g["http"], g["title"], g["last_checked"] = status, code, title, today
+        g["status"], g["http"], g["last_checked"] = status, code, today
         counts[status] = counts.get(status, 0) + 1
     DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
     print(f"{today}: " + ", ".join(f"{k}={v}" for k, v in sorted(counts.items())))

@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: verify-links
+  cancel-in-progress: false
+
 jobs:
   probe:
     runs-on: ubuntu-latest
