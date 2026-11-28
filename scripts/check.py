@@ -70,11 +70,14 @@ def main() -> int:
         if g.get("login") not in (None, True, False):
             err(f"{n}: login must be true/false/absent")
 
+    PLATFORMS = {"iOS", "Android", "iOS + Android", "iOS + Android + web", "TV or browser"}
     for a in data.get("apps") or []:
         n = str(a.get("name", "<unnamed>"))
         for k in ("name", "url", "players", "platform", "price", "notes"):
             if k not in a:
                 err(f"app {n}: missing {k}")
+        if a.get("platform") not in PLATFORMS:
+            err(f"app {n}: platform {a.get('platform')!r} is not one of {sorted(PLATFORMS)}")
         for k in ("name", "notes", "platform", "price"):
             if "|" in str(a.get(k, "")) or "\n" in str(a.get(k, "")):
                 err(f"app {n}: {k} breaks the table")
@@ -86,6 +89,16 @@ def main() -> int:
                 err(f"award row {n}: missing {k}")
         if w.get("where") and not str(w["where"]).startswith("http"):
             err(f"award row {n}: where is not a url")
+
+    for x in data.get("dead") or []:
+        if not x.get("url") or not x.get("why"):
+            err(f"dead entry without url/why: {x}")
+        if x.get("status") not in {"dead", "hijack", "closed", "flaky", "moved"}:
+            err(f"dead entry {x.get('url')}: status {x.get('status')!r} not in the ledger vocabulary")
+    live = {norm_url(g.get("url", "")) for g in games}
+    for a in data.get("apps") or []:
+        if norm_url(a.get("url", "")) in live:
+            err(f"app {a['name']}: same url as a game row")
 
     bga = data.get("bga") or {}
     for bucket in ("free", "premium"):

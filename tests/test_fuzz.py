@@ -112,7 +112,8 @@ if out:
     check_("no injected link escaped its cell", not _re.search(r"(?<!\\)\]\(http://evil\.example\)", out))
     body = out.split("## Apps")[0]
     drawn = len([l for l in body.splitlines()
-                 if l.startswith("| ") and not l.startswith("|---") and not l.startswith("| Game")])
+                 if l.startswith("| ") and not l.startswith("|---")
+                 and not l.startswith("| Game") and not l.startswith("| Site")])
     header = int(out.splitlines()[2].split()[0])
     check_("header total equals drawn rows", header == drawn, f"{header} vs {drawn}")
 

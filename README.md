@@ -9,7 +9,7 @@
 | [5 Second Rule](https://5second.app/) | 2+ | 1 screen | clone | Prompt generator |
 | [Boggle Wizard](https://bogglewizard.net/) | varies | phones | clone | Boggle 3x3 and 4x4; guest play, custom matches |
 | [Charades (generator)](https://charades.app/) | 2+ | 1 screen | original | Word generator, teams |
-| [Codenames (Horsepaste)](https://www.horsepaste.com/) | varies | phones | clone | Alt word lists |
+| [Codenames (Horsepaste)](https://www.horsepaste.com/) | varies | phones | clone | Horsepaste word lists, no account |
 | [Codenames (official)](https://codenames.game/) | varies | phones | official | Czech Games Edition build; share room URL |
 | [eWord Challenge](https://www.ewordchallenge.net/) | varies | phones | clone | Boggle; guest play or invite friends to a private game |
 | [FateRound](https://fateround.com/games/wordle) | 2+ | phones | clone | Wordle race and other room-code word games |
@@ -47,7 +47,7 @@
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
-| [Avalon.fun](https://avalon.fun/) | 5–10 | phones | clone | Simpler Avalon |
+| [Avalon.fun](https://avalon.fun/) | 5–10 | phones | clone | Avalon, lighter UI |
 | [Clocktower Online](https://clocktower.online/) | varies | phones | clone | Blood on the Clocktower town square and grimoire for the storyteller |
 | [Coup Online](https://www.chickenkoup.com/) | 2–6 | phones | clone | Coup, share code |
 | [Decrypto (screen-share)](https://whoawhoa.github.io/decrypto/) | 3–8 | 1 screen | clone | Codes only; screen-share and note-take |
@@ -59,12 +59,12 @@
 | [One Night (browser)](https://onuw-online.com/) | 3–12 | phones | clone | Free browser ONUW; Bezier's iOS app is also free |
 | [Pro Avalon](https://www.proavalon.com) | 5–10 | lobby | clone | Avalon with persistent lobbies |
 | [Secret Hitler (ethanl)](https://secret.ethanl.ee/) | 5–10 | phones | clone | Board-view implementation |
-| [Spyfall (spyfall.ch)](https://spyfall.ch/en) | varies | phones | clone | No signup, quick lobby, rounds in the browser |
+| [Spyfall Online](https://spyfall.ch/en) | varies | phones | clone | No signup, quick lobby, rounds in the browser |
 | [SpyPals](https://spypals.com/) | 3–12 | phones | original | Imposter, Traitor and friends |
 | [Sus Party](https://susparty.com/) | 3–20+ | phones | original | Among Us IRL with real-world tasks |
 | [Town of Salem](https://www.townofsalem.io/) | varies | lobby | original | needs an account · Mafia-style role chaos in public queues |
 | [Traitors](https://snakeout.tannerkrewson.com/) | 3–10 | phones | clone | Ex-Snakeout; Resistance-style, no elimination |
-| [Ultimafia](https://ultimafia.com/) | 4+ | lobby | original | Mafia variants |
+| [Ultimafia](https://ultimafia.com/) | 4+ | lobby | original | Mafia variants with public tables |
 | [Undercover Word](https://undercoverword.com/) | 4–10 | phones | clone | Undercover / Who's the Spy, guest play |
 | [Wavelength Game](https://wavelengthgame.app/) | varies | phones | clone | Wavelength, no sign-up |
 | [werewolv.es](https://werewolv.es/) | 4+ | lobby | original | Real-time Werewolf |
@@ -78,8 +78,8 @@
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | phones | clone | Unofficial table for the 2025 SdJ winner |
 | [Cards Against Formality](https://www.cardsagainstformality.io/) | varies | phones | clone | Unofficial CAH; make a room, share the link; 23 languages |
 | [Flip 7 (flip7cards)](https://flip7cards.com/) | 3–8 | phones | clone | Account required; solo capped at 5 games/hour, multiplayer free |
-| [Flip 7 (OnRender)](https://flip7-8s4c.onrender.com) | 3–8 | phones | clone | No login; ships 100-card deck (official 94) |
 | [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | 1 screen | clone | One device, 2–8, first to 200 |
+| [Flip 7 (room codes)](https://flip7-8s4c.onrender.com) | 3–8 | phones | clone | No login; ships 100-card deck (official 94) |
 | [FunClubGroup](https://funclubgroup.com/) | varies | phones | original | Trivia, bingo, spin wheel, no signup |
 | [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games, 5-char code, AI solo mode |
 | [GameBuddies](https://gamebuddies.io/) | 2+ | phones | clone | Bingo, Letter Rush, Schooled!, WereBuddies |
@@ -130,7 +130,7 @@
 | [Lichess](https://lichess.org/) | 2 | lobby | original | Chess; ad-free and open source, no paywalls |
 | [lidraughts](https://lidraughts.org/) | 2 | lobby | original | Draughts and checkers variants; free, open source |
 | [Mahjong4Friends](https://mahjong4friends.com/) | 4 | phones | original | American (NMJL) or Chinese mahjong; rooms or bots |
-| [Monopoly (monopoly-game.io)](https://monopoly-game.io/en) | 2–5 | lobby | clone | Guest play, no registration; real-time rooms |
+| [Monopoly Online](https://monopoly-game.io/en) | 2–5 | lobby | clone | Guest play, no registration; real-time rooms |
 | [Online Board Gamers](https://www.onlineboardgamers.com/) | varies | async | clone | needs an account · Splotter catalogue: Food Chain Magnate, Indonesia, Antiquity |
 | [opolyx](https://www.opolyx.com/) | varies | lobby | clone | Monopoly-style with nine modes, friends or bots |
 | [PaperGames.io](https://papergames.io/en/) | 2+ | phones | original | Chess, checkers, battleship, connect 4, backgammon, reversi |
@@ -142,7 +142,7 @@
 | [PlayStrategy](https://playstrategy.org/) | 2 | lobby | original | Chess, draughts, Go, backgammon and variants; free, open source |
 | [Qwixx Online](https://qwixx.online/) | varies | 1 screen | clone | Roll-and-write sheets on one device; unaffiliated build |
 | [Rally the Troops](https://rally-the-troops.com/) | 2 | async | clone | needs an account · Wargames, invite or lobby, no ads |
-| [Richup](https://richup.io/) | 2–8 | phones | clone | Monopoly clone |
+| [Richup](https://richup.io/) | 2–8 | phones | clone | Monopoly with trading, no account |
 | [Set with Friends](https://setwithfriends.com/) | 2+ | phones | clone | Real-time Set |
 | [Simple Card Games](https://www.simplecardgames.com/) | 2–4 | phones | original | Spades, hearts, euchre, no sign-up |
 | [Swords and Ravens](https://swordsandravens.net/) | 3–6 | async | clone | needs an account · A Game of Thrones BG, 2nd ed plus all three expansions |
@@ -152,14 +152,14 @@
 
 ## Platforms
 
-| Game | Players | How | Type | Notes |
+| Site | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [18xx.games](https://18xx.games) | 2–12 | async | clone | 18xx rail games |
 | [Board Game Arena](https://boardgamearena.com/) | varies | phones | official | needs an account · ~1,470 licensed games; Premium unlocks some tables · paid tier |
 | [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Server-based board games |
 | [BoardSpace](https://boardspace.net/) | varies | lobby | original | needs an account · Long-running catalogue of abstracts and strategy games; account to play |
-| [BrettspielWelt](http://www.brettspielwelt.de/Spiele/) | 2+ | lobby | official | needs an account · German portal, huge catalogue |
-| [Dominion Online](https://dominion.games/) | 2–4 | phones | official | needs an account · Official Dominion · paid tier |
+| [BrettspielWelt](https://www.brettspielwelt.de/) | 2+ | lobby | official | needs an account · German portal, huge catalogue |
+| [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official Dominion · paid tier |
 | [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | phones | original | Open-source board games |
 | [FunNode](https://www.funnode.com) | 2+ | lobby | original | Liar's dice, hearts, pool |
 | [Hanab Live](https://hanab.live) | 2–5 | phones | clone | Hanabi |
@@ -171,8 +171,6 @@
 | [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | clone | Terra Mystica |
 | [VirtualTabletop.io](https://virtualtabletop.io/) | varies | phones | original | Browser game table, room codes |
 | [Yucata](https://www.yucata.de/en) | varies | async | official | needs an account · Turn-based, licensed catalogue |
-
-Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; a weekly action commits the result.
 
 ## Free on Board Game Arena
 
@@ -203,14 +201,16 @@ Nothing else from the 2026 lists is on Board Game Arena.
 | App | Players | Platform | Price | Notes |
 |---|---|---|---|---|
 | [Charades](https://apps.apple.com/us/app/charades-family-party-game/id1453837845) | 2+ | iOS | Free | One phone passed around, team scoring |
-| [Chwazi](https://play.google.com/store/apps/details?id=com.tendadigital.chwaziApp) | — | both | Free | Fingers on screen, picks who starts |
-| [Codenames](https://www.czechgames.com/games/codenames-app/) | 2–8+ | both | $4.99 | Official CGE app |
-| [Evil Apples](https://www.evilapples.com/) | 3+ | both | Free | Cards Against Humanity style, adult |
-| [Heads Up!](https://apps.apple.com/us/app/heads-up/id623592465) | 2+ | iOS, Android | $1.99 | One phone on the forehead, team scoring |
+| [Chwazi](https://play.google.com/store/apps/details?id=com.tendadigital.chwaziApp) | — | iOS + Android | Free | Fingers on screen, picks who starts |
+| [Codenames](https://www.czechgames.com/games/codenames-app/) | 2–8+ | iOS + Android | $4.99 | Official CGE app |
+| [Evil Apples](https://www.evilapples.com/) | 3+ | iOS + Android | Free | Cards Against Humanity style, adult |
+| [Heads Up!](https://apps.apple.com/us/app/heads-up/id623592465) | 2+ | iOS + Android | $1.99 | One phone on the forehead, team scoring |
 | [Jackbox Party Essentials](https://www.netflix.com/games/82089527) | 3–8 | TV or browser | Netflix plan | Fibbage 4, Drawful 2, Quiplash 3; phones as controllers |
 | [MiniMix](https://minimix.games/) | varies | Android | Free | 12 party mini games, Android only |
-| [Plato](https://apps.apple.com/us/app/plato-fun-multiplayer-games/id1054747306) | varies | iOS, Android, web | Free | 50+ games: chess, ludo, cards, social deduction |
-| [Psych!](https://play.google.com/store/apps/details?id=com.wb.goog.ellen.psych) | 3–8 | both | Free | Bluffing trivia, Warner Bros |
-| [Spaceteam](https://sleepingbeastgames.com/projects/spaceteam/) | 2–4 | both | Free | Shout commands at each other, same wifi |
-| [Wavelength](https://www.wavelength.zone/) | 2–10+ | both | Free, packs $0.99–4.99 | Publisher's own app; 610 spectrum cards, no ads |
+| [Plato](https://apps.apple.com/us/app/plato-fun-multiplayer-games/id1054747306) | varies | iOS + Android + web | Free | 50+ games: chess, ludo, cards, social deduction |
+| [Psych!](https://play.google.com/store/apps/details?id=com.wb.goog.ellen.psych) | 3–8 | iOS + Android | Free | Bluffing trivia, Warner Bros |
+| [Spaceteam](https://sleepingbeastgames.com/projects/spaceteam/) | 2–4 | iOS + Android | Free | Shout commands at each other, same wifi |
+| [Wavelength](https://www.wavelength.zone/) | 2–10+ | iOS + Android | Free, packs $0.99–4.99 | Publisher's own app; 610 spectrum cards, no ads |
+
+Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; a weekly action commits the result.
 

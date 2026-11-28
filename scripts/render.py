@@ -48,7 +48,8 @@ def main() -> None:
         if not rows:
             continue
         rows.sort(key=lambda g: (g.get("status") not in (None, "ok", "moved", "flaky"), g["name"].lower()))
-        out += [f"## {title}", "", "| Game | Players | How | Type | Notes |", "|---|---|---|---|---|"]
+        head = "Site" if key == "platform" else "Game"
+        out += [f"## {title}", "", f"| {head} | Players | How | Type | Notes |", "|---|---|---|---|---|"]
         for g in rows:
             name = link(g["name"], g["url"]) if g.get("status") != "dead" else cell(g["name"])
             note = g["notes"] + (" · paid tier" if g["cost"] != "free" else "")
@@ -61,9 +62,6 @@ def main() -> None:
             out.append(f"| {name} | {cell(g['players'])} | {cell(MODE.get(g['mode'], g['mode']))} | "
                        f"{cell(PROV.get(g['provenance'], g['provenance']))} | {cell(note)} |")
         out.append("")
-
-    out += ["Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; "
-            "a weekly action commits the result.", ""]
 
     bga = data.get("bga") or {}
     if bga:
@@ -102,6 +100,8 @@ def main() -> None:
                        f"{cell(a['price'])} | {cell(note)} |")
         out.append("")
 
+    out += ["Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; "
+            "a weekly action commits the result.", ""]
     (ROOT / "README.md").write_text("\n".join(out) + "\n")
     print(f"README.md: {len(games)} games ({ok} ok)")
 
