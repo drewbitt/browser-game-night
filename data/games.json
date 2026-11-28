@@ -11,7 +11,7 @@
    "notes": "Co-op clue-giving; the classic clone",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "just one!"
   },
   {
@@ -25,49 +25,49 @@
    "notes": "Just One, cleaner UI",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "One Word"
   },
   {
    "name": "Codenames (official)",
    "url": "https://codenames.game/",
    "category": "word",
-   "players": "4+",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "official",
    "notes": "Czech Games Edition build; share room URL",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Codenames Online"
   },
   {
    "name": "Codenames (Horsepaste)",
    "url": "https://www.horsepaste.com/",
    "category": "word",
-   "players": "4+",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "fan",
    "notes": "Alt word lists",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Codenames - Play Online"
   },
   {
    "name": "Codenames Green",
    "url": "https://www.codenamesgreen.com/",
    "category": "word",
-   "players": "4+",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "fan",
    "notes": "Word-list variant",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Codenames Green"
   },
   {
@@ -81,7 +81,7 @@
    "notes": "Co-op word building by CGE",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Letter Jam Online - a cooperative word game"
   },
   {
@@ -95,21 +95,21 @@
    "notes": "Real-time Boggle racing",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Serpentine - Play Boggle Online With Your Friends!"
   },
   {
    "name": "Scattergories Online",
    "url": "https://scattergoriesonline.net/",
    "category": "word",
-   "players": "2–34",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "fan",
    "notes": "Share link; signup for extra categories",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Categories word game - online game"
   },
   {
@@ -120,10 +120,10 @@
    "mode": "room",
    "cost": "free",
    "provenance": "fan",
-   "notes": "Three-round guessing party game",
+   "notes": "Site states 4 minimum",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Play the Fishbowl Game (aka Salad Bowl) - Online & Free"
   },
   {
@@ -137,7 +137,7 @@
    "notes": "Serious Scrabble, signup + invites",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Internet Scrabble Club - play scrabble online"
   },
   {
@@ -151,7 +151,7 @@
    "notes": "No rooms; screen-share the word",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": ""
   },
   {
@@ -165,7 +165,7 @@
    "notes": "Word generator, teams",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": ""
   },
   {
@@ -179,21 +179,21 @@
    "notes": "Prompt generator",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": ""
   },
   {
    "name": "Gartic Phone",
    "url": "https://garticphone.com/",
    "category": "drawing",
-   "players": "4+",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "fan",
    "notes": "Telephone drawing; the family default",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Gartic Phone - The Telephone Game"
   },
   {
@@ -207,63 +207,63 @@
    "notes": "Private rooms, custom words, 20 languages",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "skribbl - Free Multiplayer Drawing &amp; Guessing Game"
   },
   {
    "name": "Sketchful.io",
    "url": "https://sketchful.io/",
    "category": "drawing",
-   "players": "2+",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "fan",
    "notes": "Skribbl alternative, custom words",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Sketchful.io - Multiplayer Drawing and Guessing Pictionary Game"
   },
   {
    "name": "Drawasaurus",
    "url": "https://www.drawasaurus.org",
    "category": "drawing",
-   "players": "2+",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "fan",
    "notes": "Custom words, extra settings",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Drawasaurus – Multiplayer drawing &amp; guessing game!"
   },
   {
    "name": "Drawphone",
    "url": "https://drawphone.tannerkrewson.com/",
    "category": "drawing",
-   "players": "4+",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "fan",
    "notes": "Code join, adjustable timer, no colour",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Drawphone"
   },
   {
    "name": "Broken Picturephone",
    "url": "https://www.brokenpicturephone.com/",
    "category": "drawing",
-   "players": "3+",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "fan",
    "notes": "No timer, visible backlog",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Broken Picturephone"
   },
   {
@@ -277,7 +277,7 @@
    "notes": "Impostor drawing, ~4 min rounds, QR join",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": ""
   },
   {
@@ -291,7 +291,7 @@
    "notes": "One Night Ultimate Werewolf",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "One Night Ultimate Werewolf - netgames.io"
   },
   {
@@ -305,7 +305,7 @@
    "notes": "Resistance: Avalon",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Avalon - netgames.io"
   },
   {
@@ -319,7 +319,7 @@
    "notes": "Secret Hitler reskin",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Secret Sith - A game based on Secret Hitler - netgames.io"
   },
   {
@@ -333,7 +333,7 @@
    "notes": "Find the spy",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Spyfall - netgames.io"
   },
   {
@@ -347,7 +347,7 @@
    "notes": "Team Codenames race",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Codewords - A game based on Codenames - netgames.io"
   },
   {
@@ -361,7 +361,7 @@
    "notes": "Decrypto-style",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Enigma - A game based on Decrypto - netgames.io"
   },
   {
@@ -375,7 +375,7 @@
    "notes": "Card deduction",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Love Letter - netgames.io"
   },
   {
@@ -389,7 +389,7 @@
    "notes": "Ex-Snakeout; Resistance-style, no elimination",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Traitors: A Free Traitor Game to Play Online with Friends"
   },
   {
@@ -403,7 +403,7 @@
    "notes": "Avalon with persistent lobbies",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Play The Resistance Avalon Online!"
   },
   {
@@ -417,7 +417,7 @@
    "notes": "Simpler Avalon",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Play Avalon Online!"
   },
   {
@@ -431,7 +431,7 @@
    "notes": "Real-time Werewolf",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Play Werewolf Online in Your Browser | werewolv.es"
   },
   {
@@ -445,7 +445,7 @@
    "notes": "Mafia variants",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Ultimafia — Free Online Mafia &amp; Social Deduction Games"
   },
   {
@@ -459,7 +459,7 @@
    "notes": "Text-based Mafia",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": ""
   },
   {
@@ -473,7 +473,7 @@
    "notes": "Coup, share code",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Coup Online"
   },
   {
@@ -487,7 +487,7 @@
    "notes": "Board-view implementation",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Secret Hitler"
   },
   {
@@ -501,7 +501,7 @@
    "notes": "Codes only; screen-share and note-take",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Decrypto"
   },
   {
@@ -515,7 +515,7 @@
    "notes": "Wavelength, share link",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Longwave"
   },
   {
@@ -529,8 +529,8 @@
    "notes": "Wavelength-style, screen-share",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
-   "title": "One moment, please..."
+   "last_checked": "2026-11-27",
+   "title": "Here to There, a social guessing game toy"
   },
   {
    "name": "Telewave",
@@ -543,21 +543,21 @@
    "notes": "Wavelength-style",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Telewave"
   },
   {
    "name": "Table Party",
    "url": "https://tableparty.io/",
    "category": "party",
-   "players": "2–12",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
    "notes": "51 games: Art Fraud, Spectrum, Clover, Thorns, Word Bomb",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Table Party: Free Party Games to Play With Friends Online"
   },
   {
@@ -568,10 +568,10 @@
    "mode": "room",
    "cost": "free",
    "provenance": "fan",
-   "notes": "Platform of phone party games",
+   "notes": "Platform of phone party games, actively maintained",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "rocketcrab nova"
   },
   {
@@ -585,7 +585,7 @@
    "notes": "Bingo, Letter Rush, Schooled!, WereBuddies",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Free Browser Party Games to Play With Friends — No Download | GameBuddies.io"
   },
   {
@@ -599,7 +599,7 @@
    "notes": "6 games, one code; host account; $3.99 night pass",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Twentyroll: Free Online Party Games and Trivia With Friends"
   },
   {
@@ -613,7 +613,7 @@
    "notes": "Phone-as-controller arcade",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Free Online Party Games to Play in Your Browser with Friends | Gaming Couch"
   },
   {
@@ -627,7 +627,7 @@
    "notes": "49 clone titles, rooms + bots",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Free board and card games in your browser | Tavernly"
   },
   {
@@ -641,7 +641,7 @@
    "notes": "Unofficial table for the 2025 SdJ winner",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Play Bomb Busters Online, Free with Friends"
   },
   {
@@ -655,7 +655,7 @@
    "notes": "No login; ships 100-card deck (official 94)",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Flip 7 — Online Multiplayer Card Game"
   },
   {
@@ -669,7 +669,7 @@
    "notes": "One device, 2–8, first to 200",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Create Next App"
   },
   {
@@ -683,21 +683,21 @@
    "notes": "Skull clone inside Table Party",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Thorns: Free Online Bluffing and Bidding Game | Table Party"
   },
   {
    "name": "Colonist",
    "url": "https://colonist.io/",
    "category": "board",
-   "players": "3–4",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
    "notes": "Catan clone, fastest matchmaking",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Colonist: Play Settlers of Catan Alternative - Free Online Game"
   },
   {
@@ -711,7 +711,7 @@
    "notes": "Monopoly clone",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Richup.io: Monopoly Alternative 🎲 - Free Online Board Game"
   },
   {
@@ -725,7 +725,7 @@
    "notes": "UNO clone",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Play Uno Online | Uno Freak"
   },
   {
@@ -739,7 +739,7 @@
    "notes": "Real-time Set",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Set with Friends"
   },
   {
@@ -749,11 +749,11 @@
    "players": "2–8",
    "mode": "room",
    "cost": "free",
-   "provenance": "fan",
+   "provenance": "clone",
    "notes": "UNO, Yatzy, Categories, GeoGuess",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Free games to play with your friends online 🎲 - gidd.io"
   },
   {
@@ -767,21 +767,21 @@
    "notes": "Physics card table, no rules",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Deck of Cards"
   },
   {
    "name": "PlayingCards.io",
    "url": "https://playingcards.io/",
    "category": "board",
-   "players": "2–20",
+   "players": "1–20",
    "mode": "room",
    "cost": "free+paid",
    "provenance": "fan",
    "notes": "Room codes, custom tables",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "PlayingCards.io Virtual Tabletop"
   },
   {
@@ -795,7 +795,7 @@
    "notes": "Euchre/Hearts/Spades/500 + video chat",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Trickster Cards | Free Online Card Games"
   },
   {
@@ -809,7 +809,7 @@
    "notes": "~1,470 licensed games; Premium unlocks some tables",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Board Game Arena - Play board games online for free! &bull; Board Game Arena"
   },
   {
@@ -823,7 +823,7 @@
    "notes": "Free, turn-based, licensed",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Play board games online for free | Yucata"
   },
   {
@@ -833,11 +833,11 @@
    "players": "varies",
    "mode": "room",
    "cost": "free",
-   "provenance": "fan",
-   "notes": "Splendor, 6 nimmt, Take 5; clock tool",
+   "provenance": "clone",
+   "notes": "Splendor, 6 nimmt!, Take 5 reimplementations + clock tool",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Mattle - digitalize board game for free"
   },
   {
@@ -851,7 +851,7 @@
    "notes": "Open-source board games",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Play Free Board Games Online - FreeBoardGames.org"
   },
   {
@@ -865,7 +865,7 @@
    "notes": "Server-based board games",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "BoardGamePlay :: Play Board Games Online"
   },
   {
@@ -879,7 +879,7 @@
    "notes": "German portal, huge catalogue",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Spieleauswahl der BrettspielWelt * BrettspielWelt - Online Portal für Brettspiele"
   },
   {
@@ -893,7 +893,7 @@
    "notes": "Classic card/board games",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "PlayOK - Free Online Games"
   },
   {
@@ -907,7 +907,7 @@
    "notes": "Liar's dice, hearts, pool",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Free Online Games - FunNode"
   },
   {
@@ -921,7 +921,7 @@
    "notes": "Browser game table, room codes",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "VirtualTabletop.io"
   },
   {
@@ -935,7 +935,7 @@
    "notes": "18xx rail games",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "18xx.Games"
   },
   {
@@ -949,7 +949,7 @@
    "notes": "Hanabi",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Hanab Live"
   },
   {
@@ -963,7 +963,7 @@
    "notes": "Official Dominion",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Dominion Online"
   },
   {
@@ -977,7 +977,7 @@
    "notes": "Terra Mystica",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Online Terra Mystica"
   },
   {
@@ -991,8 +991,176 @@
    "notes": "Innovation",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-27",
    "title": "Online Innovation"
+  },
+  {
+   "name": "Blip Party",
+   "url": "https://www.blipparty.com/",
+   "category": "party",
+   "players": "1–8",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "fan",
+   "notes": "61 games, 4-letter code, no account",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-27",
+   "title": "Blip Party — Free Browser Party Games: Draw, Bluff &amp; Trivia with Friends"
+  },
+  {
+   "name": "Game Night",
+   "url": "https://gamenight.zone/",
+   "category": "party",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "fan",
+   "notes": "32 games, 5-char code, AI solo mode",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-27",
+   "title": "Game Night - Play Board Games Online with Friends | Free, No Sign-Up"
+  },
+  {
+   "name": "Boardly",
+   "url": "https://boardly.online/",
+   "category": "party",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "fan",
+   "notes": "12 games, share link, bots",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-27",
+   "title": "Boardly – Free Online Board Games with Friends"
+  },
+  {
+   "name": "PLAYROOM",
+   "url": "https://playroom-game.com/en",
+   "category": "party",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "fan",
+   "notes": "9 games in English, 4-letter code, multilingual",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-27",
+   "title": "Free online games to play with friends, no download | PLAYROOM"
+  },
+  {
+   "name": "Slorp",
+   "url": "https://slorp.net/",
+   "category": "party",
+   "players": "1–10",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "fan",
+   "notes": "11 games, no accounts",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-27",
+   "title": "Slorp | Home"
+  },
+  {
+   "name": "LanPlay",
+   "url": "https://lanplays.com/",
+   "category": "party",
+   "players": "1–8",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "fan",
+   "notes": "TV + phones as controllers, 14 games",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-27",
+   "title": "LanPlay — Free Party Games for Your TV, Phones as Controllers (No Download)"
+  },
+  {
+   "name": "SpyPals",
+   "url": "https://spypals.com/",
+   "category": "deduction",
+   "players": "3–12",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "fan",
+   "notes": "Imposter, Traitor and friends",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-27",
+   "title": "SpyPals — Free online social deduction party games"
+  },
+  {
+   "name": "Sus Party",
+   "url": "https://susparty.com/",
+   "category": "deduction",
+   "players": "3–20+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "fan",
+   "notes": "Among Us IRL with real-world tasks",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-27",
+   "title": "Sus Party | Free Among Us IRL Game for 3 to 20+ Players"
+  },
+  {
+   "name": "Sketch with Friends",
+   "url": "https://sketchwithfriends.com/",
+   "category": "drawing",
+   "players": "2–10",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "fan",
+   "notes": "Pictionary, party modifiers",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-27",
+   "title": "Sketch with Friends - Free Multiplayer Drawing Game"
+  },
+  {
+   "name": "DoodleGuesser",
+   "url": "https://doodleguesser.com/",
+   "category": "drawing",
+   "players": "2–8",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "fan",
+   "notes": "80-second turns, invite link",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-27",
+   "title": "Doodle Drawing Guessing Game Online Free | DoodleGuesser"
+  },
+  {
+   "name": "Drawgame.io",
+   "url": "https://drawgame.io/",
+   "category": "drawing",
+   "players": "2–8",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "fan",
+   "notes": "Draw and guess, no ads",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-27",
+   "title": "Drawgame.io — Free Multiplayer Drawing &amp; Guessing Game"
+  },
+  {
+   "name": "Board Gaming Hub",
+   "url": "https://boardgaminghub.com/",
+   "category": "board",
+   "players": "varies",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "fan",
+   "notes": "36 solo browser board/puzzle games",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-27",
+   "title": "Board Gaming Hub — Free Browser Board, Puzzle &amp; Strategy Games"
   }
  ],
  "dead": [

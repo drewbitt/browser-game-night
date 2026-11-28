@@ -1,145 +1,127 @@
-# Online board and party games
+# Browser game night
 
-**71 live entries · 71 verified reachable · 22 dead links documented.** Last probe: 2026-11-28.
+83 links, re-probed 2026-11-27. Free to play; four have optional paid tiers. Most are room-code games: one person opens a room, everyone else joins on their phone.
 
-A list of games you can actually open tonight. Every row carries its play shape (room code on your own phone vs one shared screen), cost, and whether it is the publishers' build or a fan reimplementation. Links are re-probed weekly by `scripts/verify.py`; rows that stop resolving move to [Dead links](#dead-links).
+`room` = own device per player · `screen` = one shared display · `lobby` = public matchmaking · `async` = turn-based · `official` = publisher build · `fan` = unofficial · `clone` = unlicensed reimplementation. Players is the range the site states; `varies` means it doesn't state one.
 
-## How to read this
+## Word
 
-| Column | Meaning |
-|---|---|
-| Mode | `room code` = each player on their own device; `one screen` = share a display; `public lobby` = matchmaking; `async` = turn-based |
-| Type | `official` = publisher-licensed; `fan` = unofficial but original; `unlicensed clone` = commercial game reimplemented with new art |
-| Checked | HTTP status from the last probe. `flaky` is not dead |
+| Game | Players | How | Type | Notes |
+|---|---|---|---|---|
+| [5 Second Rule](https://5second.app/) | 2+ | screen | fan | Prompt generator |
+| [Charades (generator)](https://charades.app/) | 2+ | screen | fan | Word generator, teams |
+| [Codenames (Horsepaste)](https://www.horsepaste.com/) | varies | room | fan | Alt word lists |
+| [Codenames (official)](https://codenames.game/) | varies | room | official | Czech Games Edition build; share room URL |
+| [Codenames Green](https://www.codenamesgreen.com/) | varies | room | fan | Word-list variant |
+| [Fishbowl / Salad Bowl](https://fishbowl-game.com/) | 4+ | room | fan | Site states 4 minimum |
+| [Internet Scrabble Club](https://www.isc.ro/) | 2–4 | lobby | fan | Serious Scrabble, signup + invites |
+| [Just One](https://just1.herokuapp.com/) | 3+ | room | fan | Co-op clue-giving; the classic clone |
+| [Letter Jam (official)](https://letterjam.game/) | 2–6 | room | official | Co-op word building by CGE |
+| [One Word](https://oneword.games/) | 3–7 | room | fan | Just One, cleaner UI |
+| [Scattergories Online](https://scattergoriesonline.net/) | varies | room | fan | Share link; signup for extra categories |
+| [Serpentine](https://serpentinegame.com/) | 2+ | lobby | fan | Real-time Boggle racing |
+| [Taboo (word generator)](https://playtaboo.com/) | 2+ | screen | fan | No rooms; screen-share the word |
 
-## Play tonight
+## Drawing
 
-Four that work without an account, in the order I would reach for them:
+| Game | Players | How | Type | Notes |
+|---|---|---|---|---|
+| [Broken Picturephone](https://www.brokenpicturephone.com/) | varies | room | fan | No timer, visible backlog |
+| [DoodleGuesser](https://doodleguesser.com/) | 2–8 | room | fan | 80-second turns, invite link |
+| [Drawasaurus](https://www.drawasaurus.org) | varies | room | fan | Custom words, extra settings |
+| [Drawgame.io](https://drawgame.io/) | 2–8 | room | fan | Draw and guess, no ads |
+| [Drawphone](https://drawphone.tannerkrewson.com/) | varies | room | fan | Code join, adjustable timer, no colour |
+| [Gartic Phone](https://garticphone.com/) | varies | room | fan | Telephone drawing; the family default |
+| [Imposketch](https://imposketch.io/) | 3–8 | room | fan | Impostor drawing, ~4 min rounds, QR join |
+| [Sketch with Friends](https://sketchwithfriends.com/) | 2–10 | room | fan | Pictionary, party modifiers |
+| [Sketchful.io](https://sketchful.io/) | varies | room | fan | Skribbl alternative, custom words |
+| [skribbl.io](https://skribbl.io/) | 2–20 | room | fan | Private rooms, custom words, 20 languages |
 
-1. **[Table Party](https://tableparty.io/)** — 51 games on one room code, phones only, no ads.
-2. **[Gartic Phone](https://garticphone.com/)** — drawing telephone; the fastest laugh in the genre.
-3. **[Codenames](https://codenames.game/)** — official build, room URL, 4+ players.
-4. **[Board Game Arena](https://boardgamearena.com/)** — when the group wants a real board game
-   and has 20 minutes for the tutorial.
+## Deduction
 
-## Word and clue-giving
+| Game | Players | How | Type | Notes |
+|---|---|---|---|---|
+| [Avalon.fun](https://avalon.fun/) | 5–10 | room | fan | Simpler Avalon |
+| [Coup Online](https://www.chickenkoup.com/) | 2–6 | room | fan | Coup, share code |
+| [Decrypto (fan)](https://whoawhoa.github.io/decrypto/) | 3–8 | screen | fan | Codes only; screen-share and note-take |
+| [Here to There](https://heretothere.app) | 2+ | screen | fan | Wavelength-style, screen-share |
+| [Longwave](https://longwave.web.app/) | 2+ | room | fan | Wavelength, share link |
+| [mafia.gg](https://mafia.gg/) | 4+ | lobby | fan | Text-based Mafia |
+| [netgames Avalon](https://netgames.io/games/avalon/) | 5–10 | room | fan | Resistance: Avalon |
+| [netgames Codewords](https://netgames.io/games/codewords/) | 4+ | room | fan | Team Codenames race |
+| [netgames Enigma](https://netgames.io/games/enigma/) | 4+ | room | fan | Decrypto-style |
+| [netgames Love Letter](https://netgames.io/games/love-letter/) | 2–4 | room | fan | Card deduction |
+| [netgames Secret Sith](https://netgames.io/games/secret-sith/) | 5–10 | room | fan | Secret Hitler reskin |
+| [netgames Spyfall](https://netgames.io/games/spyfall/) | 3+ | room | fan | Find the spy |
+| [netgames Werewolf](https://netgames.io/games/onu-werewolf/) | 3–21 | room | fan | One Night Ultimate Werewolf |
+| [Pro Avalon](https://www.proavalon.com) | 5–10 | lobby | fan | Avalon with persistent lobbies |
+| [Secret Hitler (ethanl)](https://secret.ethanl.ee/) | 5–10 | room | fan | Board-view implementation |
+| [SpyPals](https://spypals.com/) | 3–12 | room | fan | Imposter, Traitor and friends |
+| [Sus Party](https://susparty.com/) | 3–20+ | room | fan | Among Us IRL with real-world tasks |
+| [Telewave](https://gjeuken.github.io/telewave/) | 2+ | screen | fan | Wavelength-style |
+| [Traitors](https://snakeout.tannerkrewson.com/) | 3–10 | room | fan | Ex-Snakeout; Resistance-style, no elimination |
+| [Ultimafia](https://ultimafia.com/) | 4+ | lobby | fan | Mafia variants |
+| [werewolv.es](https://werewolv.es/) | 4+ | lobby | fan | Real-time Werewolf |
 
-Co-op clues, word races, categories.
+## Party
 
-| Game | Players | Mode | Cost | Type | Checked | Notes |
-|---|---|---|---|---|---|---|
-| [5 Second Rule](https://5second.app/) | 2+ | one screen | free | fan | ok | Prompt generator |
-| [Charades (generator)](https://charades.app/) | 2+ | one screen | free | fan | ok | Word generator, teams |
-| [Codenames (Horsepaste)](https://www.horsepaste.com/) | 4+ | room code | free | fan | ok | Alt word lists |
-| [Codenames (official)](https://codenames.game/) | 4+ | room code | free | official | ok | Czech Games Edition build; share room URL |
-| [Codenames Green](https://www.codenamesgreen.com/) | 4+ | room code | free | fan | ok | Word-list variant |
-| [Fishbowl / Salad Bowl](https://fishbowl-game.com/) | 4+ | room code | free | fan | ok | Three-round guessing party game |
-| [Internet Scrabble Club](https://www.isc.ro/) | 2–4 | public lobby | free | fan | ok | Serious Scrabble, signup + invites |
-| [Just One](https://just1.herokuapp.com/) | 3+ | room code | free | fan | ok | Co-op clue-giving; the classic clone |
-| [Letter Jam (official)](https://letterjam.game/) | 2–6 | room code | free | official | ok | Co-op word building by CGE |
-| [One Word](https://oneword.games/) | 3–7 | room code | free | fan | ok | Just One, cleaner UI |
-| [Scattergories Online](https://scattergoriesonline.net/) | 2–34 | room code | free | fan | ok | Share link; signup for extra categories |
-| [Serpentine](https://serpentinegame.com/) | 2+ | public lobby | free | fan | ok | Real-time Boggle racing |
-| [Taboo (word generator)](https://playtaboo.com/) | 2+ | one screen | free | fan | ok | No rooms; screen-share the word |
+| Game | Players | How | Type | Notes |
+|---|---|---|---|---|
+| [Blip Party](https://www.blipparty.com/) | 1–8 | room | fan | 61 games, 4-letter code, no account |
+| [Boardly](https://boardly.online/) | varies | room | fan | 12 games, share link, bots |
+| [Bomb Busters table](https://bombbusters.app/) | 2–5 | room | fan | Unofficial table for the 2025 SdJ winner |
+| [Flip 7 (OnRender)](https://flip7-8s4c.onrender.com) | 3–8 | room | fan | No login; ships 100-card deck (official 94) |
+| [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | screen | fan | One device, 2–8, first to 200 |
+| [Game Night](https://gamenight.zone/) | varies | room | fan | 32 games, 5-char code, AI solo mode |
+| [GameBuddies](https://gamebuddies.io/) | 2+ | room | clone | Bingo, Letter Rush, Schooled!, WereBuddies |
+| [GamingCouch](https://gamingcouch.com/) | 1–8 | screen | fan | Phone-as-controller arcade |
+| [LanPlay](https://lanplays.com/) | 1–8 | screen | fan | TV + phones as controllers, 14 games |
+| [PLAYROOM](https://playroom-game.com/en) | varies | room | fan | 9 games in English, 4-letter code, multilingual |
+| [Rocketcrab](https://rocketcrab.com/) | 2+ | room | fan | Platform of phone party games, actively maintained |
+| [Slorp](https://slorp.net/) | 1–10 | room | fan | 11 games, no accounts |
+| [Table Party](https://tableparty.io/) | varies | room | clone | 51 games: Art Fraud, Spectrum, Clover, Thorns, Word Bomb |
+| [Tavernly](https://tavernly.io/) | varies | room | clone | 49 clone titles, rooms + bots |
+| [Thorns (Skull)](https://tableparty.io/thorns) | 3–6 | room | clone | Skull clone inside Table Party |
+| [Twentyroll](https://twentyroll.com/) | 2–12 | room | fan | 6 games, one code; host account; $3.99 night pass · paid tier |
 
-## Drawing and telephone
+## Cards and boards
 
-Sketch, guess, pass it on.
-
-| Game | Players | Mode | Cost | Type | Checked | Notes |
-|---|---|---|---|---|---|---|
-| [Broken Picturephone](https://www.brokenpicturephone.com/) | 3+ | room code | free | fan | ok | No timer, visible backlog |
-| [Drawasaurus](https://www.drawasaurus.org) | 2+ | room code | free | fan | ok | Custom words, extra settings |
-| [Drawphone](https://drawphone.tannerkrewson.com/) | 4+ | room code | free | fan | ok | Code join, adjustable timer, no colour |
-| [Gartic Phone](https://garticphone.com/) | 4+ | room code | free | fan | ok | Telephone drawing; the family default |
-| [Imposketch](https://imposketch.io/) | 3–8 | room code | free | fan | ok | Impostor drawing, ~4 min rounds, QR join |
-| [Sketchful.io](https://sketchful.io/) | 2+ | room code | free | fan | ok | Skribbl alternative, custom words |
-| [skribbl.io](https://skribbl.io/) | 2–20 | room code | free | fan | ok | Private rooms, custom words, 20 languages |
-
-## Deduction and bluffing
-
-Hidden roles, spies, lying.
-
-| Game | Players | Mode | Cost | Type | Checked | Notes |
-|---|---|---|---|---|---|---|
-| [Avalon.fun](https://avalon.fun/) | 5–10 | room code | free | fan | ok | Simpler Avalon |
-| [Coup Online](https://www.chickenkoup.com/) | 2–6 | room code | free | fan | ok | Coup, share code |
-| [Decrypto (fan)](https://whoawhoa.github.io/decrypto/) | 3–8 | one screen | free | fan | ok | Codes only; screen-share and note-take |
-| [Here to There](https://heretothere.app) | 2+ | one screen | free | fan | ok | Wavelength-style, screen-share |
-| [Longwave](https://longwave.web.app/) | 2+ | room code | free | fan | ok | Wavelength, share link |
-| [mafia.gg](https://mafia.gg/) | 4+ | public lobby | free | fan | ok | Text-based Mafia |
-| [netgames Avalon](https://netgames.io/games/avalon/) | 5–10 | room code | free | fan | ok | Resistance: Avalon |
-| [netgames Codewords](https://netgames.io/games/codewords/) | 4+ | room code | free | fan | ok | Team Codenames race |
-| [netgames Enigma](https://netgames.io/games/enigma/) | 4+ | room code | free | fan | ok | Decrypto-style |
-| [netgames Love Letter](https://netgames.io/games/love-letter/) | 2–4 | room code | free | fan | ok | Card deduction |
-| [netgames Secret Sith](https://netgames.io/games/secret-sith/) | 5–10 | room code | free | fan | ok | Secret Hitler reskin |
-| [netgames Spyfall](https://netgames.io/games/spyfall/) | 3+ | room code | free | fan | ok | Find the spy |
-| [netgames Werewolf](https://netgames.io/games/onu-werewolf/) | 3–21 | room code | free | fan | ok | One Night Ultimate Werewolf |
-| [Pro Avalon](https://www.proavalon.com) | 5–10 | public lobby | free | fan | ok | Avalon with persistent lobbies |
-| [Secret Hitler (ethanl)](https://secret.ethanl.ee/) | 5–10 | room code | free | fan | ok | Board-view implementation |
-| [Telewave](https://gjeuken.github.io/telewave/) | 2+ | one screen | free | fan | ok | Wavelength-style |
-| [Traitors](https://snakeout.tannerkrewson.com/) | 3–10 | room code | free | fan | ok | Ex-Snakeout; Resistance-style, no elimination |
-| [Ultimafia](https://ultimafia.com/) | 4+ | public lobby | free | fan | ok | Mafia variants |
-| [werewolv.es](https://werewolv.es/) | 4+ | public lobby | free | fan | ok | Real-time Werewolf |
-
-## Light party and libraries
-
-Room-code libraries, press-your-luck, quiz.
-
-| Game | Players | Mode | Cost | Type | Checked | Notes |
-|---|---|---|---|---|---|---|
-| [Bomb Busters table](https://bombbusters.app/) | 2–5 | room code | free | fan | ok | Unofficial table for the 2025 SdJ winner |
-| [Flip 7 (OnRender)](https://flip7-8s4c.onrender.com) | 3–8 | room code | free | fan | ok | No login; ships 100-card deck (official 94) |
-| [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | one screen | free | fan | ok | One device, 2–8, first to 200 |
-| [GameBuddies](https://gamebuddies.io/) | 2+ | room code | free | unlicensed clone | ok | Bingo, Letter Rush, Schooled!, WereBuddies |
-| [GamingCouch](https://gamingcouch.com/) | 1–8 | one screen | free | fan | ok | Phone-as-controller arcade |
-| [Rocketcrab](https://rocketcrab.com/) | 2+ | room code | free | fan | ok | Platform of phone party games |
-| [Table Party](https://tableparty.io/) | 2–12 | room code | free | unlicensed clone | ok | 51 games: Art Fraud, Spectrum, Clover, Thorns, Word Bomb |
-| [Tavernly](https://tavernly.io/) | varies | room code | free | unlicensed clone | ok | 49 clone titles, rooms + bots |
-| [Thorns (Skull)](https://tableparty.io/thorns) | 3–6 | room code | free | unlicensed clone | ok | Skull clone inside Table Party |
-| [Twentyroll](https://twentyroll.com/) | 2–12 | room code | free + paid tier | fan | ok | 6 games, one code; host account; $3.99 night pass |
-
-## Cards and light boards
-
-Classic card games and board clones.
-
-| Game | Players | Mode | Cost | Type | Checked | Notes |
-|---|---|---|---|---|---|---|
-| [Colonist](https://colonist.io/) | 3–4 | room code | free | unlicensed clone | ok | Catan clone, fastest matchmaking |
-| [Deck of Cards](https://deck.of.cards/) | 2+ | room code | free | fan | ok | Physics card table, no rules |
-| [Gidd.io](https://gidd.io) | 2–8 | room code | free | fan | ok | UNO, Yatzy, Categories, GeoGuess |
-| [PlayingCards.io](https://playingcards.io/) | 2–20 | room code | free + paid tier | fan | ok | Room codes, custom tables |
-| [Richup](https://richup.io/) | 2–8 | room code | free | unlicensed clone | ok | Monopoly clone |
-| [Set with Friends](https://setwithfriends.com/) | 2+ | room code | free | fan | ok | Real-time Set |
-| [Trickster Cards](https://www.trickstercards.com/) | 2–8 | room code | free | fan | ok | Euchre/Hearts/Spades/500 + video chat |
-| [Uno Freak](https://play.unofreak.com/) | 2–10 | room code | free | unlicensed clone | ok | UNO clone |
+| Game | Players | How | Type | Notes |
+|---|---|---|---|---|
+| [Board Gaming Hub](https://boardgaminghub.com/) | varies | screen | fan | 36 solo browser board/puzzle games |
+| [Colonist](https://colonist.io/) | varies | room | clone | Catan clone, fastest matchmaking |
+| [Deck of Cards](https://deck.of.cards/) | 2+ | room | fan | Physics card table, no rules |
+| [Gidd.io](https://gidd.io) | 2–8 | room | clone | UNO, Yatzy, Categories, GeoGuess |
+| [PlayingCards.io](https://playingcards.io/) | 1–20 | room | fan | Room codes, custom tables · paid tier |
+| [Richup](https://richup.io/) | 2–8 | room | clone | Monopoly clone |
+| [Set with Friends](https://setwithfriends.com/) | 2+ | room | fan | Real-time Set |
+| [Trickster Cards](https://www.trickstercards.com/) | 2–8 | room | fan | Euchre/Hearts/Spades/500 + video chat |
+| [Uno Freak](https://play.unofreak.com/) | 2–10 | room | clone | UNO clone |
 
 ## Platforms
 
-Many games, one account.
+| Game | Players | How | Type | Notes |
+|---|---|---|---|---|
+| [18xx.games](https://18xx.games) | 2–12 | async | fan | 18xx rail games |
+| [Board Game Arena](https://boardgamearena.com/) | varies | room | official | ~1,470 licensed games; Premium unlocks some tables · paid tier |
+| [BoardGamePlay](https://boardgameplay.com/) | varies | room | fan | Server-based board games |
+| [BrettspielWelt](http://www.brettspielwelt.de/Spiele/) | 2+ | lobby | official | German portal, huge catalogue |
+| [Dominion Online](https://dominion.games/) | 2–4 | room | official | Official Dominion · paid tier |
+| [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | room | fan | Open-source board games |
+| [FunNode](https://www.funnode.com) | 2+ | lobby | fan | Liar's dice, hearts, pool |
+| [Hanab Live](https://hanab.live) | 2–5 | room | fan | Hanabi |
+| [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | fan | Innovation |
+| [Mattle](https://mattle.online/) | varies | room | clone | Splendor, 6 nimmt!, Take 5 reimplementations + clock tool |
+| [PlayOK](https://www.playok.com/) | 2+ | lobby | fan | Classic card/board games |
+| [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | official | Terra Mystica |
+| [VirtualTabletop.io](https://virtualtabletop.io/) | varies | room | fan | Browser game table, room codes |
+| [Yucata](https://www.yucata.de/en) | varies | async | official | Free, turn-based, licensed |
 
-| Game | Players | Mode | Cost | Type | Checked | Notes |
-|---|---|---|---|---|---|---|
-| [18xx.games](https://18xx.games) | 2–12 | async | free | fan | ok | 18xx rail games |
-| [Board Game Arena](https://boardgamearena.com/) | varies | room code | free + paid tier | official | ok | ~1,470 licensed games; Premium unlocks some tables |
-| [BoardGamePlay](https://boardgameplay.com/) | varies | room code | free | fan | ok | Server-based board games |
-| [BrettspielWelt](http://www.brettspielwelt.de/Spiele/) | 2+ | public lobby | free | official | ok | German portal, huge catalogue |
-| [Dominion Online](https://dominion.games/) | 2–4 | room code | free + paid tier | official | ok | Official Dominion |
-| [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | room code | free | fan | ok | Open-source board games |
-| [FunNode](https://www.funnode.com) | 2+ | public lobby | free | fan | ok | Liar's dice, hearts, pool |
-| [Hanab Live](https://hanab.live) | 2–5 | room code | free | fan | ok | Hanabi |
-| [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | free | fan | ok | Innovation |
-| [Mattle](https://mattle.online/) | varies | room code | free | fan | ok | Splendor, 6 nimmt, Take 5; clock tool |
-| [PlayOK](https://www.playok.com/) | 2+ | public lobby | free | fan | ok | Classic card/board games |
-| [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | free | official | ok | Terra Mystica |
-| [VirtualTabletop.io](https://virtualtabletop.io/) | varies | room code | free | fan | ok | Browser game table, room codes |
-| [Yucata](https://www.yucata.de/en) | varies | async | free | official | ok | Free, turn-based, licensed |
+## Dead
 
-## Dead links
+Still linked from older lists. Don't click.
 
-Kept deliberately: these appear in older lists and still get clicked. Do not resurrect a row without probing it first.
-
-| URL | Status | Use instead |
+| URL | What happened | Use instead |
 |---|---|---|
 | `https://fake-artist.herokuapp.com/` | 404 (Heroku free tier gone) | imposketch.io or Table Party → Art Fraud |
 | `https://insider-online.herokuapp.com/` | 404 | no live replacement |
@@ -164,7 +146,7 @@ Kept deliberately: these appear in older lists and still get clicked. Do not res
 | `https://virtualquiz.app/` | 502 | quizwitz or kahoot |
 | `http://anagrams.jonmarkgo.com/` | timeout/moved | serpentinegame.com |
 
-## Contributing
+## Adding
 
-Add an entry to `data/games.json`, run `python3 scripts/verify.py`, then `python3 scripts/render.py`. A row without a working URL and a stated play shape is not merged — the point of this list is that it is checked.
+Edit `data/games.json`, run `python3 scripts/verify.py && python3 scripts/render.py`, commit. Weekly cron re-probes everything.
 
