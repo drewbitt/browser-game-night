@@ -491,7 +491,7 @@
    "provenance": "fan",
    "notes": "Wavelength-style, screen-share",
    "http": 200,
-   "status": "ok",
+   "status": "flaky",
    "last_checked": "2026-11-28"
   },
   {

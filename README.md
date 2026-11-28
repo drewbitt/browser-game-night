@@ -1,6 +1,6 @@
 # Browser game night
 
-83 links, re-probed 2026-11-28. Free to play; four have optional paid tiers. Most are room-code games: one person opens a room, everyone else joins on their phone.
+82 links, re-probed 2026-11-28. Free to play; four have optional paid tiers. Most are room-code games: one person opens a room, everyone else joins on their phone.
 
 `room` = own device per player · `screen` = one shared display · `lobby` = public matchmaking · `async` = turn-based · `official` = publisher build · `fan` = unofficial · `clone` = unlicensed reimplementation. Players is the range the site states; `varies` means it doesn't state one.
 
@@ -44,7 +44,6 @@
 | [Avalon.fun](https://avalon.fun/) | 5–10 | room | fan | Simpler Avalon |
 | [Coup Online](https://www.chickenkoup.com/) | 2–6 | room | fan | Coup, share code |
 | [Decrypto (fan)](https://whoawhoa.github.io/decrypto/) | 3–8 | screen | fan | Codes only; screen-share and note-take |
-| [Here to There](https://heretothere.app) | 2+ | screen | fan | Wavelength-style, screen-share |
 | [Longwave](https://longwave.web.app/) | 2+ | room | fan | Wavelength, share link |
 | [mafia.gg](https://mafia.gg/) | 4+ | lobby | fan | Text-based Mafia |
 | [netgames Avalon](https://netgames.io/games/avalon/) | 5–10 | room | fan | Resistance: Avalon |
@@ -62,6 +61,7 @@
 | [Traitors](https://snakeout.tannerkrewson.com/) | 3–10 | room | fan | Ex-Snakeout; Resistance-style, no elimination |
 | [Ultimafia](https://ultimafia.com/) | 4+ | lobby | fan | Mafia variants |
 | [werewolv.es](https://werewolv.es/) | 4+ | lobby | fan | Real-time Werewolf |
+| [Here to There](https://heretothere.app) | 2+ | screen | fan | **flaky** · Wavelength-style, screen-share |
 
 ## Party
 
