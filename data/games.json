@@ -1533,6 +1533,46 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-28"
+  },
+  {
+   "name": "BoardSpace",
+   "url": "https://boardspace.net/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Long-running catalogue of abstracts and strategy games; account to play",
+   "login": true,
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "DragnCards",
+   "url": "https://dragncards.com/",
+   "category": "board",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Free platform for co-op card games, Marvel Champions onwards",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "247 Checkers",
+   "url": "https://247checkers.com/",
+   "category": "board",
+   "players": "2",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Checkers against a friend or the computer; no sign-in",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
   }
  ],
  "dead": [
