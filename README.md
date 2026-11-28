@@ -1,6 +1,6 @@
 # Browser game night
 
-127 games, 127 live, re-probed 2026-11-28.
+131 games, 131 live, re-probed 2026-11-28.
 
 ## Word
 
@@ -86,10 +86,12 @@
 | [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, team trivia |
 | [Huddle](https://www.huddlenight.com/games) | 2–12 | phones | original | 7 games incl. Spyfall, Wavelength, ITO; 4-digit code, no signup |
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | TV + phones as controllers, 14 games |
+| [Massive Decks](https://md.rereadgames.com/) | varies | phones | clone | Cards Against Humanity with your own imported decks |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
 | [Out of Context](https://outofcontext.party/) | 2+ | phones | original | Jackbox- and Telestrations-style mini-game suite |
 | [PlayNinja](https://playninja.co/games) | varies | phones | original | Party games incl. No Thanks!; link only, no account |
 | [PLAYROOM](https://playroom-game.com/en) | varies | phones | original | 9 games in English, 4-letter code, multilingual |
+| [Quack Stanley](https://quackstanley.net/) | varies | phones | original | Snake Oil-style pitch game; phones in the room, no install |
 | [Rocketcrab](https://rocketcrab.com/) | 2+ | phones | original | Platform of phone party games, actively maintained |
 | [Scam With Your Friends](https://scam.gamefun.world/) | 1–4 | phones | clone | Co-op call-centre sim for up to four; voice chat built in |
 | [Slorp](https://slorp.net/) | 1–10 | phones | original | 11 games, no accounts |
@@ -117,6 +119,7 @@
 | [Foony](https://foony.com/games/hearts) | 3–6 | phones | original | Hearts and other classic cards, no signup |
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yatzy, Categories, GeoGuess |
+| [Jinteki](https://www.jinteki.net/) | 2 | lobby | clone | needs an account · Android: Netrunner; expects you to know the game |
 | [Liar's Dice Project](https://liarsdiceproject.com/) | varies | phones | original | Guest seat, create or join a room |
 | [Lichess](https://lichess.org/) | 2 | lobby | original | Chess; ad-free and open source, no paywalls |
 | [Mahjong4Friends](https://mahjong4friends.com/) | 4 | phones | original | American (NMJL) or Chinese mahjong; rooms or bots |
@@ -149,6 +152,7 @@
 | [Dominion Online](https://dominion.games/) | 2–4 | phones | official | needs an account · Official Dominion · paid tier |
 | [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | phones | original | Open-source board games |
 | [FunNode](https://www.funnode.com) | 2+ | lobby | original | Liar's dice, hearts, pool |
+| [GamesByEmail](http://gamesbyemail.com/) | varies | async | original | needs an account · Correspondence chess, backgammon and variants; play by turn |
 | [Hanab Live](https://hanab.live) | 2–5 | phones | clone | Hanabi |
 | [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | clone | Innovation |
 | [Mattle](https://mattle.online/) | varies | phones | clone | Splendor, 6 nimmt!, Take 5 reimplementations + clock tool |

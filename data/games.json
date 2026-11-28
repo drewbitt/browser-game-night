@@ -1666,6 +1666,60 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Quack Stanley",
+   "url": "https://quackstanley.net/",
+   "category": "party",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Snake Oil-style pitch game; phones in the room, no install",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Massive Decks",
+   "url": "https://md.rereadgames.com/",
+   "category": "party",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Cards Against Humanity with your own imported decks",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Jinteki",
+   "url": "https://www.jinteki.net/",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Android: Netrunner; expects you to know the game",
+   "login": true,
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "GamesByEmail",
+   "url": "http://gamesbyemail.com/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "async",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Correspondence chess, backgammon and variants; play by turn",
+   "login": true,
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
   }
  ],
  "dead": [
