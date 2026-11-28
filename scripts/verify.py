@@ -120,7 +120,6 @@ def main(argv) -> int:
     dead = data.get("dead") or []
     if "--dead" in argv:
         rez = probe_rows(dead, timeout=10)
-        counts["dead_" + "list"] = 0
         for k, v in rez.items():
             counts[f"deadlist_{k}"] = v
     DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
