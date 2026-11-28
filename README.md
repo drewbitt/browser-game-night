@@ -1,6 +1,6 @@
 # Browser game night
 
-134 games, 134 live, re-probed 2026-11-28.
+140 games, 140 live, re-probed 2026-11-28.
 
 ## Word
 
@@ -114,6 +114,8 @@
 | [Backgammon Galaxy](https://backgammongalaxy.com/) | 2 | lobby | original | Backgammon; live lobby and tournaments |
 | [Bloob.io](https://bloob.io/) | 2+ | phones | original | Yacht (Yahtzee), battleship, checkers, cribbage; invite links |
 | [Board Gaming Hub](https://boardgaminghub.com/) | varies | 1 screen | original | 36 solo browser board/puzzle games |
+| [boardgames.zone](https://boardgames.zone/) | varies | phones | original | 61 games incl. chess, Go, backgammon; share a link, no signup |
+| [BrettspielNetz](https://www.brettspielnetz.de/) | varies | async | original | German UI; backgammon, Lost Cities, mill, turn-based |
 | [BuddyBoardGames](https://buddyboardgames.com/) | varies | phones | original | ~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts, Cribbage; room links, no sign-in |
 | [Casual Arena](https://www.casualarena.com/) | 2+ | phones | original | needs an account · Pool, cards and board games |
 | [Colonist](https://colonist.io/) | varies | phones | clone | Catan clone, fastest matchmaking |
@@ -126,8 +128,10 @@
 | [Jinteki](https://www.jinteki.net/) | 2 | lobby | clone | needs an account · Android: Netrunner; expects you to know the game |
 | [Liar's Dice Project](https://liarsdiceproject.com/) | varies | phones | original | Guest seat, create or join a room |
 | [Lichess](https://lichess.org/) | 2 | lobby | original | Chess; ad-free and open source, no paywalls |
+| [lidraughts](https://lidraughts.org/) | 2 | lobby | original | Draughts and checkers variants; free, open source |
 | [Mahjong4Friends](https://mahjong4friends.com/) | 4 | phones | original | American (NMJL) or Chinese mahjong; rooms or bots |
 | [Monopoly (monopoly-game.io)](https://monopoly-game.io/en) | 2–5 | lobby | clone | Guest play, no registration; real-time rooms |
+| [Online Board Gamers](https://www.onlineboardgamers.com/) | varies | async | clone | needs an account · Splotter catalogue: Food Chain Magnate, Indonesia, Antiquity |
 | [opolyx](https://www.opolyx.com/) | varies | lobby | clone | Monopoly-style with nine modes, friends or bots |
 | [PaperGames.io](https://papergames.io/en/) | 2+ | phones | original | Chess, checkers, battleship, connect 4, backgammon, reversi |
 | [Play Lounge](https://playlounge.live/) | 2+ | phones | original | Two-player board games, room code |
@@ -135,7 +139,9 @@
 | [PlayDrift Dominoes](https://dominoes.playdrift.com/) | varies | lobby | original | Dominoes with strangers: draw, block, all-fives |
 | [PlayHex](https://playhex.org/) | 2 | lobby | original | Hex; open source, play people or bots |
 | [PlayingCards.io](https://playingcards.io/) | 1–20 | phones | original | Room codes, custom tables · paid tier |
+| [PlayStrategy](https://playstrategy.org/) | 2 | lobby | original | Chess, draughts, Go, backgammon and variants; free, open source |
 | [Qwixx Online](https://qwixx.online/) | varies | 1 screen | clone | Roll-and-write sheets on one device; unaffiliated build |
+| [Rally the Troops](https://rally-the-troops.com/) | 2 | async | clone | needs an account · Wargames, invite or lobby, no ads |
 | [Richup](https://richup.io/) | 2–8 | phones | clone | Monopoly clone |
 | [Set with Friends](https://setwithfriends.com/) | 2+ | phones | clone | Real-time Set |
 | [Simple Card Games](https://www.simplecardgames.com/) | 2–4 | phones | original | Spades, hearts, euchre, no sign-up |

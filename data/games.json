@@ -1758,6 +1758,86 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-28"
+  },
+  {
+   "name": "boardgames.zone",
+   "url": "https://boardgames.zone/",
+   "category": "board",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "61 games incl. chess, Go, backgammon; share a link, no signup",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "PlayStrategy",
+   "url": "https://playstrategy.org/",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Chess, draughts, Go, backgammon and variants; free, open source",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Rally the Troops",
+   "url": "https://rally-the-troops.com/",
+   "category": "board",
+   "players": "2",
+   "mode": "async",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Wargames, invite or lobby, no ads",
+   "login": true,
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Online Board Gamers",
+   "url": "https://www.onlineboardgamers.com/",
+   "category": "board",
+   "players": "varies",
+   "mode": "async",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Splotter catalogue: Food Chain Magnate, Indonesia, Antiquity",
+   "login": true,
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "BrettspielNetz",
+   "url": "https://www.brettspielnetz.de/",
+   "category": "board",
+   "players": "varies",
+   "mode": "async",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "German UI; backgammon, Lost Cities, mill, turn-based",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "lidraughts",
+   "url": "https://lidraughts.org/",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Draughts and checkers variants; free, open source",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-28"
   }
  ],
  "dead": [
@@ -1934,6 +2014,13 @@
    "why": "Norwegian casino affiliate site; was listed as a game host",
    "use": "no replacement needed",
    "status": "hijack",
+   "http": 200
+  },
+  {
+   "url": "https://www.happymeeple.com/",
+   "why": "absorbed — redirects to Board Game Arena",
+   "use": "Board Game Arena (account)",
+   "status": "moved",
    "http": 200
   }
  ],
