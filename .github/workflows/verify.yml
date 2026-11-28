@@ -33,6 +33,7 @@ jobs:
             git config user.email "andrew@drewbitt.com"
             git add -A
             git commit -m "chore: weekly link probe $(date -u +%F)"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
             git push
           else
             echo "no drift"
