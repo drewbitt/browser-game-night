@@ -1052,6 +1052,19 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Tabletopia",
+   "url": "https://tabletopia.com/",
+   "category": "platform",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "official",
+   "notes": "2,500 titles; account required, free tier limits tables",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
   }
  ],
  "dead": [
@@ -1254,6 +1267,50 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-28"
+  }
+ ],
+ "sdj2026": [
+  {
+   "name": "JinxO",
+   "award": "Spiel des Jahres",
+   "where": null,
+   "note": "word association, 4–7"
+  },
+  {
+   "name": "Rebirth",
+   "award": "Kennerspiel",
+   "where": null,
+   "note": "Knizia"
+  },
+  {
+   "name": "Moomoo Island",
+   "award": "Kinderspiel",
+   "where": null,
+   "note": "kids"
+  },
+  {
+   "name": "Take Time",
+   "award": "SdJ recommended",
+   "where": "https://boardgamearena.com/gamepanel?game=taketime",
+   "note": "premium tables"
+  },
+  {
+   "name": "Toy Battle",
+   "award": "SdJ recommended",
+   "where": "https://boardgamearena.com/gamepanel?game=toybattle",
+   "note": "premium tables"
+  },
+  {
+   "name": "Frosted Blooms",
+   "award": "Kennerspiel recommended",
+   "where": "https://boardgamearena.com/gamepanel?game=frostedblooms",
+   "note": "free tables"
+  },
+  {
+   "name": "Tag Team",
+   "award": "Kennerspiel recommended",
+   "where": "https://boardgamearena.com/gamepanel?game=tagteam",
+   "note": "premium tables"
   }
  ]
 }

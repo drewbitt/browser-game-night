@@ -44,6 +44,14 @@ def main() -> None:
     out += ["Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; "
             "a weekly action commits the result.", ""]
 
+    sdj = data.get("sdj2026") or []
+    if sdj:
+        out += ["## Spiel des Jahres 2026", "", "| Game | Award | Digital |", "|---|---|---|"]
+        for s in sdj:
+            where = f"[Board Game Arena]({s['where']})" if s["where"] else "not on Board Game Arena"
+            out.append(f"| {s['name']} | {s['award']} | {where} · {s['note']} |")
+        out += ["", "Nothing else from the 2026 lists is on Board Game Arena.", ""]
+
     apps = data.get("apps") or []
     if apps:
         out += ["## Apps", "", "| App | Players | Platform | Price | Notes |", "|---|---|---|---|---|"]

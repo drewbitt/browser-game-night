@@ -1,6 +1,6 @@
 # Browser game night
 
-81 links, re-probed 2026-11-28.
+82 links, re-probed 2026-11-28.
 
 ## Word
 
@@ -109,11 +109,26 @@
 | [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | clone | Innovation |
 | [Mattle](https://mattle.online/) | varies | phones | clone | Splendor, 6 nimmt!, Take 5 reimplementations + clock tool |
 | [PlayOK](https://www.playok.com/) | 2+ | lobby | original | Classic card/board games |
+| [Tabletopia](https://tabletopia.com/) | 2+ | phones | official | 2,500 titles; account required, free tier limits tables |
 | [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | clone | Terra Mystica |
 | [VirtualTabletop.io](https://virtualtabletop.io/) | varies | phones | original | Browser game table, room codes |
 | [Yucata](https://www.yucata.de/en) | varies | async | official | Free, turn-based, licensed |
 
 Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; a weekly action commits the result.
+
+## Spiel des Jahres 2026
+
+| Game | Award | Digital |
+|---|---|---|
+| JinxO | Spiel des Jahres | not on Board Game Arena · word association, 4–7 |
+| Rebirth | Kennerspiel | not on Board Game Arena · Knizia |
+| Moomoo Island | Kinderspiel | not on Board Game Arena · kids |
+| Take Time | SdJ recommended | [Board Game Arena](https://boardgamearena.com/gamepanel?game=taketime) · premium tables |
+| Toy Battle | SdJ recommended | [Board Game Arena](https://boardgamearena.com/gamepanel?game=toybattle) · premium tables |
+| Frosted Blooms | Kennerspiel recommended | [Board Game Arena](https://boardgamearena.com/gamepanel?game=frostedblooms) · free tables |
+| Tag Team | Kennerspiel recommended | [Board Game Arena](https://boardgamearena.com/gamepanel?game=tagteam) · premium tables |
+
+Nothing else from the 2026 lists is on Board Game Arena.
 
 ## Apps
 
