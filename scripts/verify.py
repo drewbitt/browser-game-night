@@ -57,6 +57,12 @@ def main() -> int:
     for g, (status, code, title) in zip(games, results):
         g["status"], g["http"], g["last_checked"] = status, code, today
         counts[status] = counts.get(status, 0) + 1
+    apps = data.get("apps") or []
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        ares = list(ex.map(lambda a: probe(a["url"]), apps))
+    for a, (status, code, title) in zip(apps, ares):
+        a["status"], a["http"], a["last_checked"] = status, code, today
+        counts["app_" + status] = counts.get("app_" + status, 0) + 1
     DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
     print(f"{today}: " + ", ".join(f"{k}={v}" for k, v in sorted(counts.items())))
     for g in games:

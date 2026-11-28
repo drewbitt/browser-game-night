@@ -44,6 +44,15 @@ def main() -> None:
     out += ["Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; "
             "a weekly action commits the result.", ""]
 
+    apps = data.get("apps") or []
+    if apps:
+        out += ["## Apps", "", "| App | Players | Platform | Price | Notes |", "|---|---|---|---|---|"]
+        for a in sorted(apps, key=lambda x: (x.get("status") != "ok", x["name"].lower())):
+            name = f"[{a['name']}]({a['url']})" if a.get("status") != "dead" else a["name"]
+            note = a["notes"] if a.get("status") in (None, "ok") else "**down** · " + a["notes"]
+            out.append(f"| {name} | {a['players']} | {a['platform']} | {a['price']} | {note} |")
+        out.append("")
+
     (ROOT / "README.md").write_text("\n".join(out) + "\n")
     print(f"README.md: {len(games)} games ({ok} ok)")
 

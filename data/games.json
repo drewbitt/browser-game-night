@@ -1039,6 +1039,19 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-28"
+  },
+  {
+   "name": "One Night (browser)",
+   "url": "https://onuw-online.com/",
+   "category": "deduction",
+   "players": "3–12",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Free browser ONUW; Bezier's iOS app is also free",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
   }
  ],
  "dead": [
@@ -1151,6 +1164,96 @@
    "url": "http://anagrams.jonmarkgo.com/",
    "why": "timeout/moved",
    "use": "serpentinegame.com"
+  }
+ ],
+ "apps": [
+  {
+   "name": "Wavelength",
+   "url": "https://www.wavelength.zone/",
+   "players": "2–10+",
+   "platform": "both",
+   "price": "Free, packs $0.99–4.99",
+   "notes": "Publisher's own app; 610 spectrum cards, no ads",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Spaceteam",
+   "url": "https://spaceteam.ca/",
+   "players": "2–4",
+   "platform": "both",
+   "price": "Free",
+   "notes": "Shout commands at each other, same wifi",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Psych!",
+   "url": "https://play.google.com/store/apps/details?id=com.wb.goog.ellen.psych",
+   "players": "3–8",
+   "platform": "both",
+   "price": "Free",
+   "notes": "Bluffing trivia, Warner Bros",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Evil Apples",
+   "url": "https://www.evilapples.com/",
+   "players": "3+",
+   "platform": "both",
+   "price": "Free",
+   "notes": "Cards Against Humanity style, adult",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Codenames",
+   "url": "https://www.czechgames.com/games/codenames-app/",
+   "players": "2–8+",
+   "platform": "both",
+   "price": "$4.99",
+   "notes": "Official CGE app",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Chwazi",
+   "url": "https://play.google.com/store/apps/details?id=com.tendadigital.chwaziApp",
+   "players": "—",
+   "platform": "both",
+   "price": "Free",
+   "notes": "Fingers on screen, picks who starts",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "MiniMix",
+   "url": "https://minimix.games/",
+   "players": "varies",
+   "platform": "Android",
+   "price": "Free",
+   "notes": "12 party mini games, Android only",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
+  },
+  {
+   "name": "Jackbox Party Essentials",
+   "url": "https://www.netflix.com/games/82089527",
+   "players": "3–8",
+   "platform": "TV or browser",
+   "price": "Netflix plan",
+   "notes": "Fibbage 4, Drawful 2, Quiplash 3; phones as controllers",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-28"
   }
  ]
 }

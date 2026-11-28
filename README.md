@@ -1,6 +1,6 @@
 # Browser game night
 
-80 links, re-probed 2026-11-28.
+81 links, re-probed 2026-11-28.
 
 ## Word
 
@@ -44,6 +44,7 @@
 | [Longwave](https://longwave.web.app/) | 2+ | phones | clone | Wavelength, share link |
 | [mafia.gg](https://mafia.gg/) | 4+ | lobby | original | Text-based Mafia |
 | [netgames.io](https://netgames.io/games/) | varies | phones | clone | 7 games: Werewolf 3–21, Avalon 5–10, Secret Sith 5–10, Spyfall, Codewords, Enigma, Love Letter 2–4 |
+| [One Night (browser)](https://onuw-online.com/) | 3–12 | phones | clone | Free browser ONUW; Bezier's iOS app is also free |
 | [Pro Avalon](https://www.proavalon.com) | 5–10 | lobby | clone | Avalon with persistent lobbies |
 | [Secret Hitler (ethanl)](https://secret.ethanl.ee/) | 5–10 | phones | clone | Board-view implementation |
 | [SpyPals](https://spypals.com/) | 3–12 | phones | original | Imposter, Traitor and friends |
@@ -113,4 +114,17 @@
 | [Yucata](https://www.yucata.de/en) | varies | async | official | Free, turn-based, licensed |
 
 Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; a weekly action commits the result.
+
+## Apps
+
+| App | Players | Platform | Price | Notes |
+|---|---|---|---|---|
+| [Chwazi](https://play.google.com/store/apps/details?id=com.tendadigital.chwaziApp) | — | both | Free | Fingers on screen, picks who starts |
+| [Codenames](https://www.czechgames.com/games/codenames-app/) | 2–8+ | both | $4.99 | Official CGE app |
+| [Evil Apples](https://www.evilapples.com/) | 3+ | both | Free | Cards Against Humanity style, adult |
+| [Jackbox Party Essentials](https://www.netflix.com/games/82089527) | 3–8 | TV or browser | Netflix plan | Fibbage 4, Drawful 2, Quiplash 3; phones as controllers |
+| [MiniMix](https://minimix.games/) | varies | Android | Free | 12 party mini games, Android only |
+| [Psych!](https://play.google.com/store/apps/details?id=com.wb.goog.ellen.psych) | 3–8 | both | Free | Bluffing trivia, Warner Bros |
+| [Spaceteam](https://spaceteam.ca/) | 2–4 | both | Free | Shout commands at each other, same wifi |
+| [Wavelength](https://www.wavelength.zone/) | 2–10+ | both | Free, packs $0.99–4.99 | Publisher's own app; 610 spectrum cards, no ads |
 
