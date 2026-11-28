@@ -1,6 +1,6 @@
 # Online board and party games
 
-**71 live entries · 71 verified reachable · 22 dead links documented.** Last probe: 2026-11-27.
+**71 live entries · 71 verified reachable · 22 dead links documented.** Last probe: 2026-11-28.
 
 A list of games you can actually open tonight. Every row carries its play shape (room code on your own phone vs one shared screen), cost, and whether it is the publishers' build or a fan reimplementation. Links are re-probed weekly by `scripts/verify.py`; rows that stop resolving move to [Dead links](#dead-links).
 
