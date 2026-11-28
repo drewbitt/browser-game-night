@@ -15,7 +15,7 @@ CATS = [
     ("platform", "Platforms"),
 ]
 MODE = {"room": "room", "one-screen": "screen", "lobby": "lobby", "async": "async"}
-PROV = {"official": "official", "fan": "fan", "clone": "clone"}
+PROV = {"official": "official", "clone": "clone", "original": "original"}
 
 
 def main() -> None:
@@ -23,17 +23,19 @@ def main() -> None:
     games, dead = data["games"], data["dead"]
     checked = max((g.get("last_checked") or "") for g in games)
     ok = sum(1 for g in games if g.get("status") == "ok")
+    n = {k: sum(1 for g in games if g["provenance"] == k) for k in ("official", "original", "clone")}
 
     out = [
         "# Browser game night",
         "",
-        f"{ok} links, re-probed {checked}. Free to play; four have optional paid tiers. "
+        f"{ok} links, re-probed {checked}. {n['official']} official builds, {n['original']} "
+        f"independent, {n['clone']} unlicensed. Free to play; four have optional paid tiers.",
         "Most are room-code games: one person opens a room, everyone else joins on their phone.",
         "",
         "`room` = own device per player · `screen` = one shared display · `lobby` = public "
-        "matchmaking · `async` = turn-based · `official` = publisher build · `fan` = unofficial · "
-        "`clone` = unlicensed reimplementation. Players is the range the site states; "
-        "`varies` means it doesn't state one.",
+        "matchmaking · `async` = turn-based · `official` = publisher build · `clone` = unlicensed "
+        "copy of a published game · `original` = independent rules. Players is the range the site "
+        "states; `varies` means it doesn't state one.",
         "",
     ]
     for key, title in CATS:
