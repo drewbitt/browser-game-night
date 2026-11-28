@@ -1178,7 +1178,7 @@
    "notes": "Party games played on phones",
    "login": true,
    "http": 200,
-   "status": "ok",
+   "status": "flaky",
    "last_checked": "2026-11-28"
   },
   {

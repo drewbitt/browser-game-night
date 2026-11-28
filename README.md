@@ -70,7 +70,6 @@
 | [FunClubGroup](https://funclubgroup.com/) | varies | phones | original | Trivia, bingo, spin wheel, no signup |
 | [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games, 5-char code, AI solo mode |
 | [GameBuddies](https://gamebuddies.io/) | 2+ | phones | clone | Bingo, Letter Rush, Schooled!, WereBuddies |
-| [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games played on phones |
 | [GamingCouch](https://gamingcouch.com/) | 1–8 | 1 screen | original | Phone-as-controller arcade |
 | [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, team trivia |
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | TV + phones as controllers, 14 games |
@@ -82,6 +81,7 @@
 | [Table Party](https://tableparty.io/) | varies | phones | clone | 51 games incl. Art Fraud, Spectrum, Clover, Thorns (Skull), Secret Dictator, Word Bomb |
 | [Tavernly](https://tavernly.io/) | varies | phones | clone | 49 clone titles, rooms + bots |
 | [Twentyroll](https://twentyroll.com/) | 2–12 | phones | original | 6 games, one code; host account; $3.99 night pass · paid tier |
+| [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games played on phones |
 
 ## Cards and boards
 
