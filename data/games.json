@@ -2107,7 +2107,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "original",
-   "notes": "67 Japanese games: shogi, mahjong, go; 65 need no login",
+   "notes": "67 Japanese games: shogi, mahjong, go; English UI, 65 need no login",
    "login": true,
    "status": "ok",
    "http": 200,
@@ -2429,20 +2429,6 @@
    "last_checked": "2026-11-29"
   },
   {
-   "name": "Onitama",
-   "url": "https://onitama.online",
-   "category": "board",
-   "players": "2",
-   "mode": "lobby",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "Real-time public or private games; Spanish UI",
-   "login": true,
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-29"
-  },
-  {
    "name": "Ashes Ascendancy (Ashteki)",
    "url": "https://ashteki.com",
    "category": "board",
@@ -2606,19 +2592,6 @@
    "last_checked": "2026-11-29"
   },
   {
-   "name": "Board Game Hiroba",
-   "url": "https://boardgamecat.com",
-   "category": "platform",
-   "players": "2+",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "original",
-   "notes": "Japanese: BOMB, Pig's Tail, Page One, Reversi, Gomoku; no signup",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-29"
-  },
-  {
    "name": "Omok Board",
    "url": "https://omokboard.com",
    "category": "platform",
@@ -2626,7 +2599,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "original",
-   "notes": "14 games: omok, chess, 2048; AI or online, no signup",
+   "notes": "14 games: omok, chess, 2048; AI or online, English UI, no signup",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -2653,7 +2626,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "original",
-   "notes": "Portuguese classics: truco, buraco, domino, xadrez, ludo",
+   "notes": "Portuguese classics: truco, buraco, domino, xadrez, ludo; English version",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
