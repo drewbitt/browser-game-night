@@ -1,6 +1,6 @@
 # Browser game night
 
-150 games, 150 live, re-probed 2026-11-29.
+151 games, 151 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -136,6 +136,7 @@
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yahtzee, Categories, GeoGuess; room codes |
 | [Jinteki](https://www.jinteki.net/) | 2 | lobby | clone | needs an account · Android: Netrunner; expects you to know the game |
+| [Laser Chess](https://gamesnight.me/games/laser-chess) | 2 | phones | clone | Khet-style laser duel; casual or ranked, share a link |
 | [Liar's Dice Project](https://liarsdiceproject.com/) | varies | phones | original | Guest seat, create or join a room |
 | [Lichess](https://lichess.org/) | 2 | lobby | original | Chess; ad-free and open source, no paywalls |
 | [lidraughts](https://lidraughts.org/) | 2 | lobby | original | Draughts and checkers variants; free, open source |

@@ -1167,8 +1167,8 @@
    "provenance": "original",
    "notes": "Party games played on phones",
    "login": true,
-   "http": 0,
-   "status": "flaky",
+   "http": 200,
+   "status": "ok",
    "last_checked": "2026-11-29"
   },
   {
@@ -1968,6 +1968,19 @@
    "cost": "free",
    "provenance": "original",
    "notes": "Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Laser Chess",
+   "url": "https://gamesnight.me/games/laser-chess",
+   "category": "board",
+   "players": "2",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Khet-style laser duel; casual or ranked, share a link",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-29"
