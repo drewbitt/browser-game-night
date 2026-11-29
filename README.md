@@ -83,15 +83,15 @@
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [Beanbag](https://beanbag.joinity.site/) | 2–12 | phones | original | 11 games incl. Greed Island, Fakeypedia, Hive Mind; 4-letter code |
-| [Blip Party](https://www.blipparty.com/) | 1–8 | phones | original | 61 games, 4-letter code, no account |
-| [Boardly](https://boardly.online/) | varies | phones | original | 12 games, share link, bots |
+| [Blip Party](https://www.blipparty.com/) | 1–8 | phones | original | 61 party games — trivia, drawing, bluffing; 4-letter code, no account |
+| [Boardly](https://boardly.online/) | varies | phones | original | 12 games: Yahtzee, Find the Spy, Memory; share a link |
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | phones | clone | Unofficial table for the 2025 SdJ winner |
 | [Cards Against Formality](https://www.cardsagainstformality.io/) | varies | phones | clone | Unofficial CAH; make a room, share the link; 23 languages |
 | [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | 1 screen | clone | One device, 2–8, first to 200 |
 | [Flip 7 (room codes)](https://gamesnight.me/games/flip7) | 2–7 | phones | clone | Link or 5-letter code, bots fill empty seats, no account |
 | [Flip 7 (rooms and bots)](https://flip7cards.com/) | 1–8 | phones | clone | Rooms for 8 with AI seats, 6-character code, no account |
 | [FunClubGroup](https://funclubgroup.com/) | varies | phones | original | Trivia, bingo, spin wheel, no signup |
-| [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games, five-character room code |
+| [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games: Uno, Yahtzee, Battleship, Spades, chess; code or link |
 | [GameBuddies](https://gamebuddies.io/) | 2+ | phones | clone | Bingo, Letter Rush, Schooled!, WereBuddies |
 | [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games played on phones |
 | [GameWave](https://gamewave.fun/) | 2–10 | phones | clone | Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up |
@@ -99,20 +99,20 @@
 | [Greed Island](https://beanbag.joinity.site/games/greedisland/) | 2–12 | phones | original | Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards |
 | [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, team trivia |
 | [Huddle](https://www.huddlenight.com/games) | 2–12 | phones | original | 7 games incl. Spyfall, Wavelength, ITO; 4-digit code, no signup |
-| [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | TV + phones as controllers, 14 games |
+| [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | 14 mini-games, TV plus phones as controllers; room code |
 | [Massive Decks](https://md.rereadgames.com/) | varies | phones | clone | Cards Against Humanity with your own imported decks |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
 | [Out of Context](https://outofcontext.party/) | 2+ | phones | original | Jackbox- and Telestrations-style mini-game suite |
-| [PlayNinja](https://playninja.co/games) | varies | phones | original | Party games incl. No Thanks!; link only, no account |
-| [PLAYROOM](https://playroom-game.com/en) | varies | phones | original | 9 games in English, 4-letter code, multilingual |
+| [PlayNinja](https://playninja.co/games) | varies | phones | original | 23 party games plus an async quiz; link only, no account |
+| [PLAYROOM](https://playroom-game.com/en) | varies | phones | original | Japanese arcade puzzle races; 9 games in English |
 | [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) | varies | phones | clone | Cards Against Humanity clone; the long-running one |
 | [Quack Stanley](https://quackstanley.net/) | varies | phones | original | Snake Oil-style pitch game; phones in the room, no install |
 | [Rocketcrab](https://rocketcrab.com/) | 2+ | phones | original | Platform of phone party games, actively maintained |
 | [Scam With Your Friends](https://scam.gamefun.world/) | 1–4 | phones | clone | Co-op call-centre sim for up to four; voice chat built in |
-| [Slorp](https://slorp.net/) | 1–10 | phones | original | 11 games, no accounts |
-| [Table Party](https://tableparty.io/) | varies | phones | clone | 51 games incl. Art Fraud, Spectrum, Clover, Thorns (Skull), Secret Dictator, Word Bomb |
+| [Slorp](https://slorp.net/) | 1–10 | phones | original | 11 games: 3 party, 4 for two, 3 action; no accounts |
+| [Table Party](https://tableparty.io/) | varies | phones | clone | 51 games incl. Art Fraud, Spectrum, Clover, Five Letters |
 | [Tavernly](https://tavernly.io/) | varies | phones | clone | 49 clone titles, rooms + bots |
-| [Twentyroll](https://twentyroll.com/) | 2–12 | phones | original | 6 games, one code; host account; $3.99 night pass · paid tier |
+| [Twentyroll](https://twentyroll.com/) | 2–12 | phones | original | 6 games incl. Imposter, Trivia Night; $3.99 night pass · paid tier |
 | [Wits & Wagers](https://witswagers.live/) | varies | phones | clone | Betting trivia: closest guess wins, no need to be right |
 
 ## Cards and boards
@@ -166,21 +166,21 @@
 |---|---|---|---|---|
 | [18xx.games](https://18xx.games) | 2–12 | async | clone | 18xx rail games |
 | [Board Game Arena](https://boardgamearena.com/) | varies | phones | official | needs an account · ~1,470 licensed games; Premium unlocks some tables · paid tier |
-| [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Server-based board games |
-| [BoardSpace](https://boardspace.net/) | varies | lobby | original | needs an account · Long-running catalogue of abstracts and strategy games; account to play |
-| [BrettspielWelt](https://www.brettspielwelt.de/) | 2+ | lobby | official | needs an account · German portal, huge catalogue |
+| [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Six euros only: Rurik, Manhattan Project: Energy Empire |
+| [BoardSpace](https://boardspace.net/) | varies | lobby | original | needs an account · Abstracts — Hex, Twixt, Amazons, GIPF — plus a few euros |
+| [BrettspielWelt](https://www.brettspielwelt.de/) | 2+ | lobby | official | needs an account · Carcassonne, Catan, Puerto Rico, Bohnanza, Tichu; 20+ years |
 | [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official Dominion · paid tier |
-| [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | phones | original | Open-source board games |
-| [FunNode](https://www.funnode.com) | 2+ | lobby | original | Liar's dice, hearts, pool |
+| [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | phones | original | Open source: Skat, Doppelkopf, Bridge plus Sushi Go and Skull clones |
+| [FunNode](https://www.funnode.com) | 2+ | lobby | original | Chess, backgammon, spades, Farkle, Liar's Dice; no install |
 | [Hanab Live](https://hanab.live) | 2–5 | phones | clone | Hanabi |
 | [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | clone | Innovation |
 | [Mattle](https://mattle.online/) | varies | phones | clone | Splendor, 6 nimmt!, Take 5 reimplementations + clock tool |
-| [PlayOK](https://www.playok.com/) | 2+ | lobby | original | Classic card/board games |
+| [PlayOK](https://www.playok.com/) | 2+ | lobby | original | Busy lobbies: xiangqi, canasta, chess, go; no install |
 | [Screentop](https://screentop.gg/) | varies | lobby | original | needs an account · Browser tabletop: Ahoy, Beacon Patrol, Codex, City of Winter |
-| [Tabletopia](https://tabletopia.com/) | 2+ | phones | official | needs an account · 2,500 titles; free tier limits tables |
+| [Tabletopia](https://tabletopia.com/) | 2+ | phones | official | needs an account · 2,500 titles, sandbox physics; free tier limits tables |
 | [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | clone | Terra Mystica |
-| [VirtualTabletop.io](https://virtualtabletop.io/) | varies | phones | original | Browser game table, room codes |
-| [Yucata](https://www.yucata.de/en) | varies | async | official | needs an account · Turn-based, licensed catalogue |
+| [VirtualTabletop.io](https://virtualtabletop.io/) | varies | phones | original | Virtual table, no rules engine; rooms by name, no account |
+| [Yucata](https://www.yucata.de/en) | varies | async | official | needs an account · 200+ board and card games; free, ad-free, turn-based since the 90s |
 
 ## Free on Board Game Arena
 

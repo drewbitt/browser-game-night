@@ -385,7 +385,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "51 games incl. Art Fraud, Spectrum, Clover, Thorns (Skull), Secret Dictator, Word Bomb",
+   "notes": "51 games incl. Art Fraud, Spectrum, Clover, Five Letters",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -424,7 +424,7 @@
    "mode": "room",
    "cost": "free+paid",
    "provenance": "original",
-   "notes": "6 games, one code; host account; $3.99 night pass",
+   "notes": "6 games incl. Imposter, Trivia Night; $3.99 night pass",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -620,7 +620,7 @@
    "mode": "async",
    "cost": "free",
    "provenance": "official",
-   "notes": "Turn-based, licensed catalogue",
+   "notes": "200+ board and card games; free, ad-free, turn-based since the 90s",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29",
@@ -647,7 +647,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Open-source board games",
+   "notes": "Open source: Skat, Doppelkopf, Bridge plus Sushi Go and Skull clones",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -660,7 +660,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Server-based board games",
+   "notes": "Six euros only: Rurik, Manhattan Project: Energy Empire",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -673,7 +673,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "official",
-   "notes": "German portal, huge catalogue",
+   "notes": "Carcassonne, Catan, Puerto Rico, Bohnanza, Tichu; 20+ years",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29",
@@ -687,7 +687,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "original",
-   "notes": "Classic card/board games",
+   "notes": "Busy lobbies: xiangqi, canasta, chess, go; no install",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -700,7 +700,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "original",
-   "notes": "Liar's dice, hearts, pool",
+   "notes": "Chess, backgammon, spades, Farkle, Liar's Dice; no install",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -713,7 +713,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Browser game table, room codes",
+   "notes": "Virtual table, no rules engine; rooms by name, no account",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -792,7 +792,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "61 games, 4-letter code, no account",
+   "notes": "61 party games — trivia, drawing, bluffing; 4-letter code, no account",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -805,7 +805,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "32 games, five-character room code",
+   "notes": "32 games: Uno, Yahtzee, Battleship, Spades, chess; code or link",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -818,7 +818,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "12 games, share link, bots",
+   "notes": "12 games: Yahtzee, Find the Spy, Memory; share a link",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -831,7 +831,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "9 games in English, 4-letter code, multilingual",
+   "notes": "Japanese arcade puzzle races; 9 games in English",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -844,7 +844,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "11 games, no accounts",
+   "notes": "11 games: 3 party, 4 for two, 3 action; no accounts",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -857,7 +857,7 @@
    "mode": "one-screen",
    "cost": "free",
    "provenance": "original",
-   "notes": "TV + phones as controllers, 14 games",
+   "notes": "14 mini-games, TV plus phones as controllers; room code",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -1052,7 +1052,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "official",
-   "notes": "2,500 titles; free tier limits tables",
+   "notes": "2,500 titles, sandbox physics; free tier limits tables",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29",
@@ -1215,7 +1215,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Party games incl. No Thanks!; link only, no account",
+   "notes": "23 party games plus an async quiz; link only, no account",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -1529,7 +1529,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "original",
-   "notes": "Long-running catalogue of abstracts and strategy games; account to play",
+   "notes": "Abstracts — Hex, Twixt, Amazons, GIPF — plus a few euros",
    "login": true,
    "status": "ok",
    "http": 200,
