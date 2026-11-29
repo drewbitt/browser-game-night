@@ -2459,6 +2459,19 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Badlands Online (Radlands)",
+   "url": "https://badlands.gugs.dev/",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Unlicensed Radlands; quickplay lobbies, custom game, passive AI",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
@@ -2749,6 +2762,34 @@
    "use": "warofthering.online",
    "status": "closed",
    "http": 200
+  },
+  {
+   "url": "https://hana.dfor.dev",
+   "why": "connection times out",
+   "use": "Board Game Arena",
+   "status": "dead",
+   "http": 0
+  },
+  {
+   "url": "https://santorini.onrender.com",
+   "why": "service suspended by owner",
+   "use": "Board Game Arena or Tabletopia",
+   "status": "closed",
+   "http": 503
+  },
+  {
+   "url": "https://mindbug-three.vercel.app",
+   "why": "deploy fails with a 500",
+   "use": "no live build found",
+   "status": "dead",
+   "http": 500
+  },
+  {
+   "url": "https://hmyz.it",
+   "why": "NXDOMAIN",
+   "use": "Board Space or Board Game Arena",
+   "status": "dead",
+   "http": 0
   }
  ],
  "apps": [

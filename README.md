@@ -1,6 +1,6 @@
 # Browser game night
 
-187 games, 187 live, re-probed 2026-11-29.
+188 games, 188 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -136,6 +136,7 @@
 | [Ashes Ascendancy (Ashteki)](https://ashteki.com) | 2 | lobby | clone | needs an account · Community server for Ashes Reborn; deck building |
 | [Azul Tiles](https://www.azultiles.com/) | 2–4 | lobby | clone | Azul; create a game or join the open-games list |
 | [Backgammon Galaxy](https://backgammongalaxy.com/) | 2 | lobby | original | Backgammon; live lobby and tournaments |
+| [Badlands Online (Radlands)](https://badlands.gugs.dev/) | 2 | lobby | clone | Unlicensed Radlands; quickplay lobbies, custom game, passive AI |
 | [Big Bean Battle](https://bigbeanbattle.com/) | 1–8 | phones | original | Push beans for garden plots, up to 8; join or host |
 | [Blazing 8s](https://blaze-arena8.pages.dev/) | 2–6 | phones | clone | Crazy Eights with avatars and a room code; no login |
 | [Bloob.io](https://bloob.io/) | 2+ | phones | original | Yacht (Yahtzee), battleship, checkers, cribbage; invite links |
