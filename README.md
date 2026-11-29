@@ -16,7 +16,7 @@
 | [Crosswords Arena](https://crosswordsarena.com/en) | 2 | phones | original | Head-to-head crossword duel, two players |
 | [eWord Challenge](https://www.ewordchallenge.net/) | varies | phones | clone | Boggle; guest play or invite friends to a private game |
 | [FateRound](https://fateround.com/games/wordle) | 2+ | phones | clone | Wordle race and other room-code word games |
-| [Fishbowl / Salad Bowl](https://fishbowl-game.com/) | 4+ | phones | original | Site states 4 minimum |
+| [Fishbowl / Salad Bowl](https://fishbowl-game.com/) | 4+ | phones | original | Taboo, charades and password rounds; 4-letter code |
 | [Imposter](https://imposter.app/online/) | varies | phones | original | Secret word, clues, one player bluffing; room codes |
 | [Internet Scrabble Club](https://www.isc.ro/) | 2–4 | lobby | clone | Serious Scrabble, signup + invites |
 | [Just One](https://just1.herokuapp.com/) | 3+ | phones | clone | Co-op clue-giving; the classic clone |
@@ -39,7 +39,7 @@
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
-| [Broken Picturephone](https://www.brokenpicturephone.com/) | varies | phones | original | No timer, visible backlog |
+| [Broken Picturephone](https://www.brokenpicturephone.com/) | varies | phones | original | Draw-and-caption books; name plus room code, no account |
 | [DoodleGuesser](https://doodleguesser.com/) | 2–8 | phones | original | 80-second turns, invite link |
 | [Drawasaurus](https://www.drawasaurus.org) | varies | phones | original | Custom words, extra settings |
 | [Drawception](https://drawception.com/) | varies | async | original | Picture telephone with strangers, ten-minute rounds |
@@ -69,10 +69,10 @@
 | [Pro Avalon](https://www.proavalon.com) | 5–10 | lobby | clone | Avalon with persistent lobbies |
 | [Secret Hitler (ethanl)](https://secret.ethanl.ee/) | 5–10 | phones | clone | Board-view implementation |
 | [Spyfall Online](https://spyfall.ch/en) | varies | phones | clone | No signup, quick lobby, rounds in the browser |
-| [SpyPals](https://spypals.com/) | 3–12 | phones | original | Imposter, Traitor and friends |
+| [SpyPals](https://spypals.com/) | 3–12 | phones | original | Imposter and Traitor: The Final War; rooms, no account |
 | [Sus Party](https://susparty.com/) | 3–20+ | phones | original | Among Us IRL with real-world tasks |
 | [Town of Salem](https://www.townofsalem.io/) | varies | lobby | original | needs an account · Mafia-style role chaos in public queues |
-| [Traitors](https://snakeout.tannerkrewson.com/) | 3–10 | phones | clone | Ex-Snakeout; Resistance-style, no elimination |
+| [Traitors](https://snakeout.tannerkrewson.com/) | 3–10 | phones | clone | Sabotage (Resistance) or Banishment (Mafia), 3–10; no account |
 | [Ultimafia](https://ultimafia.com/) | 4+ | lobby | original | Mafia variants with public tables |
 | [Undercover Word](https://undercoverword.com/) | 4–10 | phones | clone | Undercover / Who's the Spy, guest play |
 | [Wavelength Game](https://wavelengthgame.app/) | varies | phones | clone | Wavelength, no sign-up |
@@ -95,7 +95,7 @@
 | [GameBuddies](https://gamebuddies.io/) | 2+ | phones | clone | Bingo, Letter Rush, Schooled!, WereBuddies |
 | [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games played on phones |
 | [GameWave](https://gamewave.fun/) | 2–10 | phones | clone | Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up |
-| [GamingCouch](https://gamingcouch.com/) | 1–8 | 1 screen | original | Phone-as-controller arcade |
+| [GamingCouch](https://gamingcouch.com/) | 1–8 | 1 screen | original | Physics party arcade, 1–8 players, phones as controllers |
 | [Greed Island](https://beanbag.joinity.site/games/greedisland/) | 2–12 | phones | original | Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards |
 | [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, team trivia |
 | [Huddle](https://www.huddlenight.com/games) | 2–12 | phones | original | 7 games incl. Spyfall, Wavelength, ITO; 4-digit code, no signup |
@@ -128,13 +128,13 @@
 | [BrettspielNetz](https://www.brettspielnetz.de/) | varies | async | original | German UI; backgammon, Lost Cities, mill, turn-based |
 | [BuddyBoardGames](https://buddyboardgames.com/) | varies | phones | original | ~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts, Cribbage; room links, no sign-in |
 | [Casual Arena](https://www.casualarena.com/) | 2+ | phones | original | needs an account · Pool, cards and board games |
-| [Colonist](https://colonist.io/) | varies | phones | clone | Catan clone, fastest matchmaking |
+| [Colonist](https://colonist.io/) | varies | phones | clone | Catan with public matchmaking and friend rooms; no signup |
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | clone | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
 | [DragnCards](https://dragncards.com/) | varies | phones | original | Free platform for co-op card games, Marvel Champions onwards |
 | [Foony](https://foony.com/games/hearts) | 3–6 | phones | original | Hearts and other classic cards, no signup |
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
-| [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yatzy, Categories, GeoGuess |
+| [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yahtzee, Categories, GeoGuess; room codes |
 | [Jinteki](https://www.jinteki.net/) | 2 | lobby | clone | needs an account · Android: Netrunner; expects you to know the game |
 | [Liar's Dice Project](https://liarsdiceproject.com/) | varies | phones | original | Guest seat, create or join a room |
 | [Lichess](https://lichess.org/) | 2 | lobby | original | Chess; ad-free and open source, no paywalls |
@@ -148,12 +148,12 @@
 | [Playboard.gg](https://playboard.gg/en) | 2–4 | phones | original | Room code board games, guest play allowed |
 | [PlayDrift Dominoes](https://dominoes.playdrift.com/) | varies | lobby | original | Dominoes with strangers: draw, block, all-fives |
 | [PlayHex](https://playhex.org/) | 2 | lobby | original | Hex; open source, play people or bots |
-| [PlayingCards.io](https://playingcards.io/) | 1–20 | phones | original | Room codes, custom tables · paid tier |
+| [PlayingCards.io](https://playingcards.io/) | 1–20 | phones | original | Virtual card table for any deck; room codes, no account · paid tier |
 | [PlayStrategy](https://playstrategy.org/) | 2 | lobby | original | Chess, draughts, Go, backgammon and variants; free, open source |
 | [Qwixx Online](https://qwixx.online/) | varies | 1 screen | clone | Roll-and-write sheets on one device; unaffiliated build |
 | [Rally the Troops](https://rally-the-troops.com/) | 2 | async | clone | needs an account · Wargames, invite or lobby, no ads |
 | [Richup](https://richup.io/) | 2–8 | phones | clone | Monopoly with trading, no account |
-| [Set with Friends](https://setwithfriends.com/) | 2+ | phones | clone | Real-time Set |
+| [Set with Friends](https://setwithfriends.com/) | 2+ | phones | clone | Real-time Set; join any open room, no account |
 | [Simple Card Games](https://www.simplecardgames.com/) | 2–4 | phones | original | Spades, hearts, euchre, no sign-up |
 | [Swords and Ravens](https://swordsandravens.net/) | 3–6 | async | clone | needs an account · A Game of Thrones BG, 2nd ed plus all three expansions |
 | [Table Mahjong](https://tablemahjong.com/online-mahjong/) | 4 | phones | original | Hong Kong mahjong; private rooms, no account |
@@ -164,21 +164,21 @@
 
 | Site | Players | How | Type | Notes |
 |---|---|---|---|---|
-| [18xx.games](https://18xx.games) | 2–12 | async | clone | 18xx rail games |
+| [18xx.games](https://18xx.games) | 2–12 | async | clone | Open-source 18xx, live or async, free |
 | [Board Game Arena](https://boardgamearena.com/) | varies | phones | official | needs an account · ~1,470 licensed games; Premium unlocks some tables · paid tier |
 | [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Six euros only: Rurik, Manhattan Project: Energy Empire |
 | [BoardSpace](https://boardspace.net/) | varies | lobby | original | needs an account · Abstracts — Hex, Twixt, Amazons, GIPF — plus a few euros |
 | [BrettspielWelt](https://www.brettspielwelt.de/) | 2+ | lobby | official | needs an account · Carcassonne, Catan, Puerto Rico, Bohnanza, Tichu; 20+ years |
-| [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official Dominion · paid tier |
+| [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official client; base set free, expansions by subscription · paid tier |
 | [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | phones | original | Open source: Skat, Doppelkopf, Bridge plus Sushi Go and Skull clones |
 | [FunNode](https://www.funnode.com) | 2+ | lobby | original | Chess, backgammon, spades, Farkle, Liar's Dice; no install |
-| [Hanab Live](https://hanab.live) | 2–5 | phones | clone | Hanabi |
-| [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | clone | Innovation |
+| [Hanab Live](https://hanab.live) | 2–5 | phones | clone | needs an account · Free co-op Hanabi with replays; account for stats |
+| [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | clone | needs an account · Beta; sign in with Google or GitHub |
 | [Mattle](https://mattle.online/) | varies | phones | clone | Splendor, 6 nimmt!, Take 5 reimplementations + clock tool |
 | [PlayOK](https://www.playok.com/) | 2+ | lobby | original | Busy lobbies: xiangqi, canasta, chess, go; no install |
 | [Screentop](https://screentop.gg/) | varies | lobby | original | needs an account · Browser tabletop: Ahoy, Beacon Patrol, Codex, City of Winter |
 | [Tabletopia](https://tabletopia.com/) | 2+ | phones | official | needs an account · 2,500 titles, sandbox physics; free tier limits tables |
-| [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | clone | Terra Mystica |
+| [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | clone | needs an account · Async Terra Mystica with seasonal tournaments; account |
 | [VirtualTabletop.io](https://virtualtabletop.io/) | varies | phones | original | Virtual table, no rules engine; rooms by name, no account |
 | [Yucata](https://www.yucata.de/en) | varies | async | official | needs an account · 200+ board and card games; free, ad-free, turn-based since the 90s |
 

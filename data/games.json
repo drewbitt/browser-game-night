@@ -99,7 +99,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Site states 4 minimum",
+   "notes": "Taboo, charades and password rounds; 4-letter code",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -229,7 +229,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "No timer, visible backlog",
+   "notes": "Draw-and-caption books; name plus room code, no account",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -255,7 +255,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "Ex-Snakeout; Resistance-style, no elimination",
+   "notes": "Sabotage (Resistance) or Banishment (Mafia), 3–10; no account",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -437,7 +437,7 @@
    "mode": "one-screen",
    "cost": "free",
    "provenance": "original",
-   "notes": "Phone-as-controller arcade",
+   "notes": "Physics party arcade, 1–8 players, phones as controllers",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -502,7 +502,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "Catan clone, fastest matchmaking",
+   "notes": "Catan with public matchmaking and friend rooms; no signup",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -541,7 +541,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "Real-time Set",
+   "notes": "Real-time Set; join any open room, no account",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -554,7 +554,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "UNO, Yatzy, Categories, GeoGuess",
+   "notes": "UNO, Yahtzee, Categories, GeoGuess; room codes",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -580,7 +580,7 @@
    "mode": "room",
    "cost": "free+paid",
    "provenance": "original",
-   "notes": "Room codes, custom tables",
+   "notes": "Virtual card table for any deck; room codes, no account",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -726,7 +726,7 @@
    "mode": "async",
    "cost": "free",
    "provenance": "clone",
-   "notes": "18xx rail games",
+   "notes": "Open-source 18xx, live or async, free",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -739,10 +739,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "Hanabi",
+   "notes": "Free co-op Hanabi with replays; account for stats",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-29"
+   "last_checked": "2026-11-29",
+   "login": true
   },
   {
    "name": "Dominion Online",
@@ -752,7 +753,7 @@
    "mode": "lobby",
    "cost": "free+paid",
    "provenance": "official",
-   "notes": "Official Dominion",
+   "notes": "Official client; base set free, expansions by subscription",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29",
@@ -766,10 +767,11 @@
    "mode": "async",
    "cost": "free",
    "provenance": "clone",
-   "notes": "Terra Mystica",
+   "notes": "Async Terra Mystica with seasonal tournaments; account",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-29"
+   "last_checked": "2026-11-29",
+   "login": true
   },
   {
    "name": "Innovation (isotropic)",
@@ -779,10 +781,11 @@
    "mode": "async",
    "cost": "free",
    "provenance": "clone",
-   "notes": "Innovation",
+   "notes": "Beta; sign in with Google or GitHub",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-29"
+   "last_checked": "2026-11-29",
+   "login": true
   },
   {
    "name": "Blip Party",
@@ -870,7 +873,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Imposter, Traitor and friends",
+   "notes": "Imposter and Traitor: The Final War; rooms, no account",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -1164,8 +1167,8 @@
    "provenance": "original",
    "notes": "Party games played on phones",
    "login": true,
-   "http": 200,
-   "status": "ok",
+   "http": 0,
+   "status": "flaky",
    "last_checked": "2026-11-29"
   },
   {
