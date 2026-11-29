@@ -1,6 +1,6 @@
 # Browser game night
 
-152 games, 152 live, re-probed 2026-11-29.
+150 games, 150 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -90,9 +90,8 @@
 | [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | 1 screen | clone | One device, 2–8, first to 200 |
 | [Flip 7 (room codes)](https://gamesnight.me/games/flip7) | 2–7 | phones | clone | Link or 5-letter code, bots fill empty seats, no account |
 | [Flip 7 (rooms and bots)](https://flip7cards.com/) | 1–8 | phones | clone | Rooms for 8 with AI seats, 6-character code, no account |
-| [Flip 7 (vs bots)](https://flip-seven.com/) | 1 | 1 screen | clone | Solo vs up to 7 bots, Classic and Conflict rules, ratings |
 | [FunClubGroup](https://funclubgroup.com/) | varies | phones | original | Trivia, bingo, spin wheel, no signup |
-| [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games, 5-char code, AI solo mode |
+| [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games, five-character room code |
 | [GameBuddies](https://gamebuddies.io/) | 2+ | phones | clone | Bingo, Letter Rush, Schooled!, WereBuddies |
 | [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games played on phones |
 | [GameWave](https://gamewave.fun/) | 2–10 | phones | clone | Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up |
@@ -125,7 +124,6 @@
 | [Azul Tiles](https://www.azultiles.com/) | 2–4 | lobby | clone | Azul; create a game or join the open-games list |
 | [Backgammon Galaxy](https://backgammongalaxy.com/) | 2 | lobby | original | Backgammon; live lobby and tournaments |
 | [Bloob.io](https://bloob.io/) | 2+ | phones | original | Yacht (Yahtzee), battleship, checkers, cribbage; invite links |
-| [Board Gaming Hub](https://boardgaminghub.com/) | varies | 1 screen | original | 36 solo browser board/puzzle games |
 | [boardgames.zone](https://boardgames.zone/) | varies | phones | original | 61 games incl. chess, Go, backgammon; share a link, no signup |
 | [BrettspielNetz](https://www.brettspielnetz.de/) | varies | async | original | German UI; backgammon, Lost Cities, mill, turn-based |
 | [BuddyBoardGames](https://buddyboardgames.com/) | varies | phones | original | ~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts, Cribbage; room links, no sign-in |

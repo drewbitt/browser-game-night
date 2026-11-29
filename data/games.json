@@ -805,7 +805,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "32 games, 5-char code, AI solo mode",
+   "notes": "32 games, five-character room code",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -923,19 +923,6 @@
    "cost": "free",
    "provenance": "original",
    "notes": "Draw and guess, no ads",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-29"
-  },
-  {
-   "name": "Board Gaming Hub",
-   "url": "https://boardgaminghub.com/",
-   "category": "board",
-   "players": "varies",
-   "mode": "one-screen",
-   "cost": "free",
-   "provenance": "original",
-   "notes": "36 solo browser board/puzzle games",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
@@ -1957,19 +1944,6 @@
    "last_checked": "2026-11-29"
   },
   {
-   "name": "Flip 7 (vs bots)",
-   "url": "https://flip-seven.com/",
-   "category": "party",
-   "players": "1",
-   "mode": "one-screen",
-   "cost": "free",
-   "provenance": "clone",
-   "notes": "Solo vs up to 7 bots, Classic and Conflict rules, ratings",
-   "status": "ok",
-   "http": 200,
-   "last_checked": "2026-11-29"
-  },
-  {
    "name": "Beanbag",
    "url": "https://beanbag.joinity.site/",
    "category": "party",
@@ -2233,6 +2207,20 @@
    "why": "8-player rooms but a 100-card house deck",
    "use": "Flip 7 (rooms and bots)",
    "status": "dupe",
+   "http": 200
+  },
+  {
+   "url": "https://flip-seven.com/",
+   "why": "solo against bots only — no second human",
+   "use": "Flip 7 (rooms and bots)",
+   "status": "solo",
+   "http": 200
+  },
+  {
+   "url": "https://boardgaminghub.com/",
+   "why": "36 solo puzzles — nothing two people can play",
+   "use": "none",
+   "status": "solo",
    "http": 200
   }
  ],

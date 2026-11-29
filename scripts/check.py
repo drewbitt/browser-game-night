@@ -54,6 +54,8 @@ def main() -> int:
             err(f"{n}: empty notes")
         if not PLAYERS.match(str(g.get("players", ""))):
             err(f"{n}: players {g.get('players')!r} is not 'N', 'N–M', 'N+', 'varies' or '—'")
+        if str(g.get("players", "")).strip() == "1":
+            err(f"{n}: single-player only, and this list is for game night")
         for field, cap in (("name", 44), ("players", 10), ("notes", 130)):
             v = str(g.get(field, ""))
             if len(v) > cap:
@@ -93,7 +95,7 @@ def main() -> int:
     for x in data.get("dead") or []:
         if not x.get("url") or not x.get("why"):
             err(f"dead entry without url/why: {x}")
-        if x.get("status") not in {"dead", "hijack", "closed", "flaky", "moved", "dupe"}:
+        if x.get("status") not in {"dead", "hijack", "closed", "flaky", "moved", "dupe", "solo"}:
             err(f"dead entry {x.get('url')}: status {x.get('status')!r} not in the ledger vocabulary")
     live = {norm_url(g.get("url", "")) for g in games}
     for a in data.get("apps") or []:
