@@ -1,6 +1,6 @@
 # Browser game night
 
-174 games, 174 live, re-probed 2026-11-29.
+179 games, 179 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -117,6 +117,7 @@
 | [PLAYROOM](https://playroom-game.com/en) | varies | phones | original | Japanese arcade puzzle races; 9 games in English |
 | [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) | varies | phones | clone | Cards Against Humanity clone; the long-running one |
 | [Quack Stanley](https://quackstanley.net/) | varies | phones | original | Snake Oil-style pitch game; phones in the room, no install |
+| [Quiz Toolkit](https://quiztoolkit.com) | 2+ | phones | original | Host on the TV; phones join as QR buzzers; no account |
 | [Rocketcrab](https://rocketcrab.com/) | 2+ | phones | original | Platform of phone party games, actively maintained |
 | [Room For Games](https://roomforgames.com/) | 2–20 | phones | original | Who Am I?, Forbidden Words, Hangman; four languages |
 | [Scam With Your Friends](https://scam.gamefun.world/) | 1–4 | phones | clone | Co-op call-centre sim for up to four; voice chat built in |
@@ -144,7 +145,8 @@
 | [Colonist](https://colonist.io/) | varies | phones | clone | Catan with public matchmaking and friend rooms; no signup |
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | clone | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
-| [DragnCards](https://dragncards.com/) | varies | phones | original | Free platform for co-op card games, Marvel Champions onwards |
+| [DragnCards](https://dragncards.com/) | varies | phones | original | Free platform for co-op card games: Marvel Champions, LotR LCG, WotR card game |
+| [Fate of the Fellowship (fan)](https://scottenoc.github.io/Fate-of-the-fellowship/) | 1–7 | 1 screen | clone | Unofficial; campaign modifiers, Firebase room codes |
 | [Flying Kings Draughts](https://flyingking.vercel.app/) | 2 | phones | original | 8×8, 12×12 and 16×16 draughts with flying kings |
 | [Foony](https://foony.com/games/hearts) | 3–6 | phones | original | Hearts and other classic cards, no signup |
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
@@ -175,8 +177,10 @@
 | [SKYJO](https://skyjo-game.vercel.app/) | 2–4 | 1 screen | clone | Local 2–4, or online 2 via a copy-paste code |
 | [Swords and Ravens](https://swordsandravens.net/) | 3–6 | async | clone | needs an account · A Game of Thrones BG, 2nd ed plus all three expansions |
 | [Table Mahjong](https://tablemahjong.com/online-mahjong/) | 4 | phones | original | Hong Kong mahjong; private rooms, no account |
+| [Tatane](https://playtatane.com) | 2 | phones | original | Card duel; invite link or bot, no signup; English, French, Spanish |
 | [Trickster Cards](https://www.trickstercards.com/) | 2–8 | phones | original | Euchre/Hearts/Spades/500 + video chat |
 | [Uno Freak](https://play.unofreak.com/) | 2–10 | phones | clone | UNO clone |
+| [War of the Ring (online)](https://warofthering.online) | 2 | lobby | clone | needs an account · WotR 2nd ed plus Lords of Middle-earth; bots, real-time or async |
 
 ## Platforms
 
@@ -189,6 +193,7 @@
 | [BoardGameJoin](https://boardgamejoin.com/) | 1–100 | phones | original | 147 games — 97 board, 30 card — 6-char code, no account |
 | [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Six euros only: Rurik, Manhattan Project: Energy Empire |
 | [BoardSpace](https://boardspace.net/) | varies | lobby | original | needs an account · Abstracts — Hex, Twixt, Amazons, GIPF — plus a few euros |
+| [Bodogemu](https://bodogemu.com) | 2+ | async | original | needs an account · Turn-based: Amazons, Breakthrough, Dou Shou Qi, Atari Go |
 | [BrettspielWelt](https://www.brettspielwelt.de/) | 2+ | lobby | official | needs an account · Carcassonne, Catan, Puerto Rico, Bohnanza, Tichu; 20+ years |
 | [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official client; base set free, expansions by subscription · paid tier |
 | [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | phones | original | Open source: Skat, Doppelkopf, Bridge plus Sushi Go and Skull clones |
@@ -210,7 +215,7 @@
 
 Licensed tables anyone with a free account can open — no Premium:
 
-Yahtzee, 6 nimmt!, Connect 4, Flip 7, Battleships Pencil & Paper, The Crew, No Thanks!, The Crew: Mission Deep Sea, Flip 7: With A Vengeance, Concept, Dobble Connect.
+Yahtzee, 6 nimmt!, Connect 4, Flip 7, Battleships Pencil & Paper, The Crew, No Thanks!, The Crew: Mission Deep Sea, Flip 7: With A Vengeance, Concept, The Fate of the Fellowship, Dobble Connect.
 
 Premium-only tables of the same kind: Splendor, Ticket to Ride, Carcassonne, Sushi Go!, King of Tokyo, Love Letter, For Sale.
 

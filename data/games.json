@@ -1546,7 +1546,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Free platform for co-op card games, Marvel Champions onwards",
+   "notes": "Free platform for co-op card games: Marvel Champions, LotR LCG, WotR card game",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-29"
@@ -2284,6 +2284,73 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "War of the Ring (online)",
+   "url": "https://warofthering.online",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "WotR 2nd ed plus Lords of Middle-earth; bots, real-time or async",
+   "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Tatane",
+   "url": "https://playtatane.com",
+   "category": "board",
+   "players": "2",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Card duel; invite link or bot, no signup; English, French, Spanish",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Fate of the Fellowship (fan)",
+   "url": "https://scottenoc.github.io/Fate-of-the-fellowship/",
+   "category": "board",
+   "players": "1–7",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Unofficial; campaign modifiers, Firebase room codes",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Quiz Toolkit",
+   "url": "https://quiztoolkit.com",
+   "category": "party",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Host on the TV; phones join as QR buzzers; no account",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Bodogemu",
+   "url": "https://bodogemu.com",
+   "category": "platform",
+   "players": "2+",
+   "mode": "async",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Turn-based: Amazons, Breakthrough, Dou Shou Qi, Atari Go",
+   "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
@@ -2538,6 +2605,42 @@
    "use": "none",
    "status": "solo",
    "http": 200
+  },
+  {
+   "url": "https://boiteajeux.net",
+   "why": "domain now a French casino affiliate page",
+   "use": "Yucata or Board Game Arena",
+   "status": "hijack",
+   "http": 200
+  },
+  {
+   "url": "https://www.happymeeple.com",
+   "why": "absorbed, redirects to Board Game Arena",
+   "use": "boardgamearena.com",
+   "status": "moved",
+   "http": 200,
+   "redirect": "boardgamearena.com"
+  },
+  {
+   "url": "https://play.boardgamecore.net",
+   "why": "NXDOMAIN (host gone)",
+   "use": "18xx.games or Board Game Arena",
+   "status": "dead",
+   "http": 0
+  },
+  {
+   "url": "https://slothninja.com",
+   "why": "NXDOMAIN (host gone)",
+   "use": "Yucata or Board Game Arena",
+   "status": "dead",
+   "http": 0
+  },
+  {
+   "url": "https://wotr.online",
+   "why": "author takes it offline Jan 20",
+   "use": "warofthering.online",
+   "status": "closed",
+   "http": 200
   }
  ],
  "apps": [
@@ -2753,6 +2856,10 @@
    {
     "name": "Concept",
     "plays": 165353
+   },
+   {
+    "name": "The Fate of the Fellowship",
+    "plays": 63981
    },
    {
     "name": "Dobble Connect",
