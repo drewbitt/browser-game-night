@@ -1,6 +1,6 @@
 # Browser game night
 
-165 games, 165 live, re-probed 2026-11-29.
+171 games, 171 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -87,6 +87,7 @@
 |---|---|---|---|---|
 | [Beanbag](https://beanbag.joinity.site/) | 2–12 | phones | original | 11 games incl. Greed Island, Fakeypedia, Hive Mind; 4-letter code |
 | [Blip Party](https://www.blipparty.com/) | 1–8 | phones | original | 61 party games — trivia, drawing, bluffing; 4-letter code, no account |
+| [Bluffdeck](https://bluffdeck.vercel.app/) | 3–12 | phones | original | QR code instead of a room code; imposter prompts, votes |
 | [Boardit](https://playboardit.com/) | 2+ | phones | original | Property Rush, Trivia Tavern, Ludo, Who's the Spy; 5-char code |
 | [Boardly](https://boardly.online/) | varies | phones | original | 12 games: Yahtzee, Find the Spy, Memory; share a link |
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | phones | clone | Unofficial table for the 2025 SdJ winner |
@@ -109,6 +110,7 @@
 | [Massive Decks](https://md.rereadgames.com/) | varies | phones | clone | Cards Against Humanity with your own imported decks |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
 | [OnlineParty.Games](https://onlineparty.games/play) | 2–16 | phones | original | 19 originals: Imposter Word, Bomb Relay, Spectrum Shift |
+| [Orcade](https://orcade.netlify.app/) | 2+ | phones | original | Mini-game gauntlet on a timer; create or join a room |
 | [Out of Context](https://outofcontext.party/) | 2+ | phones | original | Jackbox- and Telestrations-style mini-game suite |
 | [PlayNinja](https://playninja.co/games) | varies | phones | original | 23 party games plus an async quiz; link only, no account |
 | [PLAYROOM](https://playroom-game.com/en) | varies | phones | original | Japanese arcade puzzle races; 9 games in English |
@@ -131,6 +133,7 @@
 | [4 in a Row](https://4inarow.online/) | 2 | phones | clone | Four in a Row: friend link, one screen, or random opponent |
 | [Azul Tiles](https://www.azultiles.com/) | 2–4 | lobby | clone | Azul; create a game or join the open-games list |
 | [Backgammon Galaxy](https://backgammongalaxy.com/) | 2 | lobby | original | Backgammon; live lobby and tournaments |
+| [Blazing 8s](https://blaze-arena8.pages.dev/) | 2–6 | phones | clone | Crazy Eights with avatars and a room code; no login |
 | [Bloob.io](https://bloob.io/) | 2+ | phones | original | Yacht (Yahtzee), battleship, checkers, cribbage; invite links |
 | [boardgames.zone](https://boardgames.zone/) | varies | phones | original | 61 games incl. chess, Go, backgammon; share a link, no signup |
 | [BrettspielNetz](https://www.brettspielnetz.de/) | varies | async | original | German UI; backgammon, Lost Cities, mill, turn-based |
@@ -140,10 +143,12 @@
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | clone | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
 | [DragnCards](https://dragncards.com/) | varies | phones | original | Free platform for co-op card games, Marvel Champions onwards |
+| [Flying Kings Draughts](https://flyingking.vercel.app/) | 2 | phones | original | 8×8, 12×12 and 16×16 draughts with flying kings |
 | [Foony](https://foony.com/games/hearts) | 3–6 | phones | original | Hearts and other classic cards, no signup |
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yahtzee, Categories, GeoGuess; room codes |
 | [Jinteki](https://www.jinteki.net/) | 2 | lobby | clone | needs an account · Android: Netrunner; expects you to know the game |
+| [Labyrinth](https://labyrinth-boardgame.pages.dev/) | 2–4 | phones | clone | Peer-to-peer; the host's browser runs the game |
 | [Laser Chess](https://gamesnight.me/games/laser-chess) | 2 | phones | clone | Khet-style laser duel; casual or ranked, share a link |
 | [Liar's Dice Project](https://liarsdiceproject.com/) | varies | phones | original | Guest seat, create or join a room |
 | [Lichess](https://lichess.org/) | 2 | lobby | original | Chess; ad-free and open source, no paywalls |
@@ -164,6 +169,7 @@
 | [Richup](https://richup.io/) | 2–8 | phones | clone | Monopoly with trading, no account |
 | [Set with Friends](https://setwithfriends.com/) | 2+ | phones | clone | Real-time Set; join any open room, no account |
 | [Simple Card Games](https://www.simplecardgames.com/) | 2–4 | phones | original | Spades, hearts, euchre, no sign-up |
+| [SKYJO](https://skyjo-game.vercel.app/) | 2–4 | 1 screen | clone | Local 2–4, or online 2 via a copy-paste code |
 | [Swords and Ravens](https://swordsandravens.net/) | 3–6 | async | clone | needs an account · A Game of Thrones BG, 2nd ed plus all three expansions |
 | [Table Mahjong](https://tablemahjong.com/online-mahjong/) | 4 | phones | original | Hong Kong mahjong; private rooms, no account |
 | [Trickster Cards](https://www.trickstercards.com/) | 2–8 | phones | original | Euchre/Hearts/Spades/500 + video chat |
