@@ -1,6 +1,6 @@
 # Browser game night
 
-179 games, 179 live, re-probed 2026-11-29.
+187 games, 187 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -133,6 +133,7 @@
 |---|---|---|---|---|
 | [247 Checkers](https://247checkers.com/) | 2 | phones | original | Checkers against a friend or the computer; no sign-in |
 | [4 in a Row](https://4inarow.online/) | 2 | phones | clone | Four in a Row: friend link, one screen, or random opponent |
+| [Ashes Ascendancy (Ashteki)](https://ashteki.com) | 2 | lobby | clone | needs an account · Community server for Ashes Reborn; deck building |
 | [Azul Tiles](https://www.azultiles.com/) | 2–4 | lobby | clone | Azul; create a game or join the open-games list |
 | [Backgammon Galaxy](https://backgammongalaxy.com/) | 2 | lobby | original | Backgammon; live lobby and tournaments |
 | [Big Bean Battle](https://bigbeanbattle.com/) | 1–8 | phones | original | Push beans for garden plots, up to 8; join or host |
@@ -145,6 +146,7 @@
 | [Colonist](https://colonist.io/) | varies | phones | clone | Catan with public matchmaking and friend rooms; no signup |
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | clone | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
+| [Dots and Boxes](https://dotsandboxes.online) | 2 | phones | original | Create a room or play a live visitor; no account |
 | [DragnCards](https://dragncards.com/) | varies | phones | original | Free platform for co-op card games: Marvel Champions, LotR LCG, WotR card game |
 | [Fate of the Fellowship (fan)](https://scottenoc.github.io/Fate-of-the-fellowship/) | 1–7 | 1 screen | clone | Unofficial; campaign modifiers, Firebase room codes |
 | [Flying Kings Draughts](https://flyingking.vercel.app/) | 2 | phones | original | 8×8, 12×12 and 16×16 draughts with flying kings |
@@ -152,7 +154,9 @@
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
 | [GHQ](https://www.playghq.com/) | 2 | lobby | clone | Kurt Vonnegut's lost 2-player game; rapid, rated, pass-and-play |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yahtzee, Categories, GeoGuess; room codes |
+| [Gomoku](https://gomoku.online) | 2 | phones | original | Link rooms or same device; 10–20 boards, no account |
 | [Jinteki](https://www.jinteki.net/) | 2 | lobby | clone | needs an account · Android: Netrunner; expects you to know the game |
+| [KeyForge (The Crucible)](https://thecrucible.online) | 2 | lobby | clone | needs an account · Community server; archon and sealed decks |
 | [Labyrinth](https://labyrinth-boardgame.pages.dev/) | 2–4 | phones | clone | Peer-to-peer; the host's browser runs the game |
 | [Laser Chess](https://gamesnight.me/games/laser-chess) | 2 | phones | clone | Khet-style laser duel; casual or ranked, share a link |
 | [Liar's Dice Project](https://liarsdiceproject.com/) | varies | phones | original | Guest seat, create or join a room |
@@ -160,15 +164,18 @@
 | [lidraughts](https://lidraughts.org/) | 2 | lobby | original | Draughts and checkers variants; free, open source |
 | [Mahjong4Friends](https://mahjong4friends.com/) | 4 | phones | original | American (NMJL) or Chinese mahjong; rooms or bots |
 | [Monopoly Online](https://monopoly-game.io/en) | 2–5 | lobby | clone | Guest play, no registration; real-time rooms |
+| [Onitama](https://onitama.online) | 2 | lobby | clone | needs an account · Real-time public or private games; Spanish UI |
 | [Online Board Gamers](https://www.onlineboardgamers.com/) | varies | async | clone | needs an account · Splotter catalogue: Food Chain Magnate, Indonesia, Antiquity |
 | [opolyx](https://www.opolyx.com/) | varies | lobby | clone | Monopoly-style with nine modes, friends or bots |
 | [PaperGames.io](https://papergames.io/en/) | 2+ | phones | original | Chess, checkers, battleship, connect 4, backgammon, reversi |
+| [Pentago](https://pentago.online) | 2 | lobby | clone | needs an account · Invite lobbies and ranked play; Turkish and English UI |
 | [Play Lounge](https://playlounge.live/) | 2+ | phones | original | Two-player board games, room code |
 | [Playboard.gg](https://playboard.gg/en) | 2–4 | phones | original | Room code board games, guest play allowed |
 | [PlayDrift Dominoes](https://dominoes.playdrift.com/) | varies | lobby | original | Dominoes with strangers: draw, block, all-fives |
 | [PlayHex](https://playhex.org/) | 2 | lobby | original | Hex; open source, play people or bots |
 | [PlayingCards.io](https://playingcards.io/) | 1–20 | phones | original | Virtual card table for any deck; room codes, no account · paid tier |
 | [PlayStrategy](https://playstrategy.org/) | 2 | lobby | original | Chess, draughts, Go, backgammon and variants; free, open source |
+| [Quoridor](https://quoridor.online) | 2 | lobby | clone | Matchmaking or private room; username only, no signup |
 | [Qwixx Online](https://qwixx.online/) | varies | 1 screen | clone | Roll-and-write sheets on one device; unaffiliated build |
 | [Rally the Troops](https://rally-the-troops.com/) | 2 | async | clone | needs an account · Wargames, invite or lobby, no ads |
 | [Richup](https://richup.io/) | 2–8 | phones | clone | Monopoly with trading, no account |
@@ -177,6 +184,7 @@
 | [SKYJO](https://skyjo-game.vercel.app/) | 2–4 | 1 screen | clone | Local 2–4, or online 2 via a copy-paste code |
 | [Swords and Ravens](https://swordsandravens.net/) | 3–6 | async | clone | needs an account · A Game of Thrones BG, 2nd ed plus all three expansions |
 | [Table Mahjong](https://tablemahjong.com/online-mahjong/) | 4 | phones | original | Hong Kong mahjong; private rooms, no account |
+| [Tak](https://playtak.com) | 2 | lobby | clone | Guest play, lobby, spectators and tournaments |
 | [Tatane](https://playtatane.com) | 2 | phones | original | Card duel; invite link or bot, no signup; English, French, Spanish |
 | [Trickster Cards](https://www.trickstercards.com/) | 2–8 | phones | original | Euchre/Hearts/Spades/500 + video chat |
 | [Uno Freak](https://play.unofreak.com/) | 2–10 | phones | clone | UNO clone |
