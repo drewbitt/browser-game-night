@@ -2482,6 +2482,46 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Bad Cards",
+   "url": "https://bad.cards",
+   "category": "party",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free+paid",
+   "provenance": "original",
+   "notes": "Discord-friendly party decks; card packs sold separately",
+   "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Most Likely To",
+   "url": "https://mostlikelyto.app",
+   "category": "party",
+   "players": "2+",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Swipe prompts on one device; same content as the app",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "PsyCat Games",
+   "url": "https://www.psycatgames.com/",
+   "category": "party",
+   "players": "2+",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Prompt generators: Never Have I Ever, Would You Rather",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
@@ -2800,6 +2840,13 @@
    "use": "Board Space or Board Game Arena",
    "status": "dead",
    "http": 0
+  },
+  {
+   "url": "https://llamaberry.com",
+   "why": "retired, farewell page since 2023",
+   "use": "no replacement",
+   "status": "closed",
+   "http": 200
   }
  ],
  "apps": [

@@ -1,6 +1,6 @@
 # Browser game night
 
-188 games, 188 live, re-probed 2026-11-29.
+192 games, 192 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -85,6 +85,7 @@
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
+| [Bad Cards](https://bad.cards) | varies | phones | original | needs an account · Discord-friendly party decks; card packs sold separately · paid tier |
 | [Beanbag](https://beanbag.joinity.site/) | 2–12 | phones | original | 11 games incl. Greed Island, Fakeypedia, Hive Mind; 4-letter code |
 | [Blip Party](https://www.blipparty.com/) | 1–8 | phones | original | 61 party games — trivia, drawing, bluffing; 4-letter code, no account |
 | [Bluffdeck](https://bluffdeck.vercel.app/) | 3–12 | phones | original | QR code instead of a room code; imposter prompts, votes |
@@ -109,6 +110,7 @@
 | [Juergen Koller games](https://games.juergenkoller.software/) | 2+ | phones | original | 29 games, six-digit code, 12 languages, no account |
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | 14 mini-games, TV plus phones as controllers; room code |
 | [Massive Decks](https://md.rereadgames.com/) | varies | phones | clone | Cards Against Humanity with your own imported decks |
+| [Most Likely To](https://mostlikelyto.app) | 2+ | 1 screen | original | Swipe prompts on one device; same content as the app |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
 | [OnlineParty.Games](https://onlineparty.games/play) | 2–16 | phones | original | 19 originals: Imposter Word, Bomb Relay, Spectrum Shift |
 | [Orcade](https://orcade.netlify.app/) | 2+ | phones | original | Mini-game gauntlet on a timer; create or join a room |
@@ -116,6 +118,7 @@
 | [PlayNinja](https://playninja.co/games) | varies | phones | original | 23 party games plus an async quiz; link only, no account |
 | [PLAYROOM](https://playroom-game.com/en) | varies | phones | original | Japanese arcade puzzle races; 9 games in English |
 | [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) | varies | phones | clone | Cards Against Humanity clone; the long-running one |
+| [PsyCat Games](https://www.psycatgames.com/) | 2+ | 1 screen | original | Prompt generators: Never Have I Ever, Would You Rather |
 | [Quack Stanley](https://quackstanley.net/) | varies | phones | original | Snake Oil-style pitch game; phones in the room, no install |
 | [Quiz Toolkit](https://quiztoolkit.com) | 2+ | phones | original | Host on the TV; phones join as QR buzzers; no account |
 | [Rocketcrab](https://rocketcrab.com/) | 2+ | phones | original | Platform of phone party games, actively maintained |
@@ -142,6 +145,7 @@
 | [Bloob.io](https://bloob.io/) | 2+ | phones | original | Yacht (Yahtzee), battleship, checkers, cribbage; invite links |
 | [boardgames.zone](https://boardgames.zone/) | varies | phones | original | 61 games incl. chess, Go, backgammon; share a link, no signup |
 | [BrettspielNetz](https://www.brettspielnetz.de/) | varies | async | original | German UI; backgammon, Lost Cities, mill, turn-based |
+| [BS.FYI](https://bs.fyi/) | varies | phones | original | 50+ traditional card and board games (Big Two, Hearts, Skat, Belote, backgammon); bots or a private table by link, no sign-in |
 | [BuddyBoardGames](https://buddyboardgames.com/) | varies | phones | original | ~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts, Cribbage; room links, no sign-in |
 | [Casual Arena](https://www.casualarena.com/) | 2+ | phones | original | needs an account · Pool, cards and board games |
 | [Colonist](https://colonist.io/) | varies | phones | clone | Catan with public matchmaking and friend rooms; no signup |
