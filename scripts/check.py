@@ -93,7 +93,7 @@ def main() -> int:
     for x in data.get("dead") or []:
         if not x.get("url") or not x.get("why"):
             err(f"dead entry without url/why: {x}")
-        if x.get("status") not in {"dead", "hijack", "closed", "flaky", "moved"}:
+        if x.get("status") not in {"dead", "hijack", "closed", "flaky", "moved", "dupe"}:
             err(f"dead entry {x.get('url')}: status {x.get('status')!r} not in the ledger vocabulary")
     live = {norm_url(g.get("url", "")) for g in games}
     for a in data.get("apps") or []:

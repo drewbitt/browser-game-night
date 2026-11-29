@@ -1,6 +1,6 @@
 # Browser game night
 
-149 games, 149 live, re-probed 2026-11-28.
+150 games, 150 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -86,9 +86,10 @@
 | [Boardly](https://boardly.online/) | varies | phones | original | 12 games, share link, bots |
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | phones | clone | Unofficial table for the 2025 SdJ winner |
 | [Cards Against Formality](https://www.cardsagainstformality.io/) | varies | phones | clone | Unofficial CAH; make a room, share the link; 23 languages |
-| [Flip 7 (flip7cards)](https://flip7cards.com/) | 3–8 | phones | clone | Account required; solo capped at 5 games/hour, multiplayer free |
 | [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | 1 screen | clone | One device, 2–8, first to 200 |
-| [Flip 7 (room codes)](https://flip7-8s4c.onrender.com) | 3–8 | phones | clone | No login; ships 100-card deck (official 94) |
+| [Flip 7 (room codes)](https://gamesnight.me/games/flip7) | 2–7 | phones | clone | Link or 5-letter code, bots fill empty seats, no account |
+| [Flip 7 (rooms and bots)](https://flip7cards.com/) | 1–8 | phones | clone | Rooms for 8 with AI seats, 6-character code, no account |
+| [Flip 7 (vs bots)](https://flip-seven.com/) | 1 | 1 screen | clone | Solo vs up to 7 bots, Classic and Conflict rules, ratings |
 | [FunClubGroup](https://funclubgroup.com/) | varies | phones | original | Trivia, bingo, spin wheel, no signup |
 | [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games, 5-char code, AI solo mode |
 | [GameBuddies](https://gamebuddies.io/) | 2+ | phones | clone | Bingo, Letter Rush, Schooled!, WereBuddies |
@@ -185,7 +186,7 @@
 
 Licensed tables anyone with a free account can open — no Premium:
 
-6 nimmt!, Yahtzee, The Crew, The Crew: Mission Deep Sea, No Thanks!, Concept, Connect 4, Battleships Pencil & Paper, Dobble Connect.
+Yahtzee, 6 nimmt!, Connect 4, Flip 7, Battleships Pencil & Paper, The Crew, No Thanks!, The Crew: Mission Deep Sea, Flip 7: With A Vengeance, Concept, Dobble Connect.
 
 Premium-only tables of the same kind: Splendor, Ticket to Ride, Carcassonne, Sushi Go!, King of Tokyo, Love Letter, For Sale.
 

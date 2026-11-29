@@ -11,7 +11,7 @@
    "notes": "Co-op clue-giving; the classic clone",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "One Word",
@@ -24,7 +24,7 @@
    "notes": "Just One, cleaner UI",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Codenames (official)",
@@ -37,7 +37,7 @@
    "notes": "Czech Games Edition build; share room URL",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Codenames (Horsepaste)",
@@ -50,7 +50,7 @@
    "notes": "Horsepaste word lists, no account",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Letter Jam (official)",
@@ -63,7 +63,7 @@
    "notes": "Co-op word building by CGE",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Serpentine",
@@ -76,7 +76,7 @@
    "notes": "Real-time Boggle racing",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Scattergories Online",
@@ -89,7 +89,7 @@
    "notes": "Share link; signup for extra categories",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Fishbowl / Salad Bowl",
@@ -102,7 +102,7 @@
    "notes": "Site states 4 minimum",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Internet Scrabble Club",
@@ -115,7 +115,7 @@
    "notes": "Serious Scrabble, signup + invites",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Taboo (word generator)",
@@ -128,7 +128,7 @@
    "notes": "No rooms; screen-share the word",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Charades (generator)",
@@ -141,7 +141,7 @@
    "notes": "Word generator, teams",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "5 Second Rule",
@@ -154,7 +154,7 @@
    "notes": "Prompt generator",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Gartic Phone",
@@ -167,7 +167,7 @@
    "notes": "Telephone drawing; the family default",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "skribbl.io",
@@ -180,7 +180,7 @@
    "notes": "Private rooms, custom words, 20 languages",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Sketchful.io",
@@ -193,7 +193,7 @@
    "notes": "Skribbl alternative, custom words",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Drawasaurus",
@@ -206,7 +206,7 @@
    "notes": "Custom words, extra settings",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Drawphone",
@@ -219,7 +219,7 @@
    "notes": "Code join, adjustable timer, no colour",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Broken Picturephone",
@@ -232,7 +232,7 @@
    "notes": "No timer, visible backlog",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Imposketch",
@@ -245,7 +245,7 @@
    "notes": "Impostor drawing, ~4 min rounds, QR join",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Traitors",
@@ -258,7 +258,7 @@
    "notes": "Ex-Snakeout; Resistance-style, no elimination",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Pro Avalon",
@@ -271,7 +271,7 @@
    "notes": "Avalon with persistent lobbies",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Avalon.fun",
@@ -284,7 +284,7 @@
    "notes": "Avalon, lighter UI",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "werewolv.es",
@@ -297,7 +297,7 @@
    "notes": "Real-time Werewolf",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Ultimafia",
@@ -310,7 +310,7 @@
    "notes": "Mafia variants with public tables",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "mafia.gg",
@@ -323,7 +323,7 @@
    "notes": "Text-based Mafia",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Coup Online",
@@ -336,7 +336,7 @@
    "notes": "Coup, share code",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Secret Hitler (ethanl)",
@@ -349,7 +349,7 @@
    "notes": "Board-view implementation",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Decrypto (screen-share)",
@@ -362,7 +362,7 @@
    "notes": "Codes only; screen-share and note-take",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Longwave",
@@ -375,7 +375,7 @@
    "notes": "Wavelength, share link",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Table Party",
@@ -388,7 +388,7 @@
    "notes": "51 games incl. Art Fraud, Spectrum, Clover, Thorns (Skull), Secret Dictator, Word Bomb",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Rocketcrab",
@@ -401,7 +401,7 @@
    "notes": "Platform of phone party games, actively maintained",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "GameBuddies",
@@ -414,7 +414,7 @@
    "notes": "Bingo, Letter Rush, Schooled!, WereBuddies",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Twentyroll",
@@ -427,7 +427,7 @@
    "notes": "6 games, one code; host account; $3.99 night pass",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "GamingCouch",
@@ -440,7 +440,7 @@
    "notes": "Phone-as-controller arcade",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Tavernly",
@@ -453,7 +453,7 @@
    "notes": "49 clone titles, rooms + bots",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Bomb Busters table",
@@ -466,20 +466,20 @@
    "notes": "Unofficial table for the 2025 SdJ winner",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Flip 7 (room codes)",
-   "url": "https://flip7-8s4c.onrender.com",
+   "url": "https://gamesnight.me/games/flip7",
    "category": "party",
-   "players": "3–8",
+   "players": "2–7",
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "No login; ships 100-card deck (official 94)",
+   "notes": "Link or 5-letter code, bots fill empty seats, no account",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Flip 7 (pass & play)",
@@ -492,7 +492,7 @@
    "notes": "One device, 2–8, first to 200",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Colonist",
@@ -505,7 +505,7 @@
    "notes": "Catan clone, fastest matchmaking",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Richup",
@@ -518,7 +518,7 @@
    "notes": "Monopoly with trading, no account",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Uno Freak",
@@ -531,7 +531,7 @@
    "notes": "UNO clone",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Set with Friends",
@@ -544,7 +544,7 @@
    "notes": "Real-time Set",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Gidd.io",
@@ -557,7 +557,7 @@
    "notes": "UNO, Yatzy, Categories, GeoGuess",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Deck of Cards",
@@ -570,7 +570,7 @@
    "notes": "Physics card table, no rules",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "PlayingCards.io",
@@ -583,7 +583,7 @@
    "notes": "Room codes, custom tables",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Trickster Cards",
@@ -596,7 +596,7 @@
    "notes": "Euchre/Hearts/Spades/500 + video chat",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Board Game Arena",
@@ -609,7 +609,7 @@
    "notes": "~1,470 licensed games; Premium unlocks some tables",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-29",
    "login": true
   },
   {
@@ -623,7 +623,7 @@
    "notes": "Turn-based, licensed catalogue",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-29",
    "login": true
   },
   {
@@ -637,7 +637,7 @@
    "notes": "Splendor, 6 nimmt!, Take 5 reimplementations + clock tool",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "FreeBoardGames.org",
@@ -650,7 +650,7 @@
    "notes": "Open-source board games",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "BoardGamePlay",
@@ -663,7 +663,7 @@
    "notes": "Server-based board games",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "BrettspielWelt",
@@ -676,7 +676,7 @@
    "notes": "German portal, huge catalogue",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-29",
    "login": true
   },
   {
@@ -690,7 +690,7 @@
    "notes": "Classic card/board games",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "FunNode",
@@ -703,7 +703,7 @@
    "notes": "Liar's dice, hearts, pool",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "VirtualTabletop.io",
@@ -716,7 +716,7 @@
    "notes": "Browser game table, room codes",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "18xx.games",
@@ -729,7 +729,7 @@
    "notes": "18xx rail games",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Hanab Live",
@@ -742,7 +742,7 @@
    "notes": "Hanabi",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Dominion Online",
@@ -755,7 +755,7 @@
    "notes": "Official Dominion",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-29",
    "login": true
   },
   {
@@ -769,7 +769,7 @@
    "notes": "Terra Mystica",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Innovation (isotropic)",
@@ -782,7 +782,7 @@
    "notes": "Innovation",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Blip Party",
@@ -795,7 +795,7 @@
    "notes": "61 games, 4-letter code, no account",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Game Night",
@@ -808,7 +808,7 @@
    "notes": "32 games, 5-char code, AI solo mode",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Boardly",
@@ -821,7 +821,7 @@
    "notes": "12 games, share link, bots",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "PLAYROOM",
@@ -834,7 +834,7 @@
    "notes": "9 games in English, 4-letter code, multilingual",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Slorp",
@@ -847,7 +847,7 @@
    "notes": "11 games, no accounts",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "LanPlay",
@@ -860,7 +860,7 @@
    "notes": "TV + phones as controllers, 14 games",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "SpyPals",
@@ -873,7 +873,7 @@
    "notes": "Imposter, Traitor and friends",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Sus Party",
@@ -886,7 +886,7 @@
    "notes": "Among Us IRL with real-world tasks",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Sketch with Friends",
@@ -899,7 +899,7 @@
    "notes": "Pictionary, party modifiers",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "DoodleGuesser",
@@ -912,7 +912,7 @@
    "notes": "80-second turns, invite link",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Drawgame.io",
@@ -925,7 +925,7 @@
    "notes": "Draw and guess, no ads",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Board Gaming Hub",
@@ -938,7 +938,7 @@
    "notes": "36 solo browser board/puzzle games",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Foony",
@@ -951,7 +951,7 @@
    "notes": "Hearts and other classic cards, no signup",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Play Lounge",
@@ -964,7 +964,7 @@
    "notes": "Two-player board games, room code",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Simple Card Games",
@@ -977,7 +977,7 @@
    "notes": "Spades, hearts, euchre, no sign-up",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "FunClubGroup",
@@ -990,7 +990,7 @@
    "notes": "Trivia, bingo, spin wheel, no signup",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Multiplayer Quiz",
@@ -1003,7 +1003,7 @@
    "notes": "Host-run quiz, join on phone",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Wavelength Game",
@@ -1016,7 +1016,7 @@
    "notes": "Wavelength, no sign-up",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "netgames.io",
@@ -1029,20 +1029,20 @@
    "notes": "7 games: Werewolf 3–21, Avalon 5–10, Secret Sith 5–10, Spyfall, Codewords, Enigma, Love Letter 2–4",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
-   "name": "Flip 7 (flip7cards)",
+   "name": "Flip 7 (rooms and bots)",
    "url": "https://flip7cards.com/",
    "category": "party",
-   "players": "3–8",
+   "players": "1–8",
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "Account required; solo capped at 5 games/hour, multiplayer free",
+   "notes": "Rooms for 8 with AI seats, 6-character code, no account",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "One Night (browser)",
@@ -1055,7 +1055,7 @@
    "notes": "Free browser ONUW; Bezier's iOS app is also free",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Tabletopia",
@@ -1068,7 +1068,7 @@
    "notes": "2,500 titles; free tier limits tables",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-11-29",
    "login": true
   },
   {
@@ -1082,7 +1082,7 @@
    "notes": "Splendor, bots or friends, no sign-up",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "FateRound",
@@ -1095,7 +1095,7 @@
    "notes": "Wordle race and other room-code word games",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Casual Arena",
@@ -1109,7 +1109,7 @@
    "login": true,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Playboard.gg",
@@ -1123,7 +1123,7 @@
    "login": false,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Taboo Party",
@@ -1137,7 +1137,7 @@
    "login": false,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Undercover Word",
@@ -1151,7 +1151,7 @@
    "login": false,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Herd Games",
@@ -1165,7 +1165,7 @@
    "login": true,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "GameSocial",
@@ -1179,7 +1179,7 @@
    "login": true,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "BuddyBoardGames",
@@ -1192,7 +1192,7 @@
    "notes": "~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts, Cribbage; room links, no sign-in",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "PaperGames.io",
@@ -1205,7 +1205,7 @@
    "notes": "Chess, checkers, battleship, connect 4, backgammon, reversi",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Bloob.io",
@@ -1218,7 +1218,7 @@
    "notes": "Yacht (Yahtzee), battleship, checkers, cribbage; invite links",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "PlayNinja",
@@ -1231,7 +1231,7 @@
    "notes": "Party games incl. No Thanks!; link only, no account",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "GameWave",
@@ -1244,7 +1244,7 @@
    "notes": "Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Cards Against Formality",
@@ -1257,7 +1257,7 @@
    "notes": "Unofficial CAH; make a room, share the link; 23 languages",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Out of Context",
@@ -1270,7 +1270,7 @@
    "notes": "Jackbox- and Telestrations-style mini-game suite",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Scam With Your Friends",
@@ -1283,7 +1283,7 @@
    "notes": "Co-op call-centre sim for up to four; voice chat built in",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "StopotS",
@@ -1296,7 +1296,7 @@
    "notes": "Stop / Scattergories category race, rounds at a time",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "eWord Challenge",
@@ -1309,7 +1309,7 @@
    "notes": "Boggle; guest play or invite friends to a private game",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Boggle Wizard",
@@ -1322,7 +1322,7 @@
    "notes": "Boggle 3x3 and 4x4; guest play, custom matches",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Azul Tiles",
@@ -1335,7 +1335,7 @@
    "notes": "Azul; create a game or join the open-games list",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Lichess",
@@ -1348,7 +1348,7 @@
    "notes": "Chess; ad-free and open source, no paywalls",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Backgammon Galaxy",
@@ -1361,7 +1361,7 @@
    "notes": "Backgammon; live lobby and tournaments",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "PlayDrift Dominoes",
@@ -1374,7 +1374,7 @@
    "notes": "Dominoes with strangers: draw, block, all-fives",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "PlayHex",
@@ -1387,7 +1387,7 @@
    "notes": "Hex; open source, play people or bots",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Swords and Ravens",
@@ -1401,7 +1401,7 @@
    "login": true,
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Table Mahjong",
@@ -1414,7 +1414,7 @@
    "notes": "Hong Kong mahjong; private rooms, no account",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Mahjong4Friends",
@@ -1427,7 +1427,7 @@
    "notes": "American (NMJL) or Chinese mahjong; rooms or bots",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Huddle",
@@ -1440,7 +1440,7 @@
    "notes": "7 games incl. Spyfall, Wavelength, ITO; 4-digit code, no signup",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Clocktower Online",
@@ -1453,7 +1453,7 @@
    "notes": "Blood on the Clocktower town square and grimoire for the storyteller",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Kaboom",
@@ -1466,7 +1466,7 @@
    "notes": "Two Rooms and a Boom; roles dealt to each phone",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Monopoly Online",
@@ -1479,7 +1479,7 @@
    "notes": "Guest play, no registration; real-time rooms",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "opolyx",
@@ -1492,7 +1492,7 @@
    "notes": "Monopoly-style with nine modes, friends or bots",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Conquer Club",
@@ -1506,7 +1506,7 @@
    "login": true,
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Liar's Dice Project",
@@ -1519,7 +1519,7 @@
    "notes": "Guest seat, create or join a room",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Spyfall Online",
@@ -1532,7 +1532,7 @@
    "notes": "No signup, quick lobby, rounds in the browser",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "BoardSpace",
@@ -1546,7 +1546,7 @@
    "login": true,
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "DragnCards",
@@ -1559,7 +1559,7 @@
    "notes": "Free platform for co-op card games, Marvel Champions onwards",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "247 Checkers",
@@ -1572,7 +1572,7 @@
    "notes": "Checkers against a friend or the computer; no sign-in",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Screentop",
@@ -1586,7 +1586,7 @@
    "login": true,
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Nanagrams",
@@ -1599,7 +1599,7 @@
    "notes": "Bananagrams; up to 8 with voice chat, no sign-up",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Qwixx Online",
@@ -1612,7 +1612,7 @@
    "notes": "Roll-and-write sheets on one device; unaffiliated build",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Drawception",
@@ -1625,7 +1625,7 @@
    "notes": "Picture telephone with strangers, ten-minute rounds",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Town of Salem",
@@ -1639,7 +1639,7 @@
    "login": true,
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Wits & Wagers",
@@ -1652,7 +1652,7 @@
    "notes": "Betting trivia: closest guess wins, no need to be right",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "4 in a Row",
@@ -1665,7 +1665,7 @@
    "notes": "Four in a Row: friend link, one screen, or random opponent",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Quack Stanley",
@@ -1678,7 +1678,7 @@
    "notes": "Snake Oil-style pitch game; phones in the room, no install",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Massive Decks",
@@ -1691,7 +1691,7 @@
    "notes": "Cards Against Humanity with your own imported decks",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Jinteki",
@@ -1705,7 +1705,7 @@
    "login": true,
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "LetsDrawIt",
@@ -1718,7 +1718,7 @@
    "notes": "Guess n Draw, drawing contest and copy-the-picture, rooms",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Decryptr",
@@ -1731,7 +1731,7 @@
    "notes": "Decrypto by invite link; type a nickname, no account",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Pretend You're Xyzzy",
@@ -1744,7 +1744,7 @@
    "notes": "Cards Against Humanity clone; the long-running one",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "The Wiki Game",
@@ -1757,7 +1757,7 @@
    "notes": "Wikipedia link race, room codes",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "boardgames.zone",
@@ -1770,7 +1770,7 @@
    "notes": "61 games incl. chess, Go, backgammon; share a link, no signup",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "PlayStrategy",
@@ -1783,7 +1783,7 @@
    "notes": "Chess, draughts, Go, backgammon and variants; free, open source",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Rally the Troops",
@@ -1797,7 +1797,7 @@
    "login": true,
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Online Board Gamers",
@@ -1811,7 +1811,7 @@
    "login": true,
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "BrettspielNetz",
@@ -1824,7 +1824,7 @@
    "notes": "German UI; backgammon, Lost Cities, mill, turn-based",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "lidraughts",
@@ -1837,7 +1837,7 @@
    "notes": "Draughts and checkers variants; free, open source",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "PlayScrabble",
@@ -1850,7 +1850,7 @@
    "notes": "Scrabble vs friends, strangers or the computer",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Cross with Friends",
@@ -1863,7 +1863,7 @@
    "notes": "Co-op crossword solving in real time",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Planet Crossword",
@@ -1876,7 +1876,7 @@
    "notes": "Collaborative crossword; free to play",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Quiz & Bluff",
@@ -1889,7 +1889,7 @@
    "notes": "Balderdash by another name; no account needed",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Chameleon (Find the Fox)",
@@ -1902,7 +1902,7 @@
    "notes": "Everyone shares the secret word but the chameleon",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Imposter",
@@ -1915,7 +1915,7 @@
    "notes": "Secret word, clues, one player bluffing; room codes",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Crosswords Arena",
@@ -1928,7 +1928,7 @@
    "notes": "Head-to-head crossword duel, two players",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Lexulous",
@@ -1941,7 +1941,7 @@
    "notes": "Scrabble-style, turn by turn or by email",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
   },
   {
    "name": "Woogles",
@@ -1954,7 +1954,20 @@
    "notes": "Competitive Scrabble rulesets, free and open source",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Flip 7 (vs bots)",
+   "url": "https://flip-seven.com/",
+   "category": "party",
+   "players": "1",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Solo vs up to 7 bots, Classic and Conflict rules, ratings",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
@@ -2139,6 +2152,62 @@
    "use": "Board Game Arena (account)",
    "status": "moved",
    "http": 200
+  },
+  {
+   "url": "https://flip-seven-ashy.vercel.app/",
+   "why": "join only — room creation is limited to approved hosts",
+   "use": "Flip 7 (room codes)",
+   "status": "dupe",
+   "http": 200
+  },
+  {
+   "url": "https://flip7-game.vercel.app/",
+   "why": "solo against three bots, no rooms or ratings",
+   "use": "Flip 7 (vs bots)",
+   "status": "dupe",
+   "http": 200
+  },
+  {
+   "url": "https://flip-7-618523404455.us-west1.run.app/",
+   "why": "2–4 hot-seat with AI seats; overlaps pass & play",
+   "use": "Flip 7 (pass & play)",
+   "status": "dupe",
+   "http": 200
+  },
+  {
+   "url": "https://flip7.overthe.cloud/",
+   "why": "add-player pass and play, thinner than the rest",
+   "use": "Flip 7 (pass & play)",
+   "status": "dupe",
+   "http": 200
+  },
+  {
+   "url": "https://flip7-46611.web.app/",
+   "why": "add-player pass and play, thinner than the rest",
+   "use": "Flip 7 (pass & play)",
+   "status": "dupe",
+   "http": 200
+  },
+  {
+   "url": "https://flip7.etns.ovh/",
+   "why": "DNS does not resolve",
+   "use": "any Flip 7 row",
+   "status": "dead",
+   "http": 0
+  },
+  {
+   "url": "https://proprofsgames.com/flip-it",
+   "why": "404; a different game anyway",
+   "use": "none",
+   "status": "dead",
+   "http": 404
+  },
+  {
+   "url": "https://flip7-8s4c.onrender.com",
+   "why": "8-player rooms but a 100-card house deck",
+   "use": "Flip 7 (rooms and bots)",
+   "status": "dupe",
+   "http": 200
   }
  ],
  "apps": [
@@ -2316,36 +2385,44 @@
  "bga": {
   "free": [
    {
-    "name": "6 nimmt!",
-    "plays": 9011727
-   },
-   {
     "name": "Yahtzee",
     "plays": 18495442
    },
    {
-    "name": "The Crew",
-    "plays": 567925
-   },
-   {
-    "name": "The Crew: Mission Deep Sea",
-    "plays": 347579
-   },
-   {
-    "name": "No Thanks!",
-    "plays": 433947
-   },
-   {
-    "name": "Concept",
-    "plays": 165353
+    "name": "6 nimmt!",
+    "plays": 9011727
    },
    {
     "name": "Connect 4",
     "plays": 4744575
    },
    {
+    "name": "Flip 7",
+    "plays": 1861939
+   },
+   {
     "name": "Battleships Pencil & Paper",
     "plays": 733978
+   },
+   {
+    "name": "The Crew",
+    "plays": 567925
+   },
+   {
+    "name": "No Thanks!",
+    "plays": 433947
+   },
+   {
+    "name": "The Crew: Mission Deep Sea",
+    "plays": 347579
+   },
+   {
+    "name": "Flip 7: With A Vengeance",
+    "plays": 262252
+   },
+   {
+    "name": "Concept",
+    "plays": 165353
    },
    {
     "name": "Dobble Connect",
