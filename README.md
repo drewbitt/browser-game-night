@@ -1,12 +1,13 @@
 # Browser game night
 
-153 games, 153 live, re-probed 2026-11-29.
+165 games, 165 live, re-probed 2026-11-29.
 
 ## Word
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [5 Second Rule](https://5second.app/) | 2+ | 1 screen | clone | Prompt generator |
+| [Antakshari Online](https://antakshari.online/) | 2+ | phones | original | Last-letter word chain, Indian classic; real-time rooms |
 | [Boggle Wizard](https://bogglewizard.net/) | varies | phones | clone | Boggle 3x3 and 4x4; guest play, custom matches |
 | [Chameleon (Find the Fox)](https://find-the-fox.com/) | 3–12 | phones | clone | Everyone shares the secret word but the chameleon |
 | [Charades (generator)](https://charades.app/) | 2+ | 1 screen | original | Word generator, teams |
@@ -21,6 +22,7 @@
 | [Internet Scrabble Club](https://www.isc.ro/) | 2–4 | lobby | clone | Serious Scrabble, signup + invites |
 | [Just One](https://just1.herokuapp.com/) | 3+ | phones | clone | Co-op clue-giving; the classic clone |
 | [Letter Jam (official)](https://letterjam.game/) | 2–6 | phones | official | Co-op word building by CGE |
+| [LexiClash](https://lexiclash.live/) | 2+ | phones | original | 60-second Boggle races, six languages, room codes |
 | [Lexulous](https://lexulous.com/) | varies | async | clone | Scrabble-style, turn by turn or by email |
 | [Nanagrams](https://nanagrams.io/) | 2–8 | phones | clone | Bananagrams; up to 8 with voice chat, no sign-up |
 | [One Word](https://oneword.games/) | 3–7 | phones | clone | Just One, cleaner UI |
@@ -59,6 +61,7 @@
 | [Avalon.fun](https://avalon.fun/) | 5–10 | phones | clone | Avalon, lighter UI |
 | [Clocktower Online](https://clocktower.online/) | varies | phones | clone | Blood on the Clocktower town square and grimoire for the storyteller |
 | [Coup Online](https://www.chickenkoup.com/) | 2–6 | phones | clone | Coup, share code |
+| [Covert Board](https://covertboard.com/) | varies | phones | clone | Secret Hitler, Obshyr, Canard; room codes, no signup |
 | [Decrypto (screen-share)](https://whoawhoa.github.io/decrypto/) | 3–8 | 1 screen | clone | Codes only; screen-share and note-take |
 | [Decryptr](https://www.decryptr.io/) | varies | phones | clone | Decrypto by invite link; type a nickname, no account |
 | [Kaboom](https://www.playkaboom.com/) | varies | phones | clone | Two Rooms and a Boom; roles dealt to each phone |
@@ -74,7 +77,7 @@
 | [Town of Salem](https://www.townofsalem.io/) | varies | lobby | original | needs an account · Mafia-style role chaos in public queues |
 | [Traitors](https://snakeout.tannerkrewson.com/) | 3–10 | phones | clone | Sabotage (Resistance) or Banishment (Mafia), 3–10; no account |
 | [Ultimafia](https://ultimafia.com/) | 4+ | lobby | original | Mafia variants with public tables |
-| [Undercover Word](https://undercoverword.com/) | 4–10 | phones | clone | Undercover / Who's the Spy, guest play |
+| [Undercover Word](https://undercoverword.com/) | 4–10 | phones | clone | Undercover / Who's the Spy, 4–10 players, guest play |
 | [Wavelength Game](https://wavelengthgame.app/) | varies | phones | clone | Wavelength, no sign-up |
 | [werewolv.es](https://werewolv.es/) | 4+ | lobby | original | Real-time Werewolf |
 
@@ -84,6 +87,7 @@
 |---|---|---|---|---|
 | [Beanbag](https://beanbag.joinity.site/) | 2–12 | phones | original | 11 games incl. Greed Island, Fakeypedia, Hive Mind; 4-letter code |
 | [Blip Party](https://www.blipparty.com/) | 1–8 | phones | original | 61 party games — trivia, drawing, bluffing; 4-letter code, no account |
+| [Boardit](https://playboardit.com/) | 2+ | phones | original | Property Rush, Trivia Tavern, Ludo, Who's the Spy; 5-char code |
 | [Boardly](https://boardly.online/) | varies | phones | original | 12 games: Yahtzee, Find the Spy, Memory; share a link |
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | phones | clone | Unofficial table for the 2025 SdJ winner |
 | [Cards Against Formality](https://www.cardsagainstformality.io/) | varies | phones | clone | Unofficial CAH; make a room, share the link; 23 languages |
@@ -92,6 +96,7 @@
 | [Flip 7 (rooms and bots)](https://flip7cards.com/) | 1–8 | phones | clone | Rooms for 8 with AI seats, 6-character code, no account |
 | [FunClubGroup](https://funclubgroup.com/) | varies | phones | original | Trivia, bingo, spin wheel, no signup |
 | [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games: Uno, Yahtzee, Battleship, Spades, chess; code or link |
+| [Game Night Central](https://gamenightcentral.net/) | varies | phones | original | 50+ party games, 4-letter code, no signup |
 | [GameBuddies](https://gamebuddies.io/) | 2+ | phones | clone | Bingo, Letter Rush, Schooled!, WereBuddies |
 | [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games played on phones |
 | [GameWave](https://gamewave.fun/) | 2–10 | phones | clone | Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up |
@@ -99,6 +104,7 @@
 | [Greed Island](https://beanbag.joinity.site/games/greedisland/) | 2–12 | phones | original | Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards |
 | [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, team trivia |
 | [Huddle](https://www.huddlenight.com/games) | 2–12 | phones | original | 7 games incl. Spyfall, Wavelength, ITO; 4-digit code, no signup |
+| [Juergen Koller games](https://games.juergenkoller.software/) | 2+ | phones | original | 29 games, six-digit code, 12 languages, no account |
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | 14 mini-games, TV plus phones as controllers; room code |
 | [Massive Decks](https://md.rereadgames.com/) | varies | phones | clone | Cards Against Humanity with your own imported decks |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
@@ -168,7 +174,10 @@
 | Site | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [18xx.games](https://18xx.games) | 2–12 | async | clone | Open-source 18xx, live or async, free |
+| [Asobi Lounge](https://asobi-lounge.com/) | varies | lobby | original | needs an account · 67 Japanese games: shogi, mahjong, go; 65 need no login |
 | [Board Game Arena](https://boardgamearena.com/) | varies | phones | official | needs an account · ~1,470 licensed games; Premium unlocks some tables · paid tier |
+| [Board Game Universe](https://boardgameuniverse.com/) | varies | phones | original | 40+ card and board classics, chat, no signup |
+| [BoardGameJoin](https://boardgamejoin.com/) | 1–100 | phones | original | 147 games — 97 board, 30 card — 6-char code, no account |
 | [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Six euros only: Rurik, Manhattan Project: Energy Empire |
 | [BoardSpace](https://boardspace.net/) | varies | lobby | original | needs an account · Abstracts — Hex, Twixt, Amazons, GIPF — plus a few euros |
 | [BrettspielWelt](https://www.brettspielwelt.de/) | 2+ | lobby | official | needs an account · Carcassonne, Catan, Puerto Rico, Bohnanza, Tichu; 20+ years |
@@ -177,7 +186,10 @@
 | [FunNode](https://www.funnode.com) | 2+ | lobby | original | Chess, backgammon, spades, Farkle, Liar's Dice; no install |
 | [Hanab Live](https://hanab.live) | 2–5 | phones | clone | needs an account · Free co-op Hanabi with replays; account for stats |
 | [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | clone | needs an account · Beta; sign in with Google or GitHub |
+| [Little Golem](https://littlegolem.net/) | 2 | async | original | Turn-based abstracts: Hex, Twixt, Go, chess; account |
 | [Mattle](https://mattle.online/) | varies | phones | clone | Splendor, 6 nimmt!, Take 5 reimplementations + clock tool |
+| [muta.pro](https://muta.pro/) | 2–5 | lobby | original | 30 games: durak, chess, backgammon, mafia; six languages |
+| [Playboard](https://playboard.gg/) | 2+ | lobby | original | Connect Four, word search, typing races; live tables |
 | [PlayOK](https://www.playok.com/) | 2+ | lobby | original | Busy lobbies: xiangqi, canasta, chess, go; no install |
 | [Screentop](https://screentop.gg/) | varies | lobby | original | needs an account · Browser tabletop: Ahoy, Beacon Patrol, Codex, City of Winter |
 | [Tabletopia](https://tabletopia.com/) | 2+ | phones | official | needs an account · 2,500 titles, sandbox physics; free tier limits tables |
