@@ -1,6 +1,6 @@
 # Browser game night
 
-150 games, 150 live, re-probed 2026-11-29.
+152 games, 152 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -82,6 +82,7 @@
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
+| [Beanbag](https://beanbag.joinity.site/) | 2–12 | phones | original | 11 games incl. Greed Island, Fakeypedia, Hive Mind; 4-letter code |
 | [Blip Party](https://www.blipparty.com/) | 1–8 | phones | original | 61 games, 4-letter code, no account |
 | [Boardly](https://boardly.online/) | varies | phones | original | 12 games, share link, bots |
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | phones | clone | Unofficial table for the 2025 SdJ winner |
@@ -96,6 +97,7 @@
 | [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games played on phones |
 | [GameWave](https://gamewave.fun/) | 2–10 | phones | clone | Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up |
 | [GamingCouch](https://gamingcouch.com/) | 1–8 | 1 screen | original | Phone-as-controller arcade |
+| [Greed Island](https://beanbag.joinity.site/games/greedisland/) | 2–12 | phones | original | Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards |
 | [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, team trivia |
 | [Huddle](https://www.huddlenight.com/games) | 2–12 | phones | original | 7 games incl. Spyfall, Wavelength, ITO; 4-digit code, no signup |
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | TV + phones as controllers, 14 games |

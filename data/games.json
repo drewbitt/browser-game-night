@@ -1968,6 +1968,32 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Beanbag",
+   "url": "https://beanbag.joinity.site/",
+   "category": "party",
+   "players": "2–12",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "11 games incl. Greed Island, Fakeypedia, Hive Mind; 4-letter code",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Greed Island",
+   "url": "https://beanbag.joinity.site/games/greedisland/",
+   "category": "party",
+   "players": "2–12",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
