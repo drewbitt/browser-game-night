@@ -1172,6 +1172,16 @@
    "last_checked": "2026-11-29"
   },
   {
+   "name": "BS.FYI",
+   "url": "https://bs.fyi/",
+   "category": "board",
+   "players": "1–4",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "50+ traditional card and board games (Big Two, Hearts, Skat, Belote, backgammon); bots or a private table by link, no sign-in"
+  },
+  {
    "name": "BuddyBoardGames",
    "url": "https://buddyboardgames.com/",
    "category": "board",
