@@ -1,6 +1,6 @@
 # Browser game night
 
-151 games, 151 live, re-probed 2026-11-29.
+153 games, 153 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -102,12 +102,14 @@
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | 14 mini-games, TV plus phones as controllers; room code |
 | [Massive Decks](https://md.rereadgames.com/) | varies | phones | clone | Cards Against Humanity with your own imported decks |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
+| [OnlineParty.Games](https://onlineparty.games/play) | 2–16 | phones | original | 19 originals: Imposter Word, Bomb Relay, Spectrum Shift |
 | [Out of Context](https://outofcontext.party/) | 2+ | phones | original | Jackbox- and Telestrations-style mini-game suite |
 | [PlayNinja](https://playninja.co/games) | varies | phones | original | 23 party games plus an async quiz; link only, no account |
 | [PLAYROOM](https://playroom-game.com/en) | varies | phones | original | Japanese arcade puzzle races; 9 games in English |
 | [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) | varies | phones | clone | Cards Against Humanity clone; the long-running one |
 | [Quack Stanley](https://quackstanley.net/) | varies | phones | original | Snake Oil-style pitch game; phones in the room, no install |
 | [Rocketcrab](https://rocketcrab.com/) | 2+ | phones | original | Platform of phone party games, actively maintained |
+| [Room For Games](https://roomforgames.com/) | 2–20 | phones | original | Who Am I?, Forbidden Words, Hangman; four languages |
 | [Scam With Your Friends](https://scam.gamefun.world/) | 1–4 | phones | clone | Co-op call-centre sim for up to four; voice chat built in |
 | [Slorp](https://slorp.net/) | 1–10 | phones | original | 11 games: 3 party, 4 for two, 3 action; no accounts |
 | [Table Party](https://tableparty.io/) | varies | phones | clone | 51 games incl. Art Fraud, Spectrum, Clover, Five Letters |

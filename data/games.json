@@ -1984,6 +1984,32 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "OnlineParty.Games",
+   "url": "https://onlineparty.games/play",
+   "category": "party",
+   "players": "2–16",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "19 originals: Imposter Word, Bomb Relay, Spectrum Shift",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Room For Games",
+   "url": "https://roomforgames.com/",
+   "category": "party",
+   "players": "2–20",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Who Am I?, Forbidden Words, Hangman; four languages",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
