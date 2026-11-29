@@ -2522,6 +2522,61 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Jigoku Online (L5R LCG)",
+   "url": "https://jigoku.online",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Legend of the Five Rings LCG; deck builder and lobby",
+   "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "The Iron Throne (AGoT LCG)",
+   "url": "https://theironthrone.net",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "A Game of Thrones LCG; every house, lobby play",
+   "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "ItsYourTurn",
+   "url": "https://itsyourturn.com",
+   "category": "platform",
+   "players": "2+",
+   "mode": "async",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Async classics: chess, backgammon, Battleship, Othello",
+   "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Secret Hitler (.io)",
+   "url": "https://secrethitler.io",
+   "category": "deduction",
+   "players": "5–10",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Browser Secret Hitler, voice-friendly lobbies",
+   "http": 403,
+   "status": "flaky",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [

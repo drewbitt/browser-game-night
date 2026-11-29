@@ -1,6 +1,6 @@
 # Browser game night
 
-192 games, 192 live, re-probed 2026-11-29.
+196 games, 196 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -70,6 +70,7 @@
 | [netgames.io](https://netgames.io/games/) | varies | phones | clone | 7 games: Werewolf 3–21, Avalon 5–10, Secret Sith 5–10, Spyfall, Codewords, Enigma, Love Letter 2–4 |
 | [One Night (browser)](https://onuw-online.com/) | 3–12 | phones | clone | Free browser ONUW; Bezier's iOS app is also free |
 | [Pro Avalon](https://www.proavalon.com) | 5–10 | lobby | clone | Avalon with persistent lobbies |
+| [Secret Hitler (.io)](https://secrethitler.io) | 5–10 | lobby | clone | Browser Secret Hitler, voice-friendly lobbies |
 | [Secret Hitler (ethanl)](https://secret.ethanl.ee/) | 5–10 | phones | clone | Board-view implementation |
 | [Spyfall Online](https://spyfall.ch/en) | varies | phones | clone | No signup, quick lobby, rounds in the browser |
 | [SpyPals](https://spypals.com/) | 3–12 | phones | original | Imposter and Traitor: The Final War; rooms, no account |
@@ -160,6 +161,7 @@
 | [GHQ](https://www.playghq.com/) | 2 | lobby | clone | Kurt Vonnegut's lost 2-player game; rapid, rated, pass-and-play |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yahtzee, Categories, GeoGuess; room codes |
 | [Gomoku](https://gomoku.online) | 2 | phones | original | Link rooms or same device; 10–20 boards, no account |
+| [Jigoku Online (L5R LCG)](https://jigoku.online) | 2 | lobby | clone | needs an account · Legend of the Five Rings LCG; deck builder and lobby |
 | [Jinteki](https://www.jinteki.net/) | 2 | lobby | clone | needs an account · Android: Netrunner; expects you to know the game |
 | [KeyForge (The Crucible)](https://thecrucible.online) | 2 | lobby | clone | needs an account · Community server; archon and sealed decks |
 | [Labyrinth](https://labyrinth-boardgame.pages.dev/) | 2–4 | phones | clone | Peer-to-peer; the host's browser runs the game |
@@ -191,6 +193,7 @@
 | [Table Mahjong](https://tablemahjong.com/online-mahjong/) | 4 | phones | original | Hong Kong mahjong; private rooms, no account |
 | [Tak](https://playtak.com) | 2 | lobby | clone | Guest play, lobby, spectators and tournaments |
 | [Tatane](https://playtatane.com) | 2 | phones | original | Card duel; invite link or bot, no signup; English, French, Spanish |
+| [The Iron Throne (AGoT LCG)](https://theironthrone.net) | 2 | lobby | clone | needs an account · A Game of Thrones LCG; every house, lobby play |
 | [Trickster Cards](https://www.trickstercards.com/) | 2–8 | phones | original | Euchre/Hearts/Spades/500 + video chat |
 | [Uno Freak](https://play.unofreak.com/) | 2–10 | phones | clone | UNO clone |
 | [War of the Ring (online)](https://warofthering.online) | 2 | lobby | clone | needs an account · WotR 2nd ed plus Lords of Middle-earth; bots, real-time or async |
@@ -213,6 +216,7 @@
 | [FunNode](https://www.funnode.com) | 2+ | lobby | original | Chess, backgammon, spades, Farkle, Liar's Dice; no install |
 | [Hanab Live](https://hanab.live) | 2–5 | phones | clone | needs an account · Free co-op Hanabi with replays; account for stats |
 | [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | clone | needs an account · Beta; sign in with Google or GitHub |
+| [ItsYourTurn](https://itsyourturn.com) | 2+ | async | original | needs an account · Async classics: chess, backgammon, Battleship, Othello |
 | [Little Golem](https://littlegolem.net/) | 2 | async | original | Turn-based abstracts: Hex, Twixt, Go, chess; account |
 | [Mattle](https://mattle.online/) | varies | phones | clone | Splendor, 6 nimmt!, Take 5 reimplementations + clock tool |
 | [muta.pro](https://muta.pro/) | 2–5 | lobby | original | 30 games: durak, chess, backgammon, mafia; six languages |
