@@ -1,6 +1,6 @@
 # Browser game night
 
-196 games, 196 live, re-probed 2026-11-29.
+204 games, 204 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -107,6 +107,7 @@
 | [GoTrivia](https://gotrivia.org/) | 2+ | phones | original | Six games: trivia, Pictionary, Scattergories, Know Me Best |
 | [Greed Island](https://beanbag.joinity.site/games/greedisland/) | 2–12 | phones | original | Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards |
 | [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, team trivia |
+| [HopLobby](https://hoplobby.com) | 2+ | phones | original | One lobby link: kart racing, party boards, bluffing cards |
 | [Huddle](https://www.huddlenight.com/games) | 2–12 | phones | original | 7 games incl. Spyfall, Wavelength, ITO; 4-digit code, no signup |
 | [Juergen Koller games](https://games.juergenkoller.software/) | 2+ | phones | original | 29 games, six-digit code, 12 languages, no account |
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | 14 mini-games, TV plus phones as controllers; room code |
@@ -152,6 +153,7 @@
 | [Colonist](https://colonist.io/) | varies | phones | clone | Catan with public matchmaking and friend rooms; no signup |
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | clone | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
+| [Dicey Deal](https://kiraya.io) | 2+ | phones | original | Property-trading original; rooms with friends |
 | [Dots and Boxes](https://dotsandboxes.online) | 2 | phones | original | Create a room or play a live visitor; no account |
 | [DragnCards](https://dragncards.com/) | varies | phones | original | Free platform for co-op card games: Marvel Champions, LotR LCG, WotR card game |
 | [Fate of the Fellowship (fan)](https://scottenoc.github.io/Fate-of-the-fellowship/) | 1–7 | 1 screen | clone | Unofficial; campaign modifiers, Firebase room codes |
@@ -205,7 +207,9 @@
 | [18xx.games](https://18xx.games) | 2–12 | async | clone | Open-source 18xx, live or async, free |
 | [Asobi Lounge](https://asobi-lounge.com/) | varies | lobby | original | needs an account · 67 Japanese games: shogi, mahjong, go; 65 need no login |
 | [Board Game Arena](https://boardgamearena.com/) | varies | phones | official | needs an account · ~1,470 licensed games; Premium unlocks some tables · paid tier |
+| [Board Game Hiroba](https://boardgamecat.com) | 2+ | phones | original | Japanese: BOMB, Pig's Tail, Page One, Reversi, Gomoku; no signup |
 | [Board Game Universe](https://boardgameuniverse.com/) | varies | phones | original | 40+ card and board classics, chat, no signup |
+| [BoardGame Battles](https://boardgamebattles.app) | 2+ | lobby | original | Portuguese classics: truco, buraco, domino, xadrez, ludo |
 | [BoardGameJoin](https://boardgamejoin.com/) | 1–100 | phones | original | 147 games — 97 board, 30 card — 6-char code, no account |
 | [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Six euros only: Rurik, Manhattan Project: Energy Empire |
 | [BoardSpace](https://boardspace.net/) | varies | lobby | original | needs an account · Abstracts — Hex, Twixt, Amazons, GIPF — plus a few euros |
@@ -214,12 +218,16 @@
 | [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official client; base set free, expansions by subscription · paid tier |
 | [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | phones | original | Open source: Skat, Doppelkopf, Bridge plus Sushi Go and Skull clones |
 | [FunNode](https://www.funnode.com) | 2+ | lobby | original | Chess, backgammon, spades, Farkle, Liar's Dice; no install |
+| [Game Park](https://game-park.com) | 2+ | lobby | official | needs an account · Real-time and turn-based euros: Nidavellir, Faraway, Captain Flip |
 | [Hanab Live](https://hanab.live) | 2–5 | phones | clone | needs an account · Free co-op Hanabi with replays; account for stats |
 | [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | clone | needs an account · Beta; sign in with Google or GitHub |
 | [ItsYourTurn](https://itsyourturn.com) | 2+ | async | original | needs an account · Async classics: chess, backgammon, Battleship, Othello |
 | [Little Golem](https://littlegolem.net/) | 2 | async | original | Turn-based abstracts: Hex, Twixt, Go, chess; account |
 | [Mattle](https://mattle.online/) | varies | phones | clone | Splendor, 6 nimmt!, Take 5 reimplementations + clock tool |
 | [muta.pro](https://muta.pro/) | 2–5 | lobby | original | 30 games: durak, chess, backgammon, mafia; six languages |
+| [noriboard](https://noriboard.com) | 2+ | phones | original | Link battles and a daily puzzle; Korean and English, no signup |
+| [Omok Board](https://omokboard.com) | 2+ | lobby | original | 14 games: omok, chess, 2048; AI or online, no signup |
+| [Play Abstract Games](https://playabstractgames.com) | 2 | lobby | original | needs an account · Connect 4, Reversi, Gomoku, Checkers, chess; account |
 | [Playboard](https://playboard.gg/) | 2+ | lobby | original | Connect Four, word search, typing races; live tables |
 | [PlayOK](https://www.playok.com/) | 2+ | lobby | original | Busy lobbies: xiangqi, canasta, chess, go; no install |
 | [Screentop](https://screentop.gg/) | varies | lobby | original | needs an account · Browser tabletop: Ahoy, Beacon Patrol, Codex, City of Winter |
