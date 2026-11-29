@@ -2245,6 +2245,45 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "GoTrivia",
+   "url": "https://gotrivia.org/",
+   "category": "party",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Six games: trivia, Pictionary, Scattergories, Know Me Best",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "GHQ",
+   "url": "https://www.playghq.com/",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Kurt Vonnegut's lost 2-player game; rapid, rated, pass-and-play",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Big Bean Battle",
+   "url": "https://bigbeanbattle.com/",
+   "category": "board",
+   "players": "1–8",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Push beans for garden plots, up to 8; join or host",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [

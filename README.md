@@ -1,6 +1,6 @@
 # Browser game night
 
-171 games, 171 live, re-probed 2026-11-29.
+174 games, 174 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -102,6 +102,7 @@
 | [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games played on phones |
 | [GameWave](https://gamewave.fun/) | 2–10 | phones | clone | Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up |
 | [GamingCouch](https://gamingcouch.com/) | 1–8 | 1 screen | original | Physics party arcade, 1–8 players, phones as controllers |
+| [GoTrivia](https://gotrivia.org/) | 2+ | phones | original | Six games: trivia, Pictionary, Scattergories, Know Me Best |
 | [Greed Island](https://beanbag.joinity.site/games/greedisland/) | 2–12 | phones | original | Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards |
 | [Herd Games](https://herdgamesonline.com/) | 2–20 | phones | original | needs an account · Match the Herd, team trivia |
 | [Huddle](https://www.huddlenight.com/games) | 2–12 | phones | original | 7 games incl. Spyfall, Wavelength, ITO; 4-digit code, no signup |
@@ -133,6 +134,7 @@
 | [4 in a Row](https://4inarow.online/) | 2 | phones | clone | Four in a Row: friend link, one screen, or random opponent |
 | [Azul Tiles](https://www.azultiles.com/) | 2–4 | lobby | clone | Azul; create a game or join the open-games list |
 | [Backgammon Galaxy](https://backgammongalaxy.com/) | 2 | lobby | original | Backgammon; live lobby and tournaments |
+| [Big Bean Battle](https://bigbeanbattle.com/) | 1–8 | phones | original | Push beans for garden plots, up to 8; join or host |
 | [Blazing 8s](https://blaze-arena8.pages.dev/) | 2–6 | phones | clone | Crazy Eights with avatars and a room code; no login |
 | [Bloob.io](https://bloob.io/) | 2+ | phones | original | Yacht (Yahtzee), battleship, checkers, cribbage; invite links |
 | [boardgames.zone](https://boardgames.zone/) | varies | phones | original | 61 games incl. chess, Go, backgammon; share a link, no signup |
@@ -146,6 +148,7 @@
 | [Flying Kings Draughts](https://flyingking.vercel.app/) | 2 | phones | original | 8×8, 12×12 and 16×16 draughts with flying kings |
 | [Foony](https://foony.com/games/hearts) | 3–6 | phones | original | Hearts and other classic cards, no signup |
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
+| [GHQ](https://www.playghq.com/) | 2 | lobby | clone | Kurt Vonnegut's lost 2-player game; rapid, rated, pass-and-play |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yahtzee, Categories, GeoGuess; room codes |
 | [Jinteki](https://www.jinteki.net/) | 2 | lobby | clone | needs an account · Android: Netrunner; expects you to know the game |
 | [Labyrinth](https://labyrinth-boardgame.pages.dev/) | 2–4 | phones | clone | Peer-to-peer; the host's browser runs the game |
