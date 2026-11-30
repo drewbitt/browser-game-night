@@ -14,6 +14,15 @@ CATS = [
     ("board", "Cards and boards"),
     ("platform", "Platforms"),
 ]
+# one dry line under each heading, so the sections explain themselves
+BLURB = {
+    "word": "The answer is a word.",
+    "drawing": "Someone draws, everyone else guesses.",
+    "deduction": "Someone at the table is lying.",
+    "party": "Prompts, trivia, bluffing cards, minigame packs.",
+    "board": "A real ruleset and a score.",
+    "platform": "One account, many games.",
+}
 # how you play: own phone per player, shared display plus phones, one shared device,
 # public matchmaking, turn-based
 MODE = {"room": "phones", "screen": "screen + phones", "one-screen": "1 screen",
@@ -43,33 +52,23 @@ def main() -> None:
     unknown = sorted({g["category"] for g in all_games} - known)
     if unknown:
         print(f"warning: {len(unknown)} categor(ies) not rendered: {unknown}")
+    live = ("All answered the last probe on " + checked
+            if ok == len(games) else f"{ok} of {len(games)} answered the last probe on {checked}")
     out = ["# Browser game night", "",
-           f"{len(games)} games, {ok} live, re-probed {checked}.", "",
-           "Two columns carry the judgement. **Players** is the seat range the game takes on",
-           "that site — stated by the site, or the publisher's count where the site follows the",
-           "box and states nothing. `2+` means it stops counting at two. **How** is where the",
-           "game lives while you play:", "",
-           "| How | what it means |", "|---|---|",
-           "| phones | everyone on their own device, private room by code or link; no shared display needed |",
-           "| screen + phones | one shared display (TV, laptop, projector) shows the game, phones are controllers, buzzers or private hands |",
-           "| 1 screen | one device, passed around or propped up on the table |",
-           "| lobby | public matchmaking: you get paired with strangers |",
-           "| async | turn-based; moves land over days, not minutes |", "",
-           "**Categories** say what kind of thinking the night is:", "",
-           "| Category | what belongs here |", "|---|---|",
-           "| Word | the answer is a word — spelling, word-finding, clue-giving |",
-           "| Drawing | someone draws, someone guesses |",
-           "| Deduction | hidden roles and lies: someone at the table is not what they claim |",
-           "| Party | prompts, trivia, bluffing cards, minigame suites — social, thin rules |",
-           "| Cards and boards | a real game with a ruleset and a score |",
-           "| Platforms | a catalog of separate games, not one game |", ""]
+           f"[![link probe](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml/badge.svg)]"
+           f"(https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml) "
+           f"[![CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)", "",
+           f"{len(games)} games that run in a browser tab, for a night with other people in the "
+           f"room or on the call. {live}. Anything that died is recorded with a replacement "
+           f"rather than dropped.", ""]
     for key, title in CATS:
         rows = [g for g in games if g["category"] == key]
         if not rows:
             continue
         rows.sort(key=lambda g: (g.get("status") not in (None, "ok", "moved", "flaky"), g["name"].lower()))
         head = "Site" if key == "platform" else "Game"
-        out += [f"## {title}", "", f"| {head} | Players | How | Type | Notes |", "|---|---|---|---|---|"]
+        out += [f"## {title}", "", f"*{BLURB[key]}*", "",
+                f"| {head} | Players | How | Type | Notes |", "|---|---|---|---|---|"]
         for g in rows:
             name = link(g["name"], g["url"]) if g.get("status") != "dead" else cell(g["name"])
             note = g["notes"] + (" · paid tier" if g["cost"] != "free" else "")
@@ -86,24 +85,21 @@ def main() -> None:
     bga = data.get("bga") or {}
     if bga:
         out += ["## Free on Board Game Arena", "",
-                "Licensed tables anyone with a free account can open — no Premium:", ""]
-        out.append(", ".join(f"{x['name']}" for x in bga["free"]) + ".")
-        out += ["", "Premium-only tables of the same kind: "
-                + ", ".join(x["name"] for x in bga["premium"]) + ".", "",
-                "BGA always needs an account. The cards-and-boards rows above cover most of "
-                "these without one.", ""]
+                "An account gets you these without paying: "
+                + ", ".join(x["name"] for x in bga["free"]) + ".", "",
+                "These sit behind Premium: " + ", ".join(x["name"] for x in bga["premium"]) + ".", ""]
 
     sdj = data.get("sdj2026") or []
     if sdj:
-        out += ["## Spiel des Jahres 2026", "", "| Game | Award | Digital |", "|---|---|---|"]
+        out += ["## Spiel des Jahres 2026", "",
+                "| Game | Award | Play it |", "|---|---|---|"]
         for s in sdj:
-            where = link("Board Game Arena", s["where"]) if s["where"] else "not on Board Game Arena"
+            where = link("Board Game Arena", s["where"]) if s["where"] else "box only"
             tag = {"dead": " · **down**", "hijack": " · **down**", "closed": " · **closed**"}.get(s.get("status"), "")
             if s.get("status") == "moved":
                 tag = f" · **moved** to {s.get('redirect', '?')}"
-            note = s["note"] + tag
-            out.append(f"| {cell(s['name'])} | {cell(s['award'])} | {where} · {cell(note)} |")
-        out += ["", "Nothing else from the 2026 lists is on Board Game Arena.", ""]
+            out.append(f"| {cell(s['name'])} | {cell(s['award'])} | {where} · {cell(s['note'])}{tag} |")
+        out.append("")
 
     apps = data.get("apps") or []
     if apps:
@@ -120,8 +116,27 @@ def main() -> None:
                        f"{cell(a['price'])} | {cell(note)} |")
         out.append("")
 
-    out += ["Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; "
-            "a weekly action commits the result.", ""]
+    out += ["## Reading the tables", "",
+            "`Players` is what the site seats, not what the box promises. `2+` means the site "
+            "stops counting at two, and `varies` means it depends which game in the catalog you "
+            "pick.", "",
+            "`How` is where the game lives while you play:", "",
+            "- **phones**: everyone on their own device, joined by a code or a link.",
+            "- **screen + phones**: one shared screen shows the game, phones are controllers, "
+            "buzzers or private hands.",
+            "- **1 screen**: a single device, passed around or propped up on the table.",
+            "- **lobby**: public matchmaking, so you get paired with strangers.",
+            "- **async**: turn-based, with moves landing over days.", "",
+            "`Type` is where the build came from. **official** is the publisher's own, **clone** "
+            "reimplements someone else's design, and **original** was made for that one site.", "",
+            "Rows marked **down** failed the last probe. They stay in `data/games.json` with the "
+            "reason, so a later sweep can bring them back.", "",
+            "## Adding a game", "",
+            "Edit `data/games.json` and run `python3 scripts/check.py` before opening a PR. The "
+            "linter catches the failures that stay quiet: rows that never reach the README, one "
+            "site written two ways, a pipe that breaks the table, a player count no page states. "
+            "`CONTRIBUTING.md` lists the fields.", "",
+            "The list is CC0. The games are not: every link belongs to whoever runs it.", ""]
     (ROOT / "README.md").write_text("\n".join(out) + "\n")
     print(f"README.md: {len(games)} games ({ok} ok)")
 

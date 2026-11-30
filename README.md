@@ -1,32 +1,12 @@
 # Browser game night
 
-237 games, 237 live, re-probed 2026-11-29.
+[![link probe](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml/badge.svg)](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml) [![CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)
 
-Two columns carry the judgement. **Players** is the seat range the game takes on
-that site — stated by the site, or the publisher's count where the site follows the
-box and states nothing. `2+` means it stops counting at two. **How** is where the
-game lives while you play:
-
-| How | what it means |
-|---|---|
-| phones | everyone on their own device, private room by code or link; no shared display needed |
-| screen + phones | one shared display (TV, laptop, projector) shows the game, phones are controllers, buzzers or private hands |
-| 1 screen | one device, passed around or propped up on the table |
-| lobby | public matchmaking: you get paired with strangers |
-| async | turn-based; moves land over days, not minutes |
-
-**Categories** say what kind of thinking the night is:
-
-| Category | what belongs here |
-|---|---|
-| Word | the answer is a word — spelling, word-finding, clue-giving |
-| Drawing | someone draws, someone guesses |
-| Deduction | hidden roles and lies: someone at the table is not what they claim |
-| Party | prompts, trivia, bluffing cards, minigame suites — social, thin rules |
-| Cards and boards | a real game with a ruleset and a score |
-| Platforms | a catalog of separate games, not one game |
+237 games that run in a browser tab, for a night with other people in the room or on the call. All answered the last probe on 2026-11-29. Anything that died is recorded with a replacement rather than dropped.
 
 ## Word
+
+*The answer is a word.*
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
@@ -64,6 +44,8 @@ game lives while you play:
 
 ## Drawing
 
+*Someone draws, everyone else guesses.*
+
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [Broken Picturephone](https://www.brokenpicturephone.com/) | varies | phones | original | Draw-and-caption books; name plus room code, no account |
@@ -80,6 +62,8 @@ game lives while you play:
 | [skribbl.io](https://skribbl.io/) | 2–20 | phones | original | Private rooms, custom words, 20 languages |
 
 ## Deduction
+
+*Someone at the table is lying.*
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
@@ -105,6 +89,8 @@ game lives while you play:
 | [werewolv.es](https://werewolv.es/) | 4+ | lobby | original | Real-time Werewolf |
 
 ## Party
+
+*Prompts, trivia, bluffing cards, minigame packs.*
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
@@ -159,6 +145,8 @@ game lives while you play:
 | [Wits & Wagers](https://witswagers.live/) | 3–7 | phones | clone | Betting trivia: closest guess wins, no need to be right |
 
 ## Cards and boards
+
+*A real ruleset and a score.*
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
@@ -250,6 +238,8 @@ game lives while you play:
 
 ## Platforms
 
+*One account, many games.*
+
 | Site | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [18xx.games](https://18xx.games) | 2–12 | async | clone | Open-source 18xx, live or async, free |
@@ -295,27 +285,21 @@ game lives while you play:
 
 ## Free on Board Game Arena
 
-Licensed tables anyone with a free account can open — no Premium:
+An account gets you these without paying: Yahtzee, 6 nimmt!, Connect 4, Flip 7, Battleships Pencil & Paper, The Crew, No Thanks!, The Crew: Mission Deep Sea, Flip 7: With A Vengeance, Concept, The Fate of the Fellowship, Dobble Connect.
 
-Yahtzee, 6 nimmt!, Connect 4, Flip 7, Battleships Pencil & Paper, The Crew, No Thanks!, The Crew: Mission Deep Sea, Flip 7: With A Vengeance, Concept, The Fate of the Fellowship, Dobble Connect.
-
-Premium-only tables of the same kind: Splendor, Ticket to Ride, Carcassonne, Sushi Go!, King of Tokyo, Love Letter, For Sale.
-
-BGA always needs an account. The cards-and-boards rows above cover most of these without one.
+These sit behind Premium: Splendor, Ticket to Ride, Carcassonne, Sushi Go!, King of Tokyo, Love Letter, For Sale.
 
 ## Spiel des Jahres 2026
 
-| Game | Award | Digital |
+| Game | Award | Play it |
 |---|---|---|
-| JinxO | Spiel des Jahres | not on Board Game Arena · word association, 4–7 |
-| Rebirth | Kennerspiel | not on Board Game Arena · Knizia |
-| Moomoo Island | Kinderspiel | not on Board Game Arena · kids |
+| JinxO | Spiel des Jahres | box only · word association, 4–7 |
+| Rebirth | Kennerspiel | box only · Knizia |
+| Moomoo Island | Kinderspiel | box only · kids |
 | Take Time | SdJ recommended | [Board Game Arena](https://boardgamearena.com/gamepanel?game=taketime) · premium tables |
 | Toy Battle | SdJ recommended | [Board Game Arena](https://boardgamearena.com/gamepanel?game=toybattle) · premium tables |
 | Frosted Blooms | Kennerspiel recommended | [Board Game Arena](https://boardgamearena.com/gamepanel?game=frostedblooms) · free tables |
 | Tag Team | Kennerspiel recommended | [Board Game Arena](https://boardgamearena.com/gamepanel?game=tagteam) · premium tables |
-
-Nothing else from the 2026 lists is on Board Game Arena.
 
 ## Apps
 
@@ -333,5 +317,25 @@ Nothing else from the 2026 lists is on Board Game Arena.
 | [Spaceteam](https://sleepingbeastgames.com/projects/spaceteam/) | 2–4 | iOS + Android | Free | Shout commands at each other, same wifi |
 | [Wavelength](https://www.wavelength.zone/) | 2–10+ | iOS + Android | Free, packs $0.99–4.99 | Publisher's own app; 610 spectrum cards, no ads |
 
-Edit `data/games.json` and open a PR. `scripts/verify.py` re-probes every link; a weekly action commits the result.
+## Reading the tables
+
+`Players` is what the site seats, not what the box promises. `2+` means the site stops counting at two, and `varies` means it depends which game in the catalog you pick.
+
+`How` is where the game lives while you play:
+
+- **phones**: everyone on their own device, joined by a code or a link.
+- **screen + phones**: one shared screen shows the game, phones are controllers, buzzers or private hands.
+- **1 screen**: a single device, passed around or propped up on the table.
+- **lobby**: public matchmaking, so you get paired with strangers.
+- **async**: turn-based, with moves landing over days.
+
+`Type` is where the build came from. **official** is the publisher's own, **clone** reimplements someone else's design, and **original** was made for that one site.
+
+Rows marked **down** failed the last probe. They stay in `data/games.json` with the reason, so a later sweep can bring them back.
+
+## Adding a game
+
+Edit `data/games.json` and run `python3 scripts/check.py` before opening a PR. The linter catches the failures that stay quiet: rows that never reach the README, one site written two ways, a pipe that breaks the table, a player count no page states. `CONTRIBUTING.md` lists the fields.
+
+The list is CC0. The games are not: every link belongs to whoever runs it.
 

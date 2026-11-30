@@ -49,13 +49,15 @@ check("does not crash on a row that was never probed", True)
 check("renders twice byte-identical", out1 == out2)
 check("escapes pipes inside cells", r"Pipe \| Game" in out1 and r"note \| with pipe" in out1, )
 check("unknown category does not vanish silently", "Orphan" not in out1)
-check("flaky app is not branded down", "**down**" not in out1)
+check("flaky app is not branded down",
+      not any("**down**" in l for l in out1.splitlines() if l.startswith("| ")))
 
 rows = [l for l in out1.splitlines() if l.startswith("| [") or l.startswith("| Pipe")]
 check("every row has exactly 6 pipes (5 columns)", all(l.count("|") - l.count(r"\|") == 6 for l in rows),
       [l.count("|") for l in rows])
 
-header = out1.splitlines()[2]
+import re as _re
+header = next(l for l in out1.splitlines() if _re.match(r"^\d+ games", l))
 body = out1.split("## Apps")[0]
 rendered = len([l for l in body.splitlines() if l.startswith("| [") or l.startswith("| Pipe")])
 total = int(header.split()[0])

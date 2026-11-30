@@ -1,0 +1,53 @@
+name: Fix or add a game
+description: A dead link, a wrong player count, a game filed in the wrong place, or one that belongs on the list
+title: "[fix] "
+labels: ["data"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - Dead or hijacked link
+        - Wrong player count
+        - Wrong category or how-you-play
+        - Wrong notes or name
+        - A game that belongs on the list
+    validations:
+      required: true
+
+  - type: input
+    id: game
+    attributes:
+      label: Game or site
+      description: The name as it appears in the README, or the name of the new one.
+      placeholder: Mintiendo
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      placeholder: https://mintiendo.vercel.app
+    validations:
+      required: false
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: What should it say instead?
+      description: Current value, then the corrected one.
+      placeholder: |
+        Players says 2+, the site says "3 – 8 players · One phone each".
+    validations:
+      required: true
+
+  - type: input
+    id: evidence
+    attributes:
+      label: Where does the site say so?
+      description: A link to the rules page, FAQ or lobby screen. A count without a source is a guess.
+      placeholder: https://mintiendo.vercel.app (hero line under the title)
+    validations:
+      required: false
