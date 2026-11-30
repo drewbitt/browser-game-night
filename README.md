@@ -1,6 +1,6 @@
 # Browser game night
 
-206 games, 206 live, re-probed 2026-11-29.
+213 games, 213 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -139,6 +139,7 @@
 | [247 Checkers](https://247checkers.com/) | 2 | phones | original | Checkers against a friend or the computer; no sign-in |
 | [4 in a Row](https://4inarow.online/) | 2 | phones | clone | Four in a Row: friend link, one screen, or random opponent |
 | [Ashes Ascendancy (Ashteki)](https://ashteki.com) | 2 | lobby | clone | needs an account · Community server for Ashes Reborn; deck building |
+| [Assedio](https://assedio.online) | 2 | phones | original | Italian; castle card duel, guest play, beta |
 | [Azul Tiles](https://www.azultiles.com/) | 2–4 | lobby | clone | Azul; create a game or join the open-games list |
 | [Backgammon Galaxy](https://backgammongalaxy.com/) | 2 | lobby | original | Backgammon; live lobby and tournaments |
 | [Badlands Online (Radlands)](https://badlands.gugs.dev/) | 2 | lobby | clone | Unlicensed Radlands; quickplay lobbies, custom game, passive AI |
@@ -164,6 +165,8 @@
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yahtzee, Categories, GeoGuess; room codes |
 | [Gomoku](https://gomoku.online) | 2 | phones | original | Link rooms or same device; 10–20 boards, no account |
 | [Hanafuda Legends](https://hanafudalegends.com) | 2 | phones | original | Koi-Koi; private rooms, ranked seasons, 12 languages, no signup |
+| [Hearthsea](https://hearthsea.com) | 2–6 | phones | clone | Catan-style, people and AI; username invites or a QR code |
+| [Isletop](https://isletop.com) | 2+ | phones | clone | needs an account · Catanesque rooms up to 12; create, join or spectate |
 | [Jigoku Online (L5R LCG)](https://jigoku.online) | 2 | lobby | clone | needs an account · Legend of the Five Rings LCG; deck builder and lobby |
 | [Jinteki](https://www.jinteki.net/) | 2 | lobby | clone | needs an account · Android: Netrunner; expects you to know the game |
 | [KeyForge (The Crucible)](https://thecrucible.online) | 2 | lobby | clone | needs an account · Community server; archon and sealed decks |
@@ -172,6 +175,7 @@
 | [Liar's Dice Project](https://liarsdiceproject.com/) | varies | phones | original | Guest seat, create or join a room |
 | [Lichess](https://lichess.org/) | 2 | lobby | original | Chess; ad-free and open source, no paywalls |
 | [lidraughts](https://lidraughts.org/) | 2 | lobby | original | Draughts and checkers variants; free, open source |
+| [Lost Atlas Live](https://lostatlas.live) | 2+ | phones | clone | Railways of the Lost Atlas; live or a turn a day, hot-seat too |
 | [Mahjong4Friends](https://mahjong4friends.com/) | 4 | phones | original | American (NMJL) or Chinese mahjong; rooms or bots |
 | [Monopoly Online](https://monopoly-game.io/en) | 2–5 | lobby | clone | Guest play, no registration; real-time rooms |
 | [Online Board Gamers](https://www.onlineboardgamers.com/) | varies | async | clone | needs an account · Splotter catalogue: Food Chain Magnate, Indonesia, Antiquity |
@@ -214,8 +218,11 @@
 | [BoardGameJoin](https://boardgamejoin.com/) | 1–100 | phones | original | 147 games — 97 board, 30 card — 6-char code, no account |
 | [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Six euros only: Rurik, Manhattan Project: Energy Empire |
 | [BoardSpace](https://boardspace.net/) | varies | lobby | original | needs an account · Abstracts: Hex, Twixt, YINSH, DVONN, Tzaar, Gobblet; account |
+| [Boardzilla](https://boardzilla.io) | 2+ | lobby | clone | needs an account · Beta: 7 Wonders Duel, Chicago Express and more |
 | [Bodogemu](https://bodogemu.com) | 2+ | async | original | needs an account · Turn-based: Amazons, Breakthrough, Dou Shou Qi, Atari Go |
 | [BrettspielWelt](https://www.brettspielwelt.de/) | 2+ | lobby | official | needs an account · Carcassonne, Catan, Puerto Rico, Tichu, YINSH, DVONN; English toggle |
+| [Card Game Parade](https://cardgameparade.com) | 2+ | lobby | original | 16 card games: Hearts, Spades, Euchre, Cribbage, Canasta |
+| [Deckchair Games](https://deckchair.games) | 2+ | lobby | original | 41 games, no sign-up; Hearts and Spades seat 4 online |
 | [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official client; base set free, expansions by subscription · paid tier |
 | [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | phones | original | Open source: Skat, Doppelkopf, Bridge plus Sushi Go and Skull clones |
 | [FunNode](https://www.funnode.com) | 2+ | lobby | original | Chess, backgammon, spades, Farkle, Liar's Dice; no install |
