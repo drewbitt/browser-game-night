@@ -88,7 +88,6 @@ game lives while you play:
 | [Decrypto (screen-share)](https://whoawhoa.github.io/decrypto/) | 3–8 | 1 screen | clone | Codes only; screen-share and note-take |
 | [Decryptr](https://www.decryptr.io/) | varies | phones | clone | Decrypto by invite link; type a nickname, no account |
 | [Kaboom](https://www.playkaboom.com/) | varies | phones | clone | Two Rooms and a Boom; roles dealt to each phone |
-| [Longwave](https://longwave.web.app/) | 2+ | phones | clone | Wavelength, share link |
 | [mafia.gg](https://mafia.gg/) | 4+ | lobby | original | Text-based Mafia |
 | [netgames.io](https://netgames.io/games/) | varies | phones | clone | 7 games: Werewolf 3–21, Avalon 5–10, Secret Sith 5–10, Spyfall, Codewords, Enigma, Love Letter 2–4 |
 | [One Night (browser)](https://onuw-online.com/) | 3–12 | phones | clone | Free browser ONUW; Bezier's iOS app is also free |
@@ -132,6 +131,7 @@ game lives while you play:
 | [Join Me Games](https://joinme.games) | 2+ | screen + phones | original | Each on their own phone, game up on the TV; several party games |
 | [Juergen Koller games](https://games.juergenkoller.software/) | 2+ | phones | original | 29 games, six-digit code, 12 languages, no account |
 | [LanPlay](https://lanplays.com/) | 1–8 | screen + phones | original | 14 mini-games, TV plus phones as controllers; room code |
+| [Longwave](https://longwave.web.app/) | 2+ | phones | clone | Wavelength, share link |
 | [Massive Decks](https://md.rereadgames.com/) | varies | phones | clone | Cards Against Humanity with your own imported decks |
 | [Mintiendo](https://mintiendo.vercel.app) | 3–8 | phones | original | Lying game: one truth, everyone else bluffs; one phone each |
 | [Most Likely To](https://mostlikelyto.app) | 2+ | 1 screen | original | Swipe prompts on one device; same content as the app |
