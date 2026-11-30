@@ -2857,6 +2857,20 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Boardgamers.Space",
+   "url": "https://boardgamers.space",
+   "category": "platform",
+   "players": "2+",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "clone",
+   "login": true,
+   "notes": "Power Grid, Gaia Project, Puerto Rico 1897, Clash of Cultures; leagues",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [

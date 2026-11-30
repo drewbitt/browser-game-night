@@ -1,6 +1,6 @@
 # Browser game night
 
-217 games, 217 live, re-probed 2026-11-29.
+218 games, 218 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -221,6 +221,7 @@
 | [BoardGame Battles](https://boardgamebattles.app) | 2+ | lobby | original | Portuguese classics: truco, buraco, domino, xadrez, ludo; English version |
 | [BoardGameJoin](https://boardgamejoin.com/) | 1–100 | phones | original | 147 games — 97 board, 30 card — 6-char code, no account |
 | [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Six euros only: Rurik, Manhattan Project: Energy Empire |
+| [Boardgamers.Space](https://boardgamers.space) | 2+ | lobby | clone | needs an account · Power Grid, Gaia Project, Puerto Rico 1897, Clash of Cultures; leagues |
 | [BoardSpace](https://boardspace.net/) | varies | lobby | original | needs an account · Abstracts: Hex, Twixt, YINSH, DVONN, Tzaar, Gobblet; account |
 | [Boardzilla](https://boardzilla.io) | 2+ | lobby | clone | needs an account · Beta: 7 Wonders Duel, Chicago Express and more |
 | [Bodogemu](https://bodogemu.com) | 2+ | async | original | needs an account · Turn-based: Amazons, Breakthrough, Dou Shou Qi, Atari Go |
