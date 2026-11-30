@@ -1,6 +1,6 @@
 # Browser game night
 
-221 games, 221 live, re-probed 2026-11-29.
+222 games, 222 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -150,6 +150,7 @@
 | [Blazing 8s](https://blaze-arena8.pages.dev/) | 2–6 | phones | clone | Crazy Eights with avatars and a room code; no login |
 | [Bloob.io](https://bloob.io/) | 2+ | phones | original | Yacht (Yahtzee), battleship, checkers, cribbage; invite links |
 | [boardgames.zone](https://boardgames.zone/) | varies | phones | original | 61 games incl. chess, Go, backgammon; share a link, no signup |
+| [Boxcars (bgammon)](https://bgammon.org) | 2 | lobby | original | Open-source backgammon; rated games, browser or app |
 | [BS.FYI](https://bs.fyi/) | varies | phones | original | 50+ traditional card and board games (Big Two, Hearts, Skat, Belote, backgammon); bots or a private table by link, no sign-in |
 | [BuddyBoardGames](https://buddyboardgames.com/) | varies | phones | original | ~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts, Cribbage; room links, no sign-in |
 | [Casual Arena](https://www.casualarena.com/) | 2+ | phones | original | needs an account · Pool, cards and board games |

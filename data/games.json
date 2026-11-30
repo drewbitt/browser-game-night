@@ -2911,6 +2911,19 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Boxcars (bgammon)",
+   "url": "https://bgammon.org",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Open-source backgammon; rated games, browser or app",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
