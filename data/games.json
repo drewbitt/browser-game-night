@@ -673,7 +673,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "official",
-   "notes": "Carcassonne, Catan, Puerto Rico, Bohnanza, Tichu; 20+ years",
+   "notes": "Carcassonne, Catan, Puerto Rico, Bohnanza, Tichu; English toggle",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29",
@@ -808,9 +808,9 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "32 games: Uno, Yahtzee, Battleship, Spades, chess; code or link",
-   "http": 200,
-   "status": "ok",
+   "notes": "32 games: Uno, Yahtzee, Battleship, Spades, chess; over Vercel quota",
+   "http": 503,
+   "status": "flaky",
    "last_checked": "2026-11-29"
   },
   {
