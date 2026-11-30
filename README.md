@@ -255,7 +255,7 @@ game lives while you play:
 | [18xx.games](https://18xx.games) | 2–12 | async | clone | Open-source 18xx, live or async, free |
 | [Abstract Play](https://play.abstractplay.com) | 2 | async | original | needs an account · Async abstracts: Twixt, Fendo, Meridians, Urbino, King's Valley |
 | [Arcadia Games](https://arcadiagames.io) | 2+ | lobby | original | needs an account · 79 classics: Quoridor, Pentago, Gomoku, Hex, Mancala, chess |
-| [Asobi Lounge](https://asobi-lounge.com/) | varies | lobby | original | needs an account · 67 Japanese games: shogi, mahjong, go; English UI, 65 need no login |
+| [Asobi Lounge](https://asobi-lounge.com/) | 1–20 | lobby | original | needs an account · 67 Japanese games: shogi, mahjong, go; 65 need no login |
 | [Board Game Arena](https://boardgamearena.com/) | varies | phones | official | needs an account · ~1,470 licensed games; Premium unlocks some tables · paid tier |
 | [Board Game Universe](https://boardgameuniverse.com/) | 1–6 | phones | original | 40+ card and board classics, chat, no signup; 1–6 by game |
 | [Board Game Xtreme](https://boardgamextreme.online) | 2+ | lobby | clone | Brass: Birmingham, Eclipse, SETI, Dominant Species, Sagrada; async |
