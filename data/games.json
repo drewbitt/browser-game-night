@@ -673,7 +673,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "official",
-   "notes": "Carcassonne, Catan, Puerto Rico, Bohnanza, Tichu; English toggle",
+   "notes": "Carcassonne, Catan, Puerto Rico, Tichu, YINSH, DVONN; English toggle",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29",
@@ -2640,6 +2640,19 @@
    "cost": "free",
    "provenance": "original",
    "notes": "Property-trading original; rooms with friends",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Hanafuda Legends",
+   "url": "https://hanafudalegends.com",
+   "category": "board",
+   "players": "2",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Koi-Koi; private rooms, ranked seasons, 12 languages, no signup",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"

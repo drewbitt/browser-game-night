@@ -1,6 +1,6 @@
 # Browser game night
 
-201 games, 201 live, re-probed 2026-11-29.
+202 games, 202 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -162,6 +162,7 @@
 | [GHQ](https://www.playghq.com/) | 2 | lobby | clone | Kurt Vonnegut's lost 2-player game; rapid, rated, pass-and-play |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yahtzee, Categories, GeoGuess; room codes |
 | [Gomoku](https://gomoku.online) | 2 | phones | original | Link rooms or same device; 10–20 boards, no account |
+| [Hanafuda Legends](https://hanafudalegends.com) | 2 | phones | original | Koi-Koi; private rooms, ranked seasons, 12 languages, no signup |
 | [Jigoku Online (L5R LCG)](https://jigoku.online) | 2 | lobby | clone | needs an account · Legend of the Five Rings LCG; deck builder and lobby |
 | [Jinteki](https://www.jinteki.net/) | 2 | lobby | clone | needs an account · Android: Netrunner; expects you to know the game |
 | [KeyForge (The Crucible)](https://thecrucible.online) | 2 | lobby | clone | needs an account · Community server; archon and sealed decks |
@@ -211,7 +212,7 @@
 | [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Six euros only: Rurik, Manhattan Project: Energy Empire |
 | [BoardSpace](https://boardspace.net/) | varies | lobby | original | needs an account · Abstracts — Hex, Twixt, Amazons, GIPF — plus a few euros |
 | [Bodogemu](https://bodogemu.com) | 2+ | async | original | needs an account · Turn-based: Amazons, Breakthrough, Dou Shou Qi, Atari Go |
-| [BrettspielWelt](https://www.brettspielwelt.de/) | 2+ | lobby | official | needs an account · Carcassonne, Catan, Puerto Rico, Bohnanza, Tichu; English toggle |
+| [BrettspielWelt](https://www.brettspielwelt.de/) | 2+ | lobby | official | needs an account · Carcassonne, Catan, Puerto Rico, Tichu, YINSH, DVONN; English toggle |
 | [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official client; base set free, expansions by subscription · paid tier |
 | [FreeBoardGames.org](https://www.freeboardgames.org/) | varies | phones | original | Open source: Skat, Doppelkopf, Bridge plus Sushi Go and Skull clones |
 | [FunNode](https://www.funnode.com) | 2+ | lobby | original | Chess, backgammon, spades, Farkle, Liar's Dice; no install |
