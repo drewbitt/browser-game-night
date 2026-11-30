@@ -45,8 +45,9 @@ def main() -> None:
         print(f"warning: {len(unknown)} categor(ies) not rendered: {unknown}")
     out = ["# Browser game night", "",
            f"{len(games)} games, {ok} live, re-probed {checked}.", "",
-           "Two columns carry the judgement. **Players** is the seat range the site itself",
-           "enforces, not the box's: `2+` means it stops counting at two. **How** is where the",
+           "Two columns carry the judgement. **Players** is the seat range the game takes on",
+           "that site — stated by the site, or the publisher's count where the site follows the",
+           "box and states nothing. `2+` means it stops counting at two. **How** is where the",
            "game lives while you play:", "",
            "| How | what it means |", "|---|---|",
            "| phones | everyone on their own device, private room by code or link; no shared display needed |",

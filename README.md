@@ -2,8 +2,9 @@
 
 237 games, 237 live, re-probed 2026-11-29.
 
-Two columns carry the judgement. **Players** is the seat range the site itself
-enforces, not the box's: `2+` means it stops counting at two. **How** is where the
+Two columns carry the judgement. **Players** is the seat range the game takes on
+that site — stated by the site, or the publisher's count where the site follows the
+box and states nothing. `2+` means it stops counting at two. **How** is where the
 game lives while you play:
 
 | How | what it means |
@@ -34,9 +35,9 @@ game lives while you play:
 | [Boggle Wizard](https://bogglewizard.net/) | varies | phones | clone | Boggle 3x3 and 4x4; guest play, custom matches |
 | [Chameleon (Find the Fox)](https://find-the-fox.com/) | 3–12 | phones | clone | Everyone shares the secret word but the chameleon |
 | [Charades (generator)](https://charades.app/) | 2+ | 1 screen | original | Word generator, teams |
-| [Codenames (Horsepaste)](https://www.horsepaste.com/) | varies | phones | clone | Horsepaste word lists, no account |
-| [Codenames (official)](https://codenames.game/) | varies | phones | official | Czech Games Edition build; share room URL |
-| [Cross with Friends](https://www.crosswithfriends.com/) | varies | phones | original | Co-op crossword solving in real time |
+| [Codenames (Horsepaste)](https://www.horsepaste.com/) | 4–8 | phones | clone | Horsepaste word lists, no account; two teams, 4–8 |
+| [Codenames (official)](https://codenames.game/) | 2–8 | phones | official | Czech Games Edition build; share room URL; two teams, 4–8 |
+| [Cross with Friends](https://www.crosswithfriends.com/) | 2+ | phones | original | Co-op crossword solving in real time |
 | [Crosswords Arena](https://crosswordsarena.com/en) | 2 | phones | original | Head-to-head crossword duel, two players |
 | [eWord Challenge](https://www.ewordchallenge.net/) | varies | phones | clone | Boggle; guest play or invite friends to a private game |
 | [FateRound](https://fateround.com/games/wordle) | 2+ | phones | clone | Wordle race and other room-code word games |
@@ -46,18 +47,18 @@ game lives while you play:
 | [Just One](https://just1.herokuapp.com/) | 3+ | phones | clone | Co-op clue-giving; the classic clone |
 | [Letter Jam (official)](https://letterjam.game/) | 2–6 | phones | official | Co-op word building by CGE |
 | [LexiClash](https://lexiclash.live/) | 2+ | phones | original | 60-second Boggle races, six languages, room codes |
-| [Lexulous](https://lexulous.com/) | varies | async | clone | Scrabble-style, turn by turn or by email |
+| [Lexulous](https://lexulous.com/) | 2–4 | async | clone | Scrabble-style, turn by turn or by email |
 | [Nanagrams](https://nanagrams.io/) | 2–8 | phones | clone | Bananagrams; up to 8 with voice chat, no sign-up |
 | [One Word](https://oneword.games/) | 3–7 | phones | clone | Just One, cleaner UI |
-| [Planet Crossword](https://hovercats.gg/) | varies | phones | original | Collaborative crossword; free to play |
-| [PlayScrabble](https://playscrabble.com/) | varies | phones | clone | Scrabble vs friends, strangers or the computer |
+| [Planet Crossword](https://hovercats.gg/) | 2+ | phones | original | Collaborative crossword; free to play |
+| [PlayScrabble](https://playscrabble.com/) | 2–4 | phones | clone | Scrabble vs friends, strangers or the computer |
 | [Scattergories Online](https://scattergoriesonline.net/) | 2+ | phones | clone | Share link; 2+, best at 3–8; signup for extra categories |
 | [Serpentine](https://serpentinegame.com/) | 2+ | lobby | clone | Real-time Boggle racing |
 | [SpellHuntr](https://spellhuntr.com) | 2+ | lobby | original | needs an account · Competitive word battler; rooms and matchmaking |
 | [StopotS](https://stopots.com/en/) | 2–14 | phones | clone | Stop / Scattergories category race, rounds at a time; cap defaults to 14 |
 | [Taboo (word generator)](https://playtaboo.com/) | 2+ | 1 screen | clone | No rooms; screen-share the word |
 | [Taboo Party](https://tabooparty.online/) | 4+ | phones | clone | Taboo, room code, guest play |
-| [The Wiki Game](https://www.thewikigame.com/) | varies | phones | original | Wikipedia link race, room codes |
+| [The Wiki Game](https://www.thewikigame.com/) | 2+ | phones | original | Wikipedia link race, room codes |
 | [Woogles](https://woogles.io/) | 2 | lobby | original | Competitive Scrabble rulesets, free and open source |
 | [WordBan](https://wordban.io) | 2+ | phones | clone | Taboo with public quick play; English, Portuguese, Spanish |
 
@@ -67,10 +68,10 @@ game lives while you play:
 |---|---|---|---|---|
 | [Broken Picturephone](https://www.brokenpicturephone.com/) | varies | phones | original | Draw-and-caption books; name plus room code, no account |
 | [DoodleGuesser](https://doodleguesser.com/) | 2–8 | phones | original | 80-second turns, invite link |
-| [Drawasaurus](https://www.drawasaurus.org) | varies | phones | original | Custom words, extra settings |
-| [Drawception](https://drawception.com/) | varies | async | original | Picture telephone with strangers, ten-minute rounds |
+| [Drawasaurus](https://www.drawasaurus.org) | 4–16 | phones | original | Custom words, extra settings; host slides 4 to 16 seats |
+| [Drawception](https://drawception.com/) | 12 | async | original | Picture telephone with strangers, ten-minute rounds; 12 panels |
 | [Drawgame.io](https://drawgame.io/) | 2–8 | phones | original | Draw and guess, no ads |
-| [Drawphone](https://drawphone.tannerkrewson.com/) | varies | phones | original | Code join, adjustable timer, no colour |
+| [Drawphone](https://drawphone.tannerkrewson.com/) | 3+ | phones | original | Code join, adjustable timer, no colour |
 | [Gartic Phone](https://garticphone.com/) | varies | phones | original | Telephone drawing; the family default |
 | [Imposketch](https://imposketch.io/) | 3–8 | phones | original | Impostor drawing, ~4 min rounds, QR join |
 | [LetsDrawIt](https://letsdraw.it/) | varies | phones | original | Guess n Draw, drawing contest and copy-the-picture, rooms |
@@ -83,11 +84,11 @@ game lives while you play:
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [Avalon.fun](https://avalon.fun/) | 5–10 | phones | clone | Avalon, lighter UI |
-| [Clocktower Online](https://clocktower.online/) | varies | phones | clone | Blood on the Clocktower town square and grimoire for the storyteller |
+| [Clocktower Online](https://clocktower.online/) | 5–20 | phones | clone | Blood on the Clocktower town square and grimoire for the storyteller |
 | [Coup Online](https://www.chickenkoup.com/) | 2–6 | phones | clone | Coup, share code |
 | [Decrypto (screen-share)](https://whoawhoa.github.io/decrypto/) | 3–8 | 1 screen | clone | Codes only; screen-share and note-take |
 | [Decryptr](https://www.decryptr.io/) | varies | phones | clone | Decrypto by invite link; type a nickname, no account |
-| [Kaboom](https://www.playkaboom.com/) | varies | phones | clone | Two Rooms and a Boom; roles dealt to each phone |
+| [Kaboom](https://www.playkaboom.com/) | 6–30 | phones | clone | Two Rooms and a Boom; roles dealt to each phone, in person |
 | [mafia.gg](https://mafia.gg/) | 4+ | lobby | original | Text-based Mafia |
 | [netgames.io](https://netgames.io/games/) | varies | phones | clone | 7 games: Werewolf 3–21, Avalon 5–10, Secret Sith 5–10, Spyfall, Codewords, Enigma, Love Letter 2–4 |
 | [One Night (browser)](https://onuw-online.com/) | 3–12 | phones | clone | Free browser ONUW; Bezier's iOS app is also free |
@@ -132,7 +133,7 @@ game lives while you play:
 | [Juergen Koller games](https://games.juergenkoller.software/) | 2+ | phones | original | 29 games, six-digit code, 12 languages, no account |
 | [LanPlay](https://lanplays.com/) | 1–8 | screen + phones | original | 14 mini-games, TV plus phones as controllers; room code |
 | [Longwave](https://longwave.web.app/) | 2+ | phones | clone | Wavelength, share link |
-| [Massive Decks](https://md.rereadgames.com/) | varies | phones | clone | Cards Against Humanity with your own imported decks |
+| [Massive Decks](https://md.rereadgames.com/) | 3+ | phones | clone | Cards Against Humanity with your own imported decks |
 | [Mintiendo](https://mintiendo.vercel.app) | 3–8 | phones | original | Lying game: one truth, everyone else bluffs; one phone each |
 | [Most Likely To](https://mostlikelyto.app) | 2+ | 1 screen | original | Swipe prompts on one device; same content as the app |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
@@ -143,7 +144,7 @@ game lives while you play:
 | [Party Game Hub](https://partygamehub.app) | 2+ | phones | original | Party games for teams; English and German |
 | [PlayNinja](https://playninja.co/games) | 2–30 | phones | original | 23 party games plus an async quiz; 2–30 seats by game, no account |
 | [PLAYROOM](https://playroom-game.com/en) | 1–8 | phones | original | Japanese arcade puzzle races; 9 games in English |
-| [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) | varies | phones | clone | Cards Against Humanity clone; the long-running one |
+| [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) | 3+ | phones | clone | Cards Against Humanity clone; the long-running one |
 | [PsyCat Games](https://www.psycatgames.com/) | 2+ | 1 screen | original | Prompt generators: Never Have I Ever, Would You Rather |
 | [Quack Stanley](https://quackstanley.net/) | 3+ | phones | original | Snake Oil-style pitch game; phones in the room, 3+ players |
 | [Quiz & Bluff](https://quizandbluff.com/en/) | 3–10 | phones | clone | Balderdash by another name; starts at 3 seats, bots fill |
@@ -155,7 +156,7 @@ game lives while you play:
 | [Table Party](https://tableparty.io/) | 1–30 | phones | clone | 51 games incl. Art Fraud, Spectrum, Clover; 2–12 seats, Channel Surf 30 |
 | [Twentyroll](https://twentyroll.com/) | 2–12 | phones | original | 6 games incl. Imposter, Trivia Night; $3.99 night pass · paid tier |
 | [Wavelength Game](https://wavelengthgame.app/) | 2+ | phones | clone | Wavelength, no sign-up; teams, or co-op with two |
-| [Wits & Wagers](https://witswagers.live/) | varies | phones | clone | Betting trivia: closest guess wins, no need to be right |
+| [Wits & Wagers](https://witswagers.live/) | 3–7 | phones | clone | Betting trivia: closest guess wins, no need to be right |
 
 ## Cards and boards
 
@@ -229,7 +230,7 @@ game lives while you play:
 | [PlayingCards.io](https://playingcards.io/) | 1–20 | phones | original | Virtual card table for any deck; room codes, no account · paid tier |
 | [PlayStrategy](https://playstrategy.org/) | 2 | lobby | original | Chess, draughts, Go, backgammon and variants; free, open source |
 | [Quoridor](https://quoridor.online) | 2 | lobby | clone | Matchmaking or private room; username only, no signup |
-| [Qwixx Online](https://qwixx.online/) | varies | 1 screen | clone | Roll-and-write sheets on one device; unaffiliated build |
+| [Qwixx Online](https://qwixx.online/) | 2–5 | 1 screen | clone | Roll-and-write sheets on one device; unaffiliated build |
 | [Rally the Troops](https://rally-the-troops.com/) | 2 | async | clone | needs an account · Wargames, invite or lobby, no ads |
 | [Richup](https://richup.io/) | 2–8 | phones | clone | Monopoly with trading, no account |
 | [Set with Friends](https://setwithfriends.com/) | 2+ | phones | clone | Real-time Set; join any open room, no account |
