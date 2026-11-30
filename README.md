@@ -2,7 +2,7 @@
 
 [![link probe](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml/badge.svg)](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml) [![CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)
 
-237 games that run in a browser tab, for a night with other people in the room or on the call. All answered the last probe on 2026-11-29. Anything that died is recorded with a replacement rather than dropped.
+237 games that run in a browser tab, for a night with other people in the room or on the call. All answered the last probe on 2026-11-30. Anything that died is recorded with a replacement rather than dropped.
 
 ## Word
 
@@ -170,9 +170,9 @@
 | [Colonist](https://colonist.io/) | 4–8 | phones | clone | Catan with public matchmaking and friend rooms; 4–8 seats, no signup |
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | clone | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
-| [Dicey Deal](https://kiraya.io) | 2+ | phones | original | Property-trading original; rooms with friends |
+| [Dicey Deal](https://kiraya.io) | 2+ | phones | original | **moved** · redirects to diceydeal.com · Property-trading original; rooms with friends |
 | [Dots and Boxes](https://dotsandboxes.online) | 2 | phones | original | Create a room or play a live visitor; no account |
-| [Dots and Boxes (rooms)](https://dots-and-boxes-game-three.vercel.app) | 2 | phones | original | Rooms with real-time chat; board size options |
+| [Dots and Boxes (rooms)](https://dots-and-boxes-game-three.vercel.app) | 2 | phones | original | **moved** · redirects to dotboxes.com · Rooms with real-time chat; board size options |
 | [DragnCards](https://dragncards.com/) | varies | phones | original | Free platform for co-op card games: Marvel Champions, LotR LCG, WotR card game |
 | [Fate of the Fellowship (fan)](https://scottenoc.github.io/Fate-of-the-fellowship/) | 1–7 | 1 screen | clone | Unofficial; campaign modifiers, Firebase room codes |
 | [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | 1 screen | clone | One device, 2–8, first to 200 |
@@ -234,7 +234,7 @@
 | [The Iron Throne (AGoT LCG)](https://theironthrone.net) | 2 | lobby | clone | needs an account · A Game of Thrones LCG; every house, lobby play |
 | [Trickster Cards](https://www.trickstercards.com/) | 2–8 | phones | original | Euchre/Hearts/Spades/500 + video chat |
 | [Uno Freak](https://play.unofreak.com/) | 2–10 | phones | clone | UNO clone |
-| [War of the Ring (online)](https://warofthering.online) | 2 | lobby | clone | needs an account · WotR 2nd ed plus Lords of Middle-earth; bots, real-time or async |
+| [War of the Ring (online)](https://warofthering.online) | 2 | lobby | clone | **moved** · redirects to behindmedia.com · needs an account · WotR 2nd ed plus Lords of Middle-earth; bots, real-time or async |
 
 ## Platforms
 
