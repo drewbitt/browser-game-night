@@ -1,6 +1,6 @@
 # Browser game night
 
-202 games, 202 live, re-probed 2026-11-29.
+206 games, 206 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -159,6 +159,7 @@
 | [Flying Kings Draughts](https://flyingking.vercel.app/) | 2 | phones | original | 8×8, 12×12 and 16×16 draughts with flying kings |
 | [Foony](https://foony.com/games/hearts) | 3–6 | phones | original | Hearts and other classic cards, no signup |
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | phones | clone | Splendor, bots or friends, no sign-up |
+| [GEMP (Star Wars CCG)](https://gemp.starwarsccg.org/gemp-swccg/) | 2 | lobby | clone | needs an account · Star Wars CCG, the dead-licence card game, in the browser |
 | [GHQ](https://www.playghq.com/) | 2 | lobby | clone | Kurt Vonnegut's lost 2-player game; rapid, rated, pass-and-play |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yahtzee, Categories, GeoGuess; room codes |
 | [Gomoku](https://gomoku.online) | 2 | phones | original | Link rooms or same device; 10–20 boards, no account |
@@ -175,6 +176,7 @@
 | [Monopoly Online](https://monopoly-game.io/en) | 2–5 | lobby | clone | Guest play, no registration; real-time rooms |
 | [Online Board Gamers](https://www.onlineboardgamers.com/) | varies | async | clone | needs an account · Splotter catalogue: Food Chain Magnate, Indonesia, Antiquity |
 | [opolyx](https://www.opolyx.com/) | varies | lobby | clone | Monopoly-style with nine modes, friends or bots |
+| [Oust.gg](https://oust.gg) | 2+ | lobby | clone | needs an account · Vampire: The Eternal Struggle, browser client with lobbies |
 | [PaperGames.io](https://papergames.io/en/) | 2+ | phones | original | Chess, checkers, battleship, connect 4, backgammon, reversi |
 | [Pentago](https://pentago.online) | 2 | lobby | clone | needs an account · Invite lobbies and ranked play; Turkish and English UI |
 | [Play Lounge](https://playlounge.live/) | 2+ | phones | original | Two-player board games, room code |
@@ -204,13 +206,14 @@
 | Site | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [18xx.games](https://18xx.games) | 2–12 | async | clone | Open-source 18xx, live or async, free |
+| [Arcadia Games](https://arcadiagames.io) | 2+ | lobby | original | needs an account · 79 classics: Quoridor, Pentago, Gomoku, Hex, Mancala, chess |
 | [Asobi Lounge](https://asobi-lounge.com/) | varies | lobby | original | needs an account · 67 Japanese games: shogi, mahjong, go; English UI, 65 need no login |
 | [Board Game Arena](https://boardgamearena.com/) | varies | phones | official | needs an account · ~1,470 licensed games; Premium unlocks some tables · paid tier |
 | [Board Game Universe](https://boardgameuniverse.com/) | varies | phones | original | 40+ card and board classics, chat, no signup |
 | [BoardGame Battles](https://boardgamebattles.app) | 2+ | lobby | original | Portuguese classics: truco, buraco, domino, xadrez, ludo; English version |
 | [BoardGameJoin](https://boardgamejoin.com/) | 1–100 | phones | original | 147 games — 97 board, 30 card — 6-char code, no account |
 | [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Six euros only: Rurik, Manhattan Project: Energy Empire |
-| [BoardSpace](https://boardspace.net/) | varies | lobby | original | needs an account · Abstracts — Hex, Twixt, Amazons, GIPF — plus a few euros |
+| [BoardSpace](https://boardspace.net/) | varies | lobby | original | needs an account · Abstracts: Hex, Twixt, YINSH, DVONN, Tzaar, Gobblet; account |
 | [Bodogemu](https://bodogemu.com) | 2+ | async | original | needs an account · Turn-based: Amazons, Breakthrough, Dou Shou Qi, Atari Go |
 | [BrettspielWelt](https://www.brettspielwelt.de/) | 2+ | lobby | official | needs an account · Carcassonne, Catan, Puerto Rico, Tichu, YINSH, DVONN; English toggle |
 | [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official client; base set free, expansions by subscription · paid tier |
@@ -231,6 +234,7 @@
 | [Screentop](https://screentop.gg/) | varies | lobby | original | needs an account · Browser tabletop: Ahoy, Beacon Patrol, Codex, City of Winter |
 | [Tabletopia](https://tabletopia.com/) | 2+ | phones | official | needs an account · 2,500 titles, sandbox physics; free tier limits tables |
 | [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | clone | needs an account · Async Terra Mystica with seasonal tournaments; account |
+| [Untap.in](https://untap.in) | 2 | lobby | original | needs an account · Play-test any TCG in the browser; manual rules, free |
 | [VirtualTabletop.io](https://virtualtabletop.io/) | varies | phones | original | Virtual table, no rules engine; rooms by name, no account |
 | [Yucata](https://www.yucata.de/en) | varies | async | official | needs an account · 200+ board and card games; free, ad-free, turn-based since the 90s |
 
