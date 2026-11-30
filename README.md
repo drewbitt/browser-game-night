@@ -1,6 +1,6 @@
 # Browser game night
 
-233 games, 233 live, re-probed 2026-11-29.
+237 games, 237 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -175,6 +175,7 @@
 | [GHQ](https://www.playghq.com/) | 2 | lobby | clone | Kurt Vonnegut's lost 2-player game; rapid, rated, pass-and-play |
 | [Gidd.io](https://gidd.io) | 2–8 | phones | clone | UNO, Yahtzee, Categories, GeoGuess; room codes |
 | [Gomoku](https://gomoku.online) | 2 | phones | original | Link rooms or same device; 10–20 boards, no account |
+| [GOTA](https://gota.gg) | 2–8 | lobby | original | Game of the Amazons; 6×6 to 16×16 boards, local play, lobbies |
 | [Hanafuda Legends](https://hanafudalegends.com) | 2 | phones | original | Koi-Koi; private rooms, ranked seasons, 12 languages, no signup |
 | [Hearthsea](https://hearthsea.com) | 2–6 | phones | clone | Catan-style, people and AI; username invites or a QR code |
 | [Isle of Sevens](https://isleofsevens.com) | 3–4 | phones | clone | needs an account · 3D Catan with a daily puzzle, leaderboards, bots and a tutorial |
@@ -193,11 +194,13 @@
 | [Mahjong4Friends](https://mahjong4friends.com/) | 4 | phones | original | American (NMJL) or Chinese mahjong; rooms or bots |
 | [Monopoly Online](https://monopoly-game.io/en) | 2–5 | lobby | clone | Guest play, no registration; real-time rooms |
 | [Online Board Gamers](https://www.onlineboardgamers.com/) | varies | async | clone | needs an account · Splotter catalogue: Food Chain Magnate, Indonesia, Antiquity |
+| [openEtG](https://etg.dek.im) | 2 | lobby | clone | needs an account · Elements-style CCG; accounts, chat and PvP |
 | [opolyx](https://www.opolyx.com/) | varies | lobby | clone | Monopoly-style with nine modes, friends or bots |
 | [Oust.gg](https://oust.gg) | 2+ | lobby | clone | needs an account · Vampire: The Eternal Struggle, browser client with lobbies |
 | [PaperGames.io](https://papergames.io/en/) | 2+ | phones | original | Chess, checkers, battleship, connect 4, backgammon, reversi |
 | [Pentago](https://pentago.online) | 2 | lobby | clone | needs an account · Invite lobbies and ranked play; Turkish and English UI |
 | [Pioneers of New World](https://pioneers.game) | 3–4 | phones | clone | Settlers alternative; Seafarers Fog Island expansion |
+| [Pizza-BG](https://pizzaboardgame.com) | 2 | phones | original | needs an account · Cozy abstract; join rooms, players chat, bots |
 | [Play Lounge](https://playlounge.live/) | 2+ | phones | original | Two-player board games, room code |
 | [Playboard.gg](https://playboard.gg/en) | 2–4 | phones | original | Room code board games, guest play allowed |
 | [PlayDrift Dominoes](https://dominoes.playdrift.com/) | varies | lobby | original | Dominoes with strangers: draw, block, all-fives |
@@ -233,6 +236,7 @@
 | [Board Game Arena](https://boardgamearena.com/) | varies | phones | official | needs an account · ~1,470 licensed games; Premium unlocks some tables · paid tier |
 | [Board Game Universe](https://boardgameuniverse.com/) | varies | phones | original | 40+ card and board classics, chat, no signup |
 | [Board Game Xtreme](https://boardgamextreme.online) | 2+ | lobby | clone | Brass: Birmingham, Eclipse, SETI, Dominant Species, Sagrada; async |
+| [BoardBattle](https://boardbattle.io) | 2+ | lobby | original | 42 games: chess, Go, gin rummy, trivia, word races; tournaments |
 | [BoardGame Battles](https://boardgamebattles.app) | 2+ | lobby | original | Portuguese classics: truco, buraco, domino, xadrez, ludo; English version |
 | [BoardGameJoin](https://boardgamejoin.com/) | 1–100 | phones | original | 147 games — 97 board, 30 card — 6-char code, no account |
 | [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Six euros only: Rurik, Manhattan Project: Energy Empire |

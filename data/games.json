@@ -3070,6 +3070,60 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "openEtG",
+   "url": "https://etg.dek.im",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "clone",
+   "login": true,
+   "notes": "Elements-style CCG; accounts, chat and PvP",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "GOTA",
+   "url": "https://gota.gg",
+   "category": "board",
+   "players": "2–8",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Game of the Amazons; 6×6 to 16×16 boards, local play, lobbies",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Pizza-BG",
+   "url": "https://pizzaboardgame.com",
+   "category": "board",
+   "players": "2",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "login": true,
+   "notes": "Cozy abstract; join rooms, players chat, bots",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "BoardBattle",
+   "url": "https://boardbattle.io",
+   "category": "platform",
+   "players": "2+",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "42 games: chess, Go, gin rummy, trivia, word races; tournaments",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
