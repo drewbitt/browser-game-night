@@ -1,6 +1,6 @@
 # Browser game night
 
-216 games, 216 live, re-probed 2026-11-29.
+217 games, 217 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -157,6 +157,7 @@
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
 | [Dicey Deal](https://kiraya.io) | 2+ | phones | original | Property-trading original; rooms with friends |
 | [Dots and Boxes](https://dotsandboxes.online) | 2 | phones | original | Create a room or play a live visitor; no account |
+| [Dots and Boxes (rooms)](https://dots-and-boxes-game-three.vercel.app) | 2 | phones | original | Rooms with real-time chat; board size options |
 | [DragnCards](https://dragncards.com/) | varies | phones | original | Free platform for co-op card games: Marvel Champions, LotR LCG, WotR card game |
 | [Fate of the Fellowship (fan)](https://scottenoc.github.io/Fate-of-the-fellowship/) | 1–7 | 1 screen | clone | Unofficial; campaign modifiers, Firebase room codes |
 | [Flying Kings Draughts](https://flyingking.vercel.app/) | 2 | phones | original | 8×8, 12×12 and 16×16 draughts with flying kings |

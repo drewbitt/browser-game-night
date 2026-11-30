@@ -2844,6 +2844,19 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Dots and Boxes (rooms)",
+   "url": "https://dots-and-boxes-game-three.vercel.app",
+   "category": "board",
+   "players": "2",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Rooms with real-time chat; board size options",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
