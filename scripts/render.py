@@ -14,8 +14,10 @@ CATS = [
     ("board", "Cards and boards"),
     ("platform", "Platforms"),
 ]
-# how you play: own phone per player, one shared screen, public matchmaking, turn-based
-MODE = {"room": "phones", "one-screen": "1 screen", "lobby": "lobby", "async": "async"}
+# how you play: own phone per player, shared display plus phones, one shared device,
+# public matchmaking, turn-based
+MODE = {"room": "phones", "screen": "screen + phones", "one-screen": "1 screen",
+        "lobby": "lobby", "async": "async"}
 PROV = {"official": "official", "clone": "clone", "original": "original"}
 
 
@@ -42,7 +44,24 @@ def main() -> None:
     if unknown:
         print(f"warning: {len(unknown)} categor(ies) not rendered: {unknown}")
     out = ["# Browser game night", "",
-           f"{len(games)} games, {ok} live, re-probed {checked}.", ""]
+           f"{len(games)} games, {ok} live, re-probed {checked}.", "",
+           "Two columns carry the judgement. **Players** is the seat range the site itself",
+           "enforces, not the box's: `2+` means it stops counting at two. **How** is where the",
+           "game lives while you play:", "",
+           "| How | what it means |", "|---|---|",
+           "| phones | everyone on their own device, private room by code or link; no shared display needed |",
+           "| screen + phones | one shared display (TV, laptop, projector) shows the game, phones are controllers, buzzers or private hands |",
+           "| 1 screen | one device, passed around or propped up on the table |",
+           "| lobby | public matchmaking: you get paired with strangers |",
+           "| async | turn-based; moves land over days, not minutes |", "",
+           "**Categories** say what kind of thinking the night is:", "",
+           "| Category | what belongs here |", "|---|---|",
+           "| Word | the answer is a word — spelling, word-finding, clue-giving |",
+           "| Drawing | someone draws, someone guesses |",
+           "| Deduction | hidden roles and lies: someone at the table is not what they claim |",
+           "| Party | prompts, trivia, bluffing cards, minigame suites — social, thin rules |",
+           "| Cards and boards | a real game with a ruleset and a score |",
+           "| Platforms | a catalog of separate games, not one game |", ""]
     for key, title in CATS:
         rows = [g for g in games if g["category"] == key]
         if not rows:

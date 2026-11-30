@@ -104,16 +104,30 @@ except Exception as e:
 check_("renderer survives 60 hostile rows", ok)
 
 if out:
-    rows = [l for l in out.splitlines() if l.startswith("| ") and not l.startswith("|---")]
+    # The game tables are the ones with the five-column header; the legend tables
+    # higher up are two columns on purpose, so scope the checks to the game tables.
+    rows, in_game_table, body_rows = [], False, 0
+    for line in out.splitlines():
+        if line.startswith("## Apps"):
+            in_game_table = False
+            body_rows = len(rows)
+        if line.startswith("| Game |") or line.startswith("| Site |"):
+            in_game_table = True
+            continue
+        if line.startswith("|---"):
+            continue
+        if not line.startswith("| "):
+            in_game_table = False
+            continue
+        if in_game_table:
+            rows.append(line)
+    body_rows = body_rows or len(rows)
     widths = {l.count("|") - l.count(r"\|") for l in rows}
     check_("every table row keeps 5 cells", widths == {6}, widths)
     check_("no cell contains a raw newline", all("\n" not in l for l in rows))
     import re as _re
     check_("no injected link escaped its cell", not _re.search(r"(?<!\\)\]\(http://evil\.example\)", out))
-    body = out.split("## Apps")[0]
-    drawn = len([l for l in body.splitlines()
-                 if l.startswith("| ") and not l.startswith("|---")
-                 and not l.startswith("| Game") and not l.startswith("| Site")])
+    drawn = body_rows
     header = int(out.splitlines()[2].split()[0])
     check_("header total equals drawn rows", header == drawn, f"{header} vs {drawn}")
 
