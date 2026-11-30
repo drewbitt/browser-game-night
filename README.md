@@ -1,6 +1,6 @@
 # Browser game night
 
-220 games, 220 live, re-probed 2026-11-29.
+221 games, 221 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -144,6 +144,7 @@
 | [Assedio](https://assedio.online) | 2 | phones | original | Italian; castle card duel, guest play, beta |
 | [Azul Tiles](https://www.azultiles.com/) | 2–4 | lobby | clone | Azul; create a game or join the open-games list |
 | [Backgammon Galaxy](https://backgammongalaxy.com/) | 2 | lobby | original | Backgammon; live lobby and tournaments |
+| [Backstabbr](https://backstabbr.com) | 2–7 | async | clone | needs an account · Diplomacy; live or async, no dice, pure negotiation |
 | [Badlands Online (Radlands)](https://badlands.gugs.dev/) | 2 | lobby | clone | Unlicensed Radlands; quickplay lobbies, custom game, passive AI |
 | [Big Bean Battle](https://bigbeanbattle.com/) | 1–8 | phones | original | Push beans for garden plots, up to 8; join or host |
 | [Blazing 8s](https://blaze-arena8.pages.dev/) | 2–6 | phones | clone | Crazy Eights with avatars and a room code; no login |

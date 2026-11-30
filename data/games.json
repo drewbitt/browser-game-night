@@ -2897,6 +2897,20 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Backstabbr",
+   "url": "https://backstabbr.com",
+   "category": "board",
+   "players": "2–7",
+   "mode": "async",
+   "cost": "free",
+   "provenance": "clone",
+   "login": true,
+   "notes": "Diplomacy; live or async, no dice, pure negotiation",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
