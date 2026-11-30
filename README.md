@@ -1,6 +1,6 @@
 # Browser game night
 
-218 games, 218 live, re-probed 2026-11-29.
+220 games, 220 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -178,6 +178,7 @@
 | [Liar's Dice Project](https://liarsdiceproject.com/) | varies | phones | original | Guest seat, create or join a room |
 | [Lichess](https://lichess.org/) | 2 | lobby | original | Chess; ad-free and open source, no paywalls |
 | [lidraughts](https://lidraughts.org/) | 2 | lobby | original | Draughts and checkers variants; free, open source |
+| [ligungi](https://ligungi.org) | 2 | lobby | original | Gungi; create a game, play a friend, puzzles, leaderboard |
 | [Lost Atlas Live](https://lostatlas.live) | 2+ | phones | clone | Railways of the Lost Atlas; live or a turn a day, hot-seat too |
 | [Mahjong4Friends](https://mahjong4friends.com/) | 4 | phones | original | American (NMJL) or Chinese mahjong; rooms or bots |
 | [Monopoly Online](https://monopoly-game.io/en) | 2–5 | lobby | clone | Guest play, no registration; real-time rooms |
@@ -218,6 +219,7 @@
 | [Asobi Lounge](https://asobi-lounge.com/) | varies | lobby | original | needs an account · 67 Japanese games: shogi, mahjong, go; English UI, 65 need no login |
 | [Board Game Arena](https://boardgamearena.com/) | varies | phones | official | needs an account · ~1,470 licensed games; Premium unlocks some tables · paid tier |
 | [Board Game Universe](https://boardgameuniverse.com/) | varies | phones | original | 40+ card and board classics, chat, no signup |
+| [Board Game Xtreme](https://boardgamextreme.online) | 2+ | lobby | clone | Brass: Birmingham, Eclipse, SETI, Dominant Species, Sagrada; async |
 | [BoardGame Battles](https://boardgamebattles.app) | 2+ | lobby | original | Portuguese classics: truco, buraco, domino, xadrez, ludo; English version |
 | [BoardGameJoin](https://boardgamejoin.com/) | 1–100 | phones | original | 147 games — 97 board, 30 card — 6-char code, no account |
 | [BoardGamePlay](https://boardgameplay.com/) | varies | phones | original | Six euros only: Rurik, Manhattan Project: Energy Empire |

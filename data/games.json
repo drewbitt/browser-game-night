@@ -2871,6 +2871,32 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Board Game Xtreme",
+   "url": "https://boardgamextreme.online",
+   "category": "platform",
+   "players": "2+",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Brass: Birmingham, Eclipse, SETI, Dominant Species, Sagrada; async",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "ligungi",
+   "url": "https://ligungi.org",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Gungi; create a game, play a friend, puzzles, leaderboard",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
