@@ -2964,6 +2964,45 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Join Me Games",
+   "url": "https://joinme.games",
+   "category": "party",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Host or join from a phone; several party games",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Party Game Hub",
+   "url": "https://partygamehub.app",
+   "category": "party",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Party games for teams; English and German",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "OnePhone Party",
+   "url": "https://onephone.party",
+   "category": "party",
+   "players": "2+",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Pass-one-phone games; several modes, no install",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
