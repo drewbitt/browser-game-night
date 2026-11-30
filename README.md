@@ -1,6 +1,6 @@
 # Browser game night
 
-229 games, 229 live, re-probed 2026-11-29.
+233 games, 233 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -37,6 +37,7 @@
 | [Taboo Party](https://tabooparty.online/) | 4+ | phones | clone | Taboo, room code, guest play |
 | [The Wiki Game](https://www.thewikigame.com/) | varies | phones | original | Wikipedia link race, room codes |
 | [Woogles](https://woogles.io/) | 2 | lobby | original | Competitive Scrabble rulesets, free and open source |
+| [WordBan](https://wordban.io) | 2+ | phones | clone | Taboo with public quick play; English, Portuguese, Spanish |
 
 ## Drawing
 
@@ -99,6 +100,7 @@
 | [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | 1 screen | clone | One device, 2–8, first to 200 |
 | [Flip 7 (room codes)](https://gamesnight.me/games/flip7) | 2–7 | phones | clone | Link or 5-letter code, bots fill empty seats, no account |
 | [Flip 7 (rooms and bots)](https://flip7cards.com/) | 1–8 | phones | clone | Rooms for 8 with AI seats, 6-character code, no account |
+| [Flub](https://flub.party) | 2–8 | phones | original | Race to name a topic on a shared suit; portrait phone game |
 | [FunClubGroup](https://funclubgroup.com/) | varies | phones | original | Trivia, bingo, spin wheel, no signup |
 | [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games: Uno, Yahtzee, Battleship, Spades, chess; over Vercel quota |
 | [Game Night Central](https://gamenightcentral.net/) | varies | phones | original | 50+ party games, 4-letter code, no signup |
@@ -175,11 +177,13 @@
 | [Gomoku](https://gomoku.online) | 2 | phones | original | Link rooms or same device; 10–20 boards, no account |
 | [Hanafuda Legends](https://hanafudalegends.com) | 2 | phones | original | Koi-Koi; private rooms, ranked seasons, 12 languages, no signup |
 | [Hearthsea](https://hearthsea.com) | 2–6 | phones | clone | Catan-style, people and AI; username invites or a QR code |
+| [Isle of Sevens](https://isleofsevens.com) | 3–4 | phones | clone | needs an account · 3D Catan with a daily puzzle, leaderboards, bots and a tutorial |
 | [Isletop](https://isletop.com) | 2+ | phones | clone | needs an account · Catanesque rooms up to 12; create, join or spectate |
 | [Jigoku Online (L5R LCG)](https://jigoku.online) | 2 | lobby | clone | needs an account · Legend of the Five Rings LCG; deck builder and lobby |
 | [Jinteki](https://www.jinteki.net/) | 2 | lobby | clone | needs an account · Android: Netrunner; expects you to know the game |
 | [KeyForge (The Crucible)](https://thecrucible.online) | 2 | lobby | clone | needs an account · Community server; archon and sealed decks |
 | [Labyrinth](https://labyrinth-boardgame.pages.dev/) | 2–4 | phones | clone | Peer-to-peer; the host's browser runs the game |
+| [Landgrab](https://landgrab.top) | 2–6 | phones | clone | Monopoly-style: room codes, open tables and a board builder |
 | [Laser Chess](https://gamesnight.me/games/laser-chess) | 2 | phones | clone | Khet-style laser duel; casual or ranked, share a link |
 | [Liar's Dice Project](https://liarsdiceproject.com/) | varies | phones | original | Guest seat, create or join a room |
 | [Lichess](https://lichess.org/) | 2 | lobby | original | Chess; ad-free and open source, no paywalls |

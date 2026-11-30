@@ -3017,6 +3017,59 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Isle of Sevens",
+   "url": "https://isleofsevens.com",
+   "category": "board",
+   "players": "3–4",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "login": true,
+   "notes": "3D Catan with a daily puzzle, leaderboards, bots and a tutorial",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Landgrab",
+   "url": "https://landgrab.top",
+   "category": "board",
+   "players": "2–6",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Monopoly-style: room codes, open tables and a board builder",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Flub",
+   "url": "https://flub.party",
+   "category": "party",
+   "players": "2–8",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Race to name a topic on a shared suit; portrait phone game",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "WordBan",
+   "url": "https://wordban.io",
+   "category": "word",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Taboo with public quick play; English, Portuguese, Spanish",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
