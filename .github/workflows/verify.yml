@@ -5,7 +5,8 @@ on:
     - cron: "17 4 * * 1"   # Mondays, 04:17 UTC
   workflow_dispatch:
   push:
-    paths: ["data/games.json", "scripts/**"]
+    paths: ["data/games.json", "scripts/**", "tests/**", ".github/workflows/**"]
+  pull_request:
 
 permissions:
   contents: write
@@ -15,9 +16,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  probe:
+  check:
     runs-on: ubuntu-latest
-    if: github.actor != 'github-actions[bot]'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,11 +25,28 @@ jobs:
           python-version: "3.12"
       - name: Lint the data
         run: python3 scripts/check.py
-      - name: Test the classifier and renderer
+      - name: Test the classifier, renderer and parser
         run: |
           python3 tests/test_probe.py
           python3 tests/test_render.py
           python3 tests/test_fuzz.py
+      - name: README matches the data
+        run: |
+          python3 scripts/render.py
+          if ! git diff --exit-code README.md; then
+            echo "::error::README.md is generated. Run 'python3 scripts/render.py' and commit the result."
+            exit 1
+          fi
+
+  probe:
+    needs: check
+    if: github.event_name != 'pull_request' && github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Probe every link
         run: python3 scripts/verify.py --dead
       - name: Regenerate README
