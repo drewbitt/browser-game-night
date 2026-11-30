@@ -2805,6 +2805,45 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Tabletop Games (pass & play)",
+   "url": "https://tabletop-games.vercel.app",
+   "category": "board",
+   "players": "2",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "40 two-player pass-and-play boards on one device",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "DUPE",
+   "url": "https://play-dupe.vercel.app",
+   "category": "party",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Online multiplayer bluffing; guest rooms",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Mintiendo",
+   "url": "https://mintiendo.vercel.app",
+   "category": "party",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Lying game: one truth, everyone else bluffs",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [

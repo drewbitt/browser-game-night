@@ -1,6 +1,6 @@
 # Browser game night
 
-213 games, 213 live, re-probed 2026-11-29.
+216 games, 216 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -94,6 +94,7 @@
 | [Boardly](https://boardly.online/) | varies | phones | original | 12 games: Yahtzee, Find the Spy, Memory; share a link |
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | phones | clone | Unofficial table for the 2025 SdJ winner |
 | [Cards Against Formality](https://www.cardsagainstformality.io/) | varies | phones | clone | Unofficial CAH; make a room, share the link; 23 languages |
+| [DUPE](https://play-dupe.vercel.app) | 2+ | phones | original | Online multiplayer bluffing; guest rooms |
 | [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | 1 screen | clone | One device, 2–8, first to 200 |
 | [Flip 7 (room codes)](https://gamesnight.me/games/flip7) | 2–7 | phones | clone | Link or 5-letter code, bots fill empty seats, no account |
 | [Flip 7 (rooms and bots)](https://flip7cards.com/) | 1–8 | phones | clone | Rooms for 8 with AI seats, 6-character code, no account |
@@ -112,6 +113,7 @@
 | [Juergen Koller games](https://games.juergenkoller.software/) | 2+ | phones | original | 29 games, six-digit code, 12 languages, no account |
 | [LanPlay](https://lanplays.com/) | 1–8 | 1 screen | original | 14 mini-games, TV plus phones as controllers; room code |
 | [Massive Decks](https://md.rereadgames.com/) | varies | phones | clone | Cards Against Humanity with your own imported decks |
+| [Mintiendo](https://mintiendo.vercel.app) | 2+ | phones | original | Lying game: one truth, everyone else bluffs |
 | [Most Likely To](https://mostlikelyto.app) | 2+ | 1 screen | original | Swipe prompts on one device; same content as the app |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | phones | original | Host-run quiz, join on phone |
 | [OnlineParty.Games](https://onlineparty.games/play) | 2–16 | phones | original | 19 originals: Imposter Word, Bomb Relay, Spectrum Shift |
@@ -198,6 +200,7 @@
 | [SKYJO](https://skyjo-game.vercel.app/) | 2–4 | 1 screen | clone | Local 2–4, or online 2 via a copy-paste code |
 | [Swords and Ravens](https://swordsandravens.net/) | 3–6 | async | clone | needs an account · A Game of Thrones BG, 2nd ed plus all three expansions |
 | [Table Mahjong](https://tablemahjong.com/online-mahjong/) | 4 | phones | original | Hong Kong mahjong; private rooms, no account |
+| [Tabletop Games (pass & play)](https://tabletop-games.vercel.app) | 2 | 1 screen | original | 40 two-player pass-and-play boards on one device |
 | [Tak](https://playtak.com) | 2 | lobby | clone | Guest play, lobby, spectators and tournaments |
 | [Tatane](https://playtatane.com) | 2 | phones | original | Card duel; invite link or bot, no signup; English, French, Spanish |
 | [The Iron Throne (AGoT LCG)](https://theironthrone.net) | 2 | lobby | clone | needs an account · A Game of Thrones LCG; every house, lobby play |
