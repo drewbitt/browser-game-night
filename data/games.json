@@ -1814,19 +1814,6 @@
    "last_checked": "2026-11-29"
   },
   {
-   "name": "BrettspielNetz",
-   "url": "https://www.brettspielnetz.de/",
-   "category": "board",
-   "players": "varies",
-   "mode": "async",
-   "cost": "free",
-   "provenance": "original",
-   "notes": "German UI only; backgammon, Lost Cities, mill, turn-based",
-   "status": "ok",
-   "http": 200,
-   "last_checked": "2026-11-29"
-  },
-  {
    "name": "lidraughts",
    "url": "https://lidraughts.org/",
    "category": "board",
