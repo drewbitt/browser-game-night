@@ -173,7 +173,7 @@ game lives while you play:
 | [Big Bean Battle](https://bigbeanbattle.com/) | 1–8 | phones | original | Push beans for garden plots, up to 8; join or host |
 | [Blazing 8s](https://blaze-arena8.pages.dev/) | 2–6 | phones | clone | Crazy Eights with avatars and a room code; no login |
 | [Bloob.io](https://bloob.io/) | 2+ | phones | original | Yacht (Yahtzee), battleship, checkers, cribbage; invite links |
-| [boardgames.zone](https://boardgames.zone/) | varies | phones | original | 61 games incl. chess, Go, backgammon; share a link, no signup |
+| [boardgames.zone](https://boardgames.zone/) | 2–8 | phones | original | 61 games incl. chess, Go, backgammon; share a link, no signup |
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | phones | clone | Unofficial table for the 2025 SdJ winner; co-op defusing |
 | [Boxcars (bgammon)](https://bgammon.org) | 2 | lobby | original | Open-source backgammon; rated games, browser or app |
 | [BS.FYI](https://bs.fyi/) | 2–8 | phones | original | 52 card classics: Big Two, Dou Dizhu, Skat, Belote; 2–8 at a table |
