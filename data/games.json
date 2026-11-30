@@ -2924,6 +2924,46 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Pioneers of New World",
+   "url": "https://pioneers.game",
+   "category": "board",
+   "players": "3–4",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "clone",
+   "notes": "Settlers alternative; Seafarers Fog Island expansion",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Tapatan",
+   "url": "https://playtapatan.com",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Traditional Filipino three-in-a-row; ranked matchmaking",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
+  },
+  {
+   "name": "SpellHuntr",
+   "url": "https://spellhuntr.com",
+   "category": "word",
+   "players": "2+",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Competitive word battler; rooms and matchmaking",
+   "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [

@@ -1,6 +1,6 @@
 # Browser game night
 
-222 games, 222 live, re-probed 2026-11-29.
+225 games, 225 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -31,6 +31,7 @@
 | [Quiz & Bluff](https://quizandbluff.com/en/) | varies | phones | clone | Balderdash by another name; no account needed |
 | [Scattergories Online](https://scattergoriesonline.net/) | varies | phones | clone | Share link; signup for extra categories |
 | [Serpentine](https://serpentinegame.com/) | 2+ | lobby | clone | Real-time Boggle racing |
+| [SpellHuntr](https://spellhuntr.com) | 2+ | lobby | original | needs an account · Competitive word battler; rooms and matchmaking |
 | [StopotS](https://stopots.com/en/) | varies | phones | clone | Stop / Scattergories category race, rounds at a time |
 | [Taboo (word generator)](https://playtaboo.com/) | 2+ | 1 screen | clone | No rooms; screen-share the word |
 | [Taboo Party](https://tabooparty.online/) | 4+ | phones | clone | Taboo, room code, guest play |
@@ -189,6 +190,7 @@
 | [Oust.gg](https://oust.gg) | 2+ | lobby | clone | needs an account · Vampire: The Eternal Struggle, browser client with lobbies |
 | [PaperGames.io](https://papergames.io/en/) | 2+ | phones | original | Chess, checkers, battleship, connect 4, backgammon, reversi |
 | [Pentago](https://pentago.online) | 2 | lobby | clone | needs an account · Invite lobbies and ranked play; Turkish and English UI |
+| [Pioneers of New World](https://pioneers.game) | 3–4 | phones | clone | Settlers alternative; Seafarers Fog Island expansion |
 | [Play Lounge](https://playlounge.live/) | 2+ | phones | original | Two-player board games, room code |
 | [Playboard.gg](https://playboard.gg/en) | 2–4 | phones | original | Room code board games, guest play allowed |
 | [PlayDrift Dominoes](https://dominoes.playdrift.com/) | varies | lobby | original | Dominoes with strangers: draw, block, all-fives |
@@ -206,6 +208,7 @@
 | [Table Mahjong](https://tablemahjong.com/online-mahjong/) | 4 | phones | original | Hong Kong mahjong; private rooms, no account |
 | [Tabletop Games (pass & play)](https://tabletop-games.vercel.app) | 2 | 1 screen | original | 40 two-player pass-and-play boards on one device |
 | [Tak](https://playtak.com) | 2 | lobby | clone | Guest play, lobby, spectators and tournaments |
+| [Tapatan](https://playtapatan.com) | 2 | lobby | original | Traditional Filipino three-in-a-row; ranked matchmaking |
 | [Tatane](https://playtatane.com) | 2 | phones | original | Card duel; invite link or bot, no signup; English, French, Spanish |
 | [The Iron Throne (AGoT LCG)](https://theironthrone.net) | 2 | lobby | clone | needs an account · A Game of Thrones LCG; every house, lobby play |
 | [Trickster Cards](https://www.trickstercards.com/) | 2–8 | phones | original | Euchre/Hearts/Spades/500 + video chat |
