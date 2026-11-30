@@ -1,6 +1,6 @@
 # Browser game night
 
-228 games, 228 live, re-probed 2026-11-29.
+229 games, 229 live, re-probed 2026-11-29.
 
 ## Word
 
@@ -223,6 +223,7 @@
 | Site | Players | How | Type | Notes |
 |---|---|---|---|---|
 | [18xx.games](https://18xx.games) | 2–12 | async | clone | Open-source 18xx, live or async, free |
+| [Abstract Play](https://play.abstractplay.com) | 2 | async | original | needs an account · Async abstracts: Twixt, Fendo, Meridians, Urbino, King's Valley |
 | [Arcadia Games](https://arcadiagames.io) | 2+ | lobby | original | needs an account · 79 classics: Quoridor, Pentago, Gomoku, Hex, Mancala, chess |
 | [Asobi Lounge](https://asobi-lounge.com/) | varies | lobby | original | needs an account · 67 Japanese games: shogi, mahjong, go; English UI, 65 need no login |
 | [Board Game Arena](https://boardgamearena.com/) | varies | phones | official | needs an account · ~1,470 licensed games; Premium unlocks some tables · paid tier |

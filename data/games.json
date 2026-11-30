@@ -3003,6 +3003,20 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-29"
+  },
+  {
+   "name": "Abstract Play",
+   "url": "https://play.abstractplay.com",
+   "category": "platform",
+   "players": "2",
+   "mode": "async",
+   "cost": "free",
+   "provenance": "original",
+   "login": true,
+   "notes": "Async abstracts: Twixt, Fendo, Meridians, Urbino, King's Valley",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-11-29"
   }
  ],
  "dead": [
