@@ -19,6 +19,8 @@ MODES = set(render.MODE)
 PROVS = set(render.PROV)
 PLAYERS = re.compile(r"^(?:varies|\d+|\d+\+|\d+[–-]\d+\+?|—)$")
 REQUIRED = ("name", "url", "category", "players", "mode", "cost", "provenance", "notes")
+PROBE_STATUSES = {"ok", "dead", "hijack", "closed", "flaky", "moved"}
+ARCHIVE_STATUSES = (PROBE_STATUSES - {"ok"}) | {"dupe", "solo"}
 errors = []
 
 
@@ -95,8 +97,11 @@ def main() -> int:
     for x in data.get("dead") or []:
         if not x.get("url") or not x.get("why"):
             err(f"dead entry without url/why: {x}")
-        if x.get("status") not in {"dead", "hijack", "closed", "flaky", "moved", "dupe", "solo"}:
+        if x.get("status") not in ARCHIVE_STATUSES:
             err(f"dead entry {x.get('url')}: status {x.get('status')!r} not in the ledger vocabulary")
+        if "probe" in x and (not isinstance(x["probe"], dict)
+                             or x["probe"].get("status") not in PROBE_STATUSES):
+            err(f"dead entry {x.get('url')}: invalid probe result")
     live = {norm_url(g.get("url", "")) for g in games}
     for a in data.get("apps") or []:
         if norm_url(a.get("url", "")) in live:

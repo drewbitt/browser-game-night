@@ -14,8 +14,8 @@ python3 scripts/render.py    # rebuild README.md
 python3 tests/test_render.py && python3 tests/test_fuzz.py
 ```
 
-Then open a PR. The weekly action re-probes every link and commits the result on
-its own; do not hand-edit `last_checked`.
+Then open a PR. The weekly action probes links, checks the resulting data, and
+commits the result. The probe fills in `last_checked`.
 
 ### Fields
 
@@ -69,9 +69,10 @@ half-remember; the column is only worth having if it is right.
 ## Adding a dead link
 
 Add the URL to `dead` in `data/games.json` with a `why` and a `status` from
-`dead`, `hijack`, `closed`, `flaky`, `moved`, `dupe` or `solo`. Rows that are
-already listed get `status: dead` instead, so the row stays visible with a
-replacement note.
+`dead`, `hijack`, `closed`, `flaky`, `moved`, `dupe` or `solo`. The weekly
+probe saves the latest link check under `probe`. The top-level status records
+the decision to exclude the site. For an existing listing, record a replacement
+in its notes so readers can find another way to play.
 
 ## License
 

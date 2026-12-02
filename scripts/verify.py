@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Probe every link in data/games.json and record what happened.
 
-  ok      -> 200 and the page still looks like a game site
-  moved   -> 200, but the domain redirects somewhere else: parked or resold
-  hijack  -> 200 and the title is gambling/adult spam: domain resold
+  ok      -> 200 with no known warning signs
+  moved   -> 200 on another domain
+  hijack  -> 200 and the title suggests gambling or adult spam
+  closed  -> 200 and the page appears to announce a shutdown
   dead    -> 404, 410, 451, NXDOMAIN, connection refused
-  flaky   -> timeout, 403, 429, 5xx, bot wall: NOT proof of death, retested next run
+  flaky   -> timeout, other HTTP response, or bot wall
 
 Usage: verify.py [--dead]   (--dead also re-probes the recorded dead list)
 """
@@ -109,12 +110,11 @@ def probe(url: str, timeout: float = 20, transport: str = "auto"):
     except Exception as e:  # DNS, refused, timeout, TLS
         msg = str(e)
         dead = ("Name or service not known" in msg or "No address associated" in msg
-                or "Name does not resolve" in msg or "Connection refused" in msg
-                or "EOF occurred" in msg or "Connection reset" in msg)
+                or "Name does not resolve" in msg or "Connection refused" in msg)
         return ("dead" if dead else "flaky"), 0, type(e).__name__, None
     if code in (404, 410, 451):
         return "dead", code, "", None
-    if code in (403, 429) or code >= 500:
+    if code != 200:
         return "flaky", code, "", None
     title = title_of(body)
     final = regdom(final_url) if final_url else None
@@ -132,19 +132,20 @@ def probe(url: str, timeout: float = 20, transport: str = "auto"):
     return status, code, title, final
 
 
-def probe_rows(rows, key="url", timeout=20, workers=16):
-    """Probe dicts in place; returns per-status counts. keeps redirect target when moved."""
+def probe_rows(rows, key="url", timeout=20, workers=16, *, archived=False):
+    """Update link results and return counts without replacing archive decisions."""
     if not rows:
         return {}
     with ThreadPoolExecutor(max_workers=min(workers, max(1, len(rows)))) as ex:
         results = list(ex.map(lambda r: probe(r[key], timeout), rows))
     counts = {}
     for row, (status, code, title, final) in zip(rows, results):
-        row["status"], row["http"] = status, code
+        result = row.setdefault("probe", {}) if archived else row
+        result["status"], result["http"] = status, code
         if status == "moved":
-            row["redirect"] = final
+            result["redirect"] = final
         else:
-            row.pop("redirect", None)
+            result.pop("redirect", None)
         counts[status] = counts.get(status, 0) + 1
     return counts
 
@@ -161,7 +162,9 @@ def main(argv) -> int:
             counts[f"{key}_{status}"] = n
     dead = data.get("dead") or []
     if "--dead" in argv:
-        rez = probe_rows(dead, timeout=10)
+        rez = probe_rows(dead, timeout=10, archived=True)
+        for d in dead:
+            d["probe"]["last_checked"] = today
         for k, v in rez.items():
             counts[f"deadlist_{k}"] = v
     DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
@@ -172,8 +175,8 @@ def main(argv) -> int:
             print(f"  {g['status']:6} {g['http']:>3} {g['url']}{extra}")
     if "--dead" in argv:
         for d in dead:
-            if d["status"] == "ok":
-                print(f"  serving 200 again, check by hand: {d['url']}")
+            if d["probe"]["status"] == "ok" and d["status"] not in ("dupe", "solo"):
+                print(f"  archived link returned 200, review by hand: {d['url']}")
     if "--compare" in argv:
         if impit is None:
             print("compare: impit not installed, nothing to compare")

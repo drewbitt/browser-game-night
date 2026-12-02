@@ -9,7 +9,7 @@ on:
   pull_request:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: verify-links
@@ -42,6 +42,8 @@ jobs:
     needs: check
     if: github.event_name != 'pull_request' && github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -49,6 +51,8 @@ jobs:
           python-version: "3.12"
       - name: Probe every link
         run: python3 scripts/verify.py --dead
+      - name: Lint probe output
+        run: python3 scripts/check.py
       - name: Regenerate README
         run: python3 scripts/render.py
       - name: Commit drift
@@ -61,7 +65,6 @@ jobs:
           fi
           git config user.name "Andrew"
           git config user.email "andrew@drewbitt.com"
-          git add -A
+          git add -- data/games.json README.md
           git commit -m "chore: weekly link probe $(date -u +%F)"
-          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
           git push

@@ -128,7 +128,7 @@ if out:
     import re as _re
     check_("no injected link escaped its cell", not _re.search(r"(?<!\\)\]\(http://evil\.example\)", out))
     drawn = body_rows
-    header = int(next(l for l in out.splitlines() if _re.match(r"^\d+ games", l)).split()[0])
+    header = int(next(l for l in out.splitlines() if _re.match(r"^\d+ browser listings", l)).split()[0])
     check_("header total equals drawn rows", header == drawn, f"{header} vs {drawn}")
 
 print(f"\n{'FAILED ' + str(fails) if fails else 'all fuzz checks passed'}")

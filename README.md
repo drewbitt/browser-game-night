@@ -2,7 +2,7 @@
 
 [![link probe](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml/badge.svg)](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml) [![CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)
 
-237 games that run in a browser tab, for a night with other people in the room or on the call. All answered the last probe on 2026-11-30. Anything that died is recorded with a replacement rather than dropped.
+237 browser listings for game night in the room or on a call.
 
 ## Word
 
@@ -77,7 +77,7 @@
 | [netgames.io](https://netgames.io/games/) | varies | phones | clone | 7 games: Werewolf 3–21, Avalon 5–10, Secret Sith 5–10, Spyfall, Codewords, Enigma, Love Letter 2–4 |
 | [One Night (browser)](https://onuw-online.com/) | 3–12 | phones | clone | Free browser ONUW; Bezier's iOS app is also free |
 | [Pro Avalon](https://www.proavalon.com) | 5–10 | lobby | clone | Avalon with persistent lobbies |
-| [Secret Hitler (.io)](https://secrethitler.io) | 5–10 | lobby | clone | Browser Secret Hitler, voice-friendly lobbies |
+| [Secret Hitler (.io)](https://secrethitler.io) | 5–10 | lobby | clone | **link check inconclusive** · Browser Secret Hitler, voice-friendly lobbies |
 | [Secret Hitler (ethanl)](https://secret.ethanl.ee/) | 5–10 | phones | clone | Board-view implementation |
 | [Spyfall Online](https://spyfall.ch/en) | 3–12 | phones | clone | No signup, quick lobby, rounds in the browser; 3–6 and 7–12 lobbies |
 | [SpyPals](https://spypals.com/) | 3–12 | phones | original | Imposter and Traitor: The Final War; rooms, no account |
@@ -104,7 +104,7 @@
 | [DUPE](https://play-dupe.vercel.app) | 2+ | phones | original | Online multiplayer bluffing; guest rooms |
 | [Flub](https://flub.party) | 2–8 | phones | original | Race to name a topic on a shared suit; portrait phone game |
 | [FunClubGroup](https://funclubgroup.com/) | 2–200 | screen + phones | original | Trivia, bingo, spin wheel on the big screen; QR join, no signup |
-| [Game Night](https://gamenight.zone/) | varies | phones | original | 32 games: Uno, Yahtzee, Battleship, Spades, chess; over Vercel quota |
+| [Game Night](https://gamenight.zone/) | varies | phones | original | **link check inconclusive** · 32 games: Uno, Yahtzee, Battleship, Spades, chess; over Vercel quota |
 | [Game Night Central](https://gamenightcentral.net/) | 1–12 | phones | original | 50+ party games, 4-letter code, no signup; 1–12 seats by game |
 | [GameBuddies](https://gamebuddies.io/) | 2+ | phones | clone | Bingo, Letter Rush, Schooled!, WereBuddies |
 | [GameSocial](https://gamesocial.io/) | 1–8 | phones | original | needs an account · Party games played on phones |
@@ -142,7 +142,7 @@
 | [Table Party](https://tableparty.io/) | 1–30 | phones | clone | 51 games incl. Art Fraud, Spectrum, Clover; 2–12 seats, Channel Surf 30 |
 | [Twentyroll](https://twentyroll.com/) | 2–12 | phones | original | 6 games incl. Imposter, Trivia Night; $3.99 night pass · paid tier |
 | [Wavelength Game](https://wavelengthgame.app/) | 2+ | phones | clone | Wavelength, no sign-up; teams, or co-op with two |
-| [Wits & Wagers](https://witswagers.live/) | 3–7 | phones | clone | Betting trivia: closest guess wins, no need to be right |
+| [Wits & Wagers](https://witswagers.live/) | 3–7 | phones | clone | **link check inconclusive** · Betting trivia: closest guess wins, no need to be right |
 
 ## Cards and boards
 
@@ -164,15 +164,15 @@
 | [boardgames.zone](https://boardgames.zone/) | 2–8 | phones | original | 61 games incl. chess, Go, backgammon; share a link, no signup |
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | phones | clone | Unofficial table for the 2025 SdJ winner; co-op defusing |
 | [Boxcars (bgammon)](https://bgammon.org) | 2 | lobby | original | Open-source backgammon; rated games, browser or app |
-| [BS.FYI](https://bs.fyi/) | 2–8 | phones | original | 52 card classics: Big Two, Dou Dizhu, Skat, Belote; 2–8 at a table |
+| [BS.FYI](https://bs.fyi/) | 2–8 | phones | original | **link check inconclusive** · 52 card classics: Big Two, Dou Dizhu, Skat, Belote; 2–8 at a table |
 | [BuddyBoardGames](https://buddyboardgames.com/) | 2–8 | phones | original | ~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts; most rooms seat 8 |
 | [Casual Arena](https://www.casualarena.com/) | 2+ | phones | original | needs an account · Pool, cards and board games |
 | [Colonist](https://colonist.io/) | 4–8 | phones | clone | Catan with public matchmaking and friend rooms; 4–8 seats, no signup |
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | clone | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
-| [Dicey Deal](https://kiraya.io) | 2+ | phones | original | **moved** · redirects to diceydeal.com · Property-trading original; rooms with friends |
-| [Dots and Boxes](https://dotsandboxes.online) | 2 | phones | original | Create a room or play a live visitor; no account |
-| [Dots and Boxes (rooms)](https://dots-and-boxes-game-three.vercel.app) | 2 | phones | original | **moved** · redirects to dotboxes.com · Rooms with real-time chat; board size options |
+| [Dicey Deal](https://kiraya.io) | 2+ | phones | original | **redirects** to diceydeal.com · Property-trading original; rooms with friends |
+| [Dots and Boxes](https://dotsandboxes.online) | 2 | phones | original | **link check inconclusive** · Create a room or play a live visitor; no account |
+| [Dots and Boxes (rooms)](https://dots-and-boxes-game-three.vercel.app) | 2 | phones | original | **redirects** to dotboxes.com · Rooms with real-time chat; board size options |
 | [DragnCards](https://dragncards.com/) | varies | phones | original | Free platform for co-op card games: Marvel Champions, LotR LCG, WotR card game |
 | [Fate of the Fellowship (fan)](https://scottenoc.github.io/Fate-of-the-fellowship/) | 1–7 | 1 screen | clone | Unofficial; campaign modifiers, Firebase room codes |
 | [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | 1 screen | clone | One device, 2–8, first to 200 |
@@ -234,7 +234,7 @@
 | [The Iron Throne (AGoT LCG)](https://theironthrone.net) | 2 | lobby | clone | needs an account · A Game of Thrones LCG; every house, lobby play |
 | [Trickster Cards](https://www.trickstercards.com/) | 2–8 | phones | original | Euchre/Hearts/Spades/500 + video chat |
 | [Uno Freak](https://play.unofreak.com/) | 2–10 | phones | clone | UNO clone |
-| [War of the Ring (online)](https://warofthering.online) | 2 | lobby | clone | **moved** · redirects to behindmedia.com · needs an account · WotR 2nd ed plus Lords of Middle-earth; bots, real-time or async |
+| [War of the Ring (online)](https://warofthering.online) | 2 | lobby | clone | **redirects** to behindmedia.com · needs an account · WotR 2nd ed plus Lords of Middle-earth; bots, real-time or async |
 
 ## Platforms
 
@@ -293,9 +293,9 @@ These sit behind Premium: Splendor, Ticket to Ride, Carcassonne, Sushi Go!, King
 
 | Game | Award | Play it |
 |---|---|---|
-| JinxO | Spiel des Jahres | box only · word association, 4–7 |
-| Rebirth | Kennerspiel | box only · Knizia |
-| Moomoo Island | Kinderspiel | box only · kids |
+| JinxO | Spiel des Jahres | Box only · word association, 4–7 |
+| Rebirth | Kennerspiel | Box only · Knizia |
+| Moomoo Island | Kinderspiel | Box only · kids |
 | Take Time | SdJ recommended | [Board Game Arena](https://boardgamearena.com/gamepanel?game=taketime) · premium tables |
 | Toy Battle | SdJ recommended | [Board Game Arena](https://boardgamearena.com/gamepanel?game=toybattle) · premium tables |
 | Frosted Blooms | Kennerspiel recommended | [Board Game Arena](https://boardgamearena.com/gamepanel?game=frostedblooms) · free tables |
@@ -319,6 +319,10 @@ These sit behind Premium: Splendor, Ticket to Ride, Carcassonne, Sushi Go!, King
 
 ## Reading the tables
 
+Link check 2026-11-30 · 229 HTTP 200 · 3 redirected · 5 inconclusive.
+
+The weekly probe checks web responses. Playing a game requires a separate room check. The [archive](data/games.json) records excluded links and their latest probe results.
+
 `Players` is what the site seats, not what the box promises. `2+` means the site stops counting at two, and `varies` means it depends which game in the catalog you pick.
 
 `How` is where the game lives while you play:
@@ -330,8 +334,6 @@ These sit behind Premium: Splendor, Ticket to Ride, Carcassonne, Sushi Go!, King
 - **async**: turn-based, with moves landing over days.
 
 `Type` is where the build came from. **official** is the publisher's own, **clone** reimplements someone else's design, and **original** was made for that one site.
-
-Rows marked **down** failed the last probe. They stay in `data/games.json` with the reason, so a later sweep can bring them back.
 
 ## Adding a game
 

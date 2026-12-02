@@ -1180,7 +1180,7 @@
    "cost": "free",
    "provenance": "original",
    "notes": "52 card classics: Big Two, Dou Dizhu, Skat, Belote; 2–8 at a table",
-   "status": "ok",
+   "status": "flaky",
    "http": 406,
    "last_checked": "2026-11-30"
   },
@@ -3138,324 +3138,508 @@
    "why": "404 (Heroku free tier gone)",
    "use": "imposketch.io or Table Party → Art Fraud",
    "status": "dead",
-   "http": 404
+   "probe": {
+    "status": "dead",
+    "http": 404,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://insider-online.herokuapp.com/",
    "why": "404",
    "use": "no live replacement",
    "status": "dead",
-   "http": 404
+   "probe": {
+    "status": "dead",
+    "http": 404,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://skull.games/",
    "why": "domain gone",
    "use": "tableparty.io/thorns",
    "status": "dead",
-   "http": 0
+   "probe": {
+    "status": "dead",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://hanabi.cards/",
    "why": "TLS dead",
    "use": "hanab.live",
    "status": "flaky",
-   "http": 0
+   "probe": {
+    "status": "flaky",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://cosel.io",
    "why": "domain gone",
    "use": "drawphone or brokenpicturephone",
    "status": "dead",
-   "http": 0
+   "probe": {
+    "status": "dead",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://categories-with-friends.herokuapp.com/",
    "why": "404",
    "use": "scattergoriesonline.net",
    "status": "dead",
-   "http": 404
+   "probe": {
+    "status": "dead",
+    "http": 404,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://boardgames.gigalixirapp.com/",
    "why": "404",
    "use": "scattergoriesonline.net",
    "status": "dead",
-   "http": 404
+   "probe": {
+    "status": "dead",
+    "http": 404,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://allbad.cards/",
    "why": "403 to every probe; treat as gone",
    "use": "now at pyx-1.pretendyoure.xyz",
    "status": "flaky",
-   "http": 0
+   "probe": {
+    "status": "flaky",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://avalongame.online/",
    "why": "domain gone",
    "use": "avalon.fun",
    "status": "dead",
-   "http": 0
+   "probe": {
+    "status": "dead",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://codenames.dport.me/",
    "why": "domain gone",
    "use": "horsepaste.com",
    "status": "dead",
-   "http": 0
+   "probe": {
+    "status": "dead",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "http://play.boardgamecore.net",
    "why": "domain gone",
    "use": "Food Chain Magnate: no free implementation",
    "status": "dead",
-   "http": 0
+   "probe": {
+    "status": "dead",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://playagricola.com/",
    "why": "connection refused",
    "use": "none",
    "status": "dead",
-   "http": 0
+   "probe": {
+    "status": "dead",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://pyx-2.pretendyoure.xyz/zy/game.jsp",
    "why": "522",
    "use": "pyx-1.pretendyoure.xyz",
    "status": "flaky",
-   "http": 0
+   "probe": {
+    "status": "flaky",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "http://www.mabiweb.com/",
    "why": "domain gone",
    "use": "yucata.de",
    "status": "dead",
-   "http": 0
+   "probe": {
+    "status": "dead",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "http://brass.orderofthehammer.com/",
    "why": "domain gone",
    "use": "BGA (Brass: Birmingham)",
    "status": "dead",
-   "http": 0
+   "probe": {
+    "status": "dead",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "http://www.boiteajeux.net/",
    "why": "HIJACKED — now casino affiliate spam",
    "use": "yucata.de",
    "status": "hijack",
-   "http": 200
+   "probe": {
+    "status": "hijack",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://www.michaelschacht.net/pbm/",
    "why": "HIJACKED — betting spam",
    "use": "yucata.de",
    "status": "hijack",
-   "http": 200
+   "probe": {
+    "status": "hijack",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://superdupergames.org/",
    "why": "shut down 2023 (tombstone page)",
    "use": "yucata.de",
    "status": "closed",
-   "http": 200
+   "probe": {
+    "status": "closed",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://rootshirechess.glitch.me/",
    "why": "410 gone",
    "use": "lichess.org",
    "status": "dead",
-   "http": 410
+   "probe": {
+    "status": "dead",
+    "http": 410,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://outpost18.netlify.com/",
    "why": "404",
    "use": "18xx.games",
    "status": "dead",
-   "http": 404
+   "probe": {
+    "status": "dead",
+    "http": 404,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://virtualquiz.app/",
    "why": "502",
    "use": "quizwitz or kahoot",
    "status": "flaky",
-   "http": 502
+   "probe": {
+    "status": "flaky",
+    "http": 502,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "http://anagrams.jonmarkgo.com/",
    "why": "timeout/moved",
    "use": "serpentinegame.com",
    "status": "flaky",
-   "http": 0
+   "probe": {
+    "status": "flaky",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://carcassonne.online/",
    "why": "domain resold — now a French real-estate sim",
    "use": "BGA carries Carcassonne",
-   "status": "ok",
-   "http": 200
+   "status": "hijack",
+   "probe": {
+    "status": "ok",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://hotstreak.online/",
    "why": "casino/slots squatter, not the Spiel des Jahres game",
    "use": "Take Time and Toy Battle are on BGA; Hot Streak has no free web build",
    "status": "hijack",
-   "http": 200
+   "probe": {
+    "status": "hijack",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://apppearl.com/",
    "why": "Norwegian casino affiliate site; was listed as a game host",
    "use": "no replacement needed",
    "status": "hijack",
-   "http": 200
+   "probe": {
+    "status": "hijack",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://www.happymeeple.com/",
    "why": "absorbed — redirects to Board Game Arena",
    "use": "Board Game Arena (account)",
    "status": "moved",
-   "http": 200,
-   "redirect": "boardgamearena.com"
+   "probe": {
+    "status": "moved",
+    "http": 200,
+    "redirect": "boardgamearena.com",
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://flip-seven-ashy.vercel.app/",
    "why": "join only — room creation is limited to approved hosts",
    "use": "Flip 7 (room codes)",
-   "status": "ok",
-   "http": 200
+   "status": "dupe",
+   "probe": {
+    "status": "ok",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://flip7-game.vercel.app/",
    "why": "solo against three bots, no rooms or ratings",
    "use": "Flip 7 (vs bots)",
-   "status": "ok",
-   "http": 200
+   "status": "dupe",
+   "probe": {
+    "status": "ok",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://flip-7-618523404455.us-west1.run.app/",
    "why": "2–4 hot-seat with AI seats; overlaps pass & play",
    "use": "Flip 7 (pass & play)",
-   "status": "ok",
-   "http": 200
+   "status": "dupe",
+   "probe": {
+    "status": "ok",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://flip7.overthe.cloud/",
    "why": "add-player pass and play, thinner than the rest",
    "use": "Flip 7 (pass & play)",
-   "status": "ok",
-   "http": 200
+   "status": "dupe",
+   "probe": {
+    "status": "ok",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://flip7-46611.web.app/",
    "why": "add-player pass and play, thinner than the rest",
    "use": "Flip 7 (pass & play)",
-   "status": "ok",
-   "http": 200
+   "status": "dupe",
+   "probe": {
+    "status": "ok",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://flip7.etns.ovh/",
    "why": "DNS does not resolve",
    "use": "any Flip 7 row",
    "status": "dead",
-   "http": 0
+   "probe": {
+    "status": "dead",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://proprofsgames.com/flip-it",
    "why": "404; a different game anyway",
    "use": "none",
    "status": "dead",
-   "http": 404
+   "probe": {
+    "status": "dead",
+    "http": 404,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://flip7-8s4c.onrender.com",
    "why": "8-player rooms but a 100-card house deck",
    "use": "Flip 7 (rooms and bots)",
-   "status": "flaky",
-   "http": 0
+   "status": "dupe",
+   "probe": {
+    "status": "flaky",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://flip-seven.com/",
    "why": "solo against bots only — no second human",
    "use": "Flip 7 (rooms and bots)",
-   "status": "ok",
-   "http": 200
+   "status": "solo",
+   "probe": {
+    "status": "ok",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://boardgaminghub.com/",
    "why": "36 solo puzzles — nothing two people can play",
    "use": "none",
-   "status": "ok",
-   "http": 200
+   "status": "solo",
+   "probe": {
+    "status": "ok",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://boiteajeux.net",
    "why": "domain now a French casino affiliate page",
    "use": "Yucata or Board Game Arena",
    "status": "hijack",
-   "http": 200
+   "probe": {
+    "status": "hijack",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://www.happymeeple.com",
    "why": "absorbed, redirects to Board Game Arena",
    "use": "boardgamearena.com",
    "status": "moved",
-   "http": 200,
-   "redirect": "boardgamearena.com"
+   "probe": {
+    "status": "moved",
+    "http": 200,
+    "redirect": "boardgamearena.com",
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://play.boardgamecore.net",
    "why": "NXDOMAIN (host gone)",
    "use": "18xx.games or Board Game Arena",
    "status": "dead",
-   "http": 0
+   "probe": {
+    "status": "dead",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://slothninja.com",
    "why": "NXDOMAIN (host gone)",
    "use": "Yucata or Board Game Arena",
    "status": "dead",
-   "http": 0
+   "probe": {
+    "status": "dead",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://wotr.online",
    "why": "author takes it offline Jan 20",
    "use": "warofthering.online",
-   "status": "ok",
-   "http": 200
+   "status": "closed",
+   "probe": {
+    "status": "ok",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://hana.dfor.dev",
    "why": "connection times out",
    "use": "Board Game Arena",
-   "status": "flaky",
-   "http": 0
+   "status": "dead",
+   "probe": {
+    "status": "flaky",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://santorini.onrender.com",
    "why": "service suspended by owner",
    "use": "Board Game Arena or Tabletopia",
-   "status": "flaky",
-   "http": 503
+   "status": "closed",
+   "probe": {
+    "status": "flaky",
+    "http": 503,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://mindbug-three.vercel.app",
    "why": "deploy fails with a 500",
    "use": "no live build found",
-   "status": "flaky",
-   "http": 500
+   "status": "dead",
+   "probe": {
+    "status": "flaky",
+    "http": 500,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://hmyz.it",
    "why": "NXDOMAIN",
    "use": "Board Space or Board Game Arena",
    "status": "dead",
-   "http": 0
+   "probe": {
+    "status": "dead",
+    "http": 0,
+    "last_checked": "2026-11-30"
+   }
   },
   {
    "url": "https://llamaberry.com",
    "why": "retired, farewell page since 2023",
    "use": "no replacement",
-   "status": "ok",
-   "http": 200
+   "status": "closed",
+   "probe": {
+    "status": "ok",
+    "http": 200,
+    "last_checked": "2026-11-30"
+   }
   }
  ],
  "apps": [

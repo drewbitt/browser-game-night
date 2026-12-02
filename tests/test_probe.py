@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Trial-by-fire tests for the link classifier: a real local HTTP server, no mocks."""
+"""Test HTTP classification and updates to archived link results."""
 import json, sys, threading, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from socket import EAI_NONAME, gaierror
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import verify  # noqa: E402
@@ -21,6 +23,7 @@ PAGES = {
     "/500": (500, ""),
     "/429": (429, ""),
     "/403": (403, ""),
+    "/406": (406, ""),
 }
 
 
@@ -62,7 +65,8 @@ def check(label, got, want):
 for path, want in [
     ("/ok", "ok"), ("/gate", "flaky"), ("/casino", "hijack"), ("/sloth", "ok"), ("/de", "hijack"), ("/tomb", "closed"),
     ("/hotstreak", "ok"), ("/empty", "ok"), ("/404", "dead"), ("/410", "dead"),
-    ("/offsite", "moved"), ("/500", "flaky"), ("/429", "flaky"), ("/403", "flaky"), ("/redirect", "ok"),
+    ("/offsite", "moved"), ("/500", "flaky"), ("/429", "flaky"), ("/403", "flaky"), ("/406", "flaky"),
+    ("/redirect", "ok"),
 ]:
     check(path, verify.probe(base + path, timeout=5)[0], want)
 
@@ -72,7 +76,15 @@ srv2 = ThreadingHTTPServer(("127.0.0.1", 0), H)
 dead_port = srv2.server_address[1]
 srv2.server_close()
 check("connection refused", verify.probe(f"http://127.0.0.1:{dead_port}/", timeout=3)[0], "dead")
-check("bad domain", verify.probe("http://this-domain-should-not-exist-4823.invalid/", timeout=5)[0], "dead")
+with patch.object(verify, "fetch", side_effect=gaierror(EAI_NONAME, "Name or service not known")):
+    check("bad domain", verify.probe("https://bad.example/")[0], "dead")
+
+archive = [{"url": base + "/ok", "why": "same rules as the main entry", "status": "dupe",
+            "probe": {"status": "moved", "http": 200, "redirect": "old.example"}}]
+check("archive probe counts", verify.probe_rows(archive, archived=True), {"ok": 1})
+check("archive keeps the exclusion and latest probe",
+      archive[0], {"url": base + "/ok", "why": "same rules as the main entry", "status": "dupe",
+                   "probe": {"status": "ok", "http": 200}})
 
 # live regression: the two domains this repo documented as resold
 # informational only: a test that depends on someone else's domain will eventually break CI
