@@ -23,26 +23,42 @@ commits the result. The probe fills in `last_checked`.
 |---|---|---|
 | `name` | text, 44 chars | the game, not the site, except on platform rows |
 | `url` | http(s) | the thing you would send a friend |
-| `category` | `word` `drawing` `deduction` `party` `board` `platform` | see below |
+| `category` | `word` `drawing` `deduction` `party` `board` `platform` | gameplay category or platform |
+| `site_kind` | `catalog` `house` `mixed` `community` `tabletop` `tool` | for multi-game sites and tools |
 | `players` | `varies`, `2`, `2+`, `2–8`, `3–12+` | en dash, no spaces |
 | `mode` | `room` `screen` `one-screen` `lobby` `async` | see below |
 | `cost` | `free` or anything else | anything else renders a paid-tier tag |
 | `provenance` | `official` `clone` `original` | |
 | `notes` | text, 130 chars | what it is, in one clause; no pipes, no newlines |
-| `login` | `true` | only when an account is unavoidable |
+| `login` | `true`, `false` or omitted | required, verified optional, or unrecorded. Describe host and guest differences in notes |
 
 ### Categories
 
 - `word`: the answer is a word. Spelling, word-finding, clue-giving.
 - `drawing`: someone draws and someone guesses.
 - `deduction`: hidden roles. Someone at the table is lying about who they are.
-- `party`: prompts, trivia, bluffing cards, minigame packs. Social, thin rules.
-- `board`: a real ruleset and a score.
-- `platform`: a catalog of separate games, usually with an account. Not one game.
+- `party` covers prompts, trivia and social games.
+- `board` covers tabletop, card and strategy games.
+- `platform` is for catalogs without a single gameplay category.
 
-A house-brand suite of party games is `party` even when it hosts fifty of them.
-`platform` means the site is a storefront for other people's designs, or an engine
-that runs them.
+Use `site_kind` when the link opens a library or tool. Use `catalog` for a library
+of familiar or licensed titles, `house` for a site's own game lineup, `mixed`
+for both, and `community` for games built and shared by users. Use `tabletop`
+for a shared table or simulator, and `tool` for helpers such as prompt
+generators. A game page on a larger site can still be a direct game entry.
+
+### Quick picks and versions
+
+`quick_picks` points to direct game URLs. Give each pick a situation and a
+short setup line. Check the host and guest steps and put the main constraint
+up front.
+
+`title_groups` collects the direct URLs for the same game under a canonical
+name and an optional `bgg` ID. Keep alternate versions that work especially
+well or offer a useful difference such as mobile usability, private rooms,
+language options, player capacity or pass-and-play. Put the difference in the
+version's notes. Related games with materially different rules can have their
+own entries.
 
 ### Modes
 
@@ -58,13 +74,13 @@ on their own phone and nothing on the wall, it is `room`.
 
 ## Player counts
 
-`players` is what the site seats. Read it off the site's own rules, lobby or FAQ
-before writing it down. Where the client is a straight port and states nothing, the
-publisher's count is acceptable.
+`players` is the browser version's seating. Use its rules, lobby or FAQ.
+If you only have the tabletop count, label it as such in notes and leave the
+browser count open.
 
-`varies` is the honest answer for a catalog where the seat range depends on the
-game, and for clients that never print a cap. Do not fill it in with a number you
-half-remember; the column is only worth having if it is right.
+Use `varies` when capacity depends on the game or settings, and an open range
+such as `2+` if only the minimum is known. Readers pick an individual game
+on a catalog site to get its own seat count.
 
 ## Adding a dead link
 

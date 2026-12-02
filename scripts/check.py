@@ -73,6 +73,28 @@ def main() -> int:
         seen_names[n] = True
         if g.get("login") not in (None, True, False):
             err(f"{n}: login must be true/false/absent")
+        kind = g.get("site_kind")
+        if kind is not None and (not isinstance(kind, str) or kind not in render.SITE_KINDS):
+            err(f"{n}: unknown site_kind {kind!r}")
+
+    direct_urls = {g.get("url") for g in games if render.site_kind(g) is None}
+    for pick in data.get("quick_picks") or []:
+        if pick.get("url") not in direct_urls or not pick.get("situation") or not pick.get("setup"):
+            err(f"quick pick needs a direct game URL, situation and setup: {pick}")
+
+    for title in data.get("title_groups") or []:
+        name = title.get("name")
+        versions = title.get("versions")
+        if not name or not isinstance(versions, list) or not versions:
+            err(f"title group needs a name and at least one browser version: {title}")
+            continue
+        if any(not isinstance(url, str) or url not in direct_urls for url in versions):
+            err(f"{name}: each version must reference a direct game URL")
+        elif len(set(versions)) != len(versions):
+            err(f"{name}: duplicate version URL")
+        bgg = title.get("bgg")
+        if bgg is not None and (type(bgg) is not int or bgg < 1):
+            err(f"{name}: bgg must be a positive BoardGameGeek ID")
 
     PLATFORMS = {"iOS", "Android", "iOS + Android", "iOS + Android + web", "TV or browser"}
     for a in data.get("apps") or []:
@@ -112,6 +134,8 @@ def main() -> int:
         for x in bga.get(bucket) or []:
             if not x.get("name"):
                 err(f"bga.{bucket}: entry without a name")
+            if x.get("url") and not str(x["url"]).startswith("https://boardgamearena.com/gamepanel?game="):
+                err(f"bga.{bucket}: expected a direct Board Game Arena game link")
 
     if errors:
         print(f"{len(errors)} data problem(s):")

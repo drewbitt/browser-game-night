@@ -104,30 +104,27 @@ except Exception as e:
 check_("renderer survives 60 hostile rows", ok)
 
 if out:
-    # The game tables are the ones with the five-column header; the legend tables
-    # higher up are two columns on purpose, so scope the checks to the game tables.
-    rows, in_game_table, body_rows = [], False, 0
+    # Game and site tables have different widths.
+    rows, width = [], 0
     for line in out.splitlines():
         if line.startswith("## Apps"):
-            in_game_table = False
-            body_rows = len(rows)
-        if line.startswith("| Game |") or line.startswith("| Site |"):
-            in_game_table = True
+            break
+        if line.startswith(("| Game | Players |", "| Site | Library |", "| Site | Notes |")):
+            width = line.count("|")
             continue
         if line.startswith("|---"):
             continue
         if not line.startswith("| "):
-            in_game_table = False
+            width = 0
             continue
-        if in_game_table:
-            rows.append(line)
-    body_rows = body_rows or len(rows)
-    widths = {l.count("|") - l.count(r"\|") for l in rows}
-    check_("every table row keeps 5 cells", widths == {6}, widths)
-    check_("no cell contains a raw newline", all("\n" not in l for l in rows))
+        if width:
+            rows.append((line, width))
+    check_("each row keeps the width of its table", bool(rows)
+           and all(l.count("|") - l.count(r"\|") == width for l, width in rows))
+    check_("no cell contains a raw newline", all("\n" not in l for l, _ in rows))
     import re as _re
     check_("no injected link escaped its cell", not _re.search(r"(?<!\\)\]\(http://evil\.example\)", out))
-    drawn = body_rows
+    drawn = len(rows)
     header = int(next(l for l in out.splitlines() if _re.match(r"^\d+ browser listings", l)).split()[0])
     check_("header total equals drawn rows", header == drawn, f"{header} vs {drawn}")
 

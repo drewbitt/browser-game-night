@@ -25,7 +25,7 @@ data = {
         {"name": "Pipe | Game", "url": "https://a.example/", "category": "party", "players": "2–4",
          "mode": "room", "cost": "free", "provenance": "original", "notes": "note | with pipe",
          "status": "ok", "last_checked": "2026-11-28"},
-        {"name": "Uncertain", "url": "https://d.example/", "category": "party", "players": "2–4",
+        {"name": "Uncertain", "url": "https://f.example/", "category": "party", "players": "2–4",
          "mode": "room", "cost": "free", "provenance": "original", "notes": "bot wall",
          "status": "flaky", "last_checked": "2026-11-28"},
         {"name": "Never Probed", "url": "https://b.example/", "category": "word", "players": "2+",
@@ -33,10 +33,25 @@ data = {
         {"name": "Orphan", "url": "https://c.example/", "category": "typo-category", "players": "2+",
          "mode": "room", "cost": "free", "provenance": "original", "notes": "category not in CATS",
          "status": "ok", "last_checked": "2026-11-28"},
+        {"name": "House Site", "url": "https://house.example/", "category": "party", "players": "1–20",
+         "mode": "room", "cost": "free", "provenance": "original", "notes": "own games",
+         "site_kind": "house"},
+        {"name": "Legacy Catalog", "url": "https://catalog.example/", "category": "platform", "players": "2–20",
+         "mode": "room", "cost": "free", "provenance": "official", "notes": "licensed titles"},
+        {"name": "Card Table", "url": "https://table.example/", "category": "board", "players": "2+",
+         "mode": "room", "cost": "free", "provenance": "original", "notes": "manual play",
+         "site_kind": "tabletop"},
     ],
     "apps": [
         {"name": "Flaky App", "url": "https://d.example/", "players": "2", "platform": "both",
          "price": "Free", "notes": "bot wall", "status": "flaky", "last_checked": "2026-11-28"},
+    ],
+    "quick_picks": [
+        {"url": "https://a.example/", "situation": "Word clues", "setup": "Share a code"},
+        {"url": "https://f.example/", "situation": "Flaky pick", "setup": "Share a code"},
+    ],
+    "title_groups": [
+        {"name": "A & B", "versions": ["https://a.example/", "https://b.example/"], "bgg": 123},
     ],
 }
 (tmp / "data").mkdir()
@@ -52,15 +67,23 @@ check("does not crash on a row that was never probed", True)
 check("renders twice byte-identical", out1 == out2)
 check("escapes pipes inside cells", r"Pipe \| Game" in out1 and r"note \| with pipe" in out1, )
 check("unknown category does not vanish silently", "Orphan" not in out1)
+inconclusive = [line for line in out1.splitlines() if line.startswith(("| [Flaky App]", "| [Uncertain]"))]
 check("shows inconclusive app and game checks",
-      all("**link check inconclusive**" in line for line in out1.splitlines()
-          if line.startswith(("| [Flaky App]", "| [Uncertain]"))))
+      len(inconclusive) == 2 and all("**link check inconclusive**" in line for line in inconclusive))
 check("link summary distinguishes 200, inconclusive and unchecked",
-      "Link check 2026-11-28 · 1 HTTP 200 · 1 inconclusive · 1 older or unchecked." in out1)
+      "Link check 2026-11-28 · 1 HTTP 200 · 1 inconclusive · 4 older or unchecked." in out1)
 
-rows = [l for l in out1.splitlines() if l.startswith("| [") or l.startswith("| Pipe")]
-check("every row has exactly 6 pipes (5 columns)", all(l.count("|") - l.count(r"\|") == 6 for l in rows),
-      [l.count("|") for l in rows])
+quick_picks = out1.split("## Play tonight")[1].split("## Find a title")[0]
+check("quick picks have direct links and skip inconclusive results",
+      "https://a.example/" in quick_picks and "Flaky pick" not in quick_picks)
+check("same-title versions render together with the BGG entry",
+      "<summary>A &amp; B · 2 versions</summary>" in out1
+      and "https://boardgamegeek.com/boardgame/123" in out1)
+sites = out1.split("## Multi-game sites")[1].split("## Virtual tables and tools")[0]
+tables = out1.split("## Virtual tables and tools")[1].split("## Apps")[0]
+check("a catalog uses per-title seating and house games have a distinct label",
+      "| House games |" in sites and "| Game catalog |" in sites and "1–20" not in sites)
+check("virtual tabletop appears with tools", "[Card Table]" in tables and "[Card Table]" not in sites)
 
 import re as _re
 header = next(l for l in out1.splitlines() if _re.match(r"^\d+ browser listings", l))

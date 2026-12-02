@@ -30,27 +30,29 @@
    "name": "Codenames (official)",
    "url": "https://codenames.game/",
    "category": "word",
-   "players": "2–8",
+   "players": "2+",
    "mode": "room",
    "cost": "free",
    "provenance": "official",
-   "notes": "Czech Games Edition build; share room URL; two teams, 4–8",
+   "notes": "2+ in cooperative mode or 4+ in teams. Enter a nickname and share the room link",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Codenames (Horsepaste)",
    "url": "https://www.horsepaste.com/",
    "category": "word",
-   "players": "4–8",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "Horsepaste word lists, no account; two teams, 4–8",
+   "notes": "Choose word lists and a turn timer. Join with a shared game name",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Letter Jam (official)",
@@ -177,10 +179,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Private rooms, custom words, 20 languages",
+   "notes": "Private room links, multiple languages and custom word lists",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Sketchful.io",
@@ -372,10 +375,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "Wavelength, share link",
+   "notes": "Real-time Wavelength. Each player joins the room link and can use voice chat",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Table Party",
@@ -388,7 +392,8 @@
    "notes": "51 games incl. Art Fraud, Spectrum, Clover; 2–12 seats, Channel Surf 30",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "Rocketcrab",
@@ -398,10 +403,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Platform of phone party games, actively maintained",
+   "notes": "Play community party games or build and share your own in Nova",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "community"
   },
   {
    "name": "GameBuddies",
@@ -424,10 +430,11 @@
    "mode": "room",
    "cost": "free+paid",
    "provenance": "original",
-   "notes": "6 games incl. Imposter, Trivia Night; $3.99 night pass",
+   "notes": "Imposter and trivia. Free account to host, guests join by code. Paid options lift hosting limits",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house"
   },
   {
    "name": "GamingCouch",
@@ -476,10 +483,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "Link or 5-letter code, bots fill empty seats; seats 7",
+   "notes": "Private multiplayer or solo against bots. Share a link or room code",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Flip 7 (pass & play)",
@@ -489,10 +497,11 @@
    "mode": "one-screen",
    "cost": "free",
    "provenance": "clone",
-   "notes": "One device, 2–8, first to 200",
+   "notes": "Pass one device, first to 200 points",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Colonist",
@@ -570,7 +579,8 @@
    "notes": "Physics card table, no rules",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "tabletop"
   },
   {
    "name": "PlayingCards.io",
@@ -580,10 +590,11 @@
    "mode": "room",
    "cost": "free+paid",
    "provenance": "original",
-   "notes": "Virtual card table for any deck; room codes, no account",
+   "notes": "Private card tables with preset and custom layouts. Players move cards and enforce the rules",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "tabletop"
   },
   {
    "name": "Trickster Cards",
@@ -716,7 +727,8 @@
    "notes": "Virtual table, no rules engine; rooms by name, no account",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "tabletop"
   },
   {
    "name": "18xx.games",
@@ -734,7 +746,7 @@
   {
    "name": "Hanab Live",
    "url": "https://hanab.live",
-   "category": "platform",
+   "category": "board",
    "players": "2–5",
    "mode": "room",
    "cost": "free",
@@ -748,7 +760,7 @@
   {
    "name": "Dominion Online",
    "url": "https://dominion.games/",
-   "category": "platform",
+   "category": "board",
    "players": "2–4",
    "mode": "lobby",
    "cost": "free+paid",
@@ -762,7 +774,7 @@
   {
    "name": "Terra Mystica",
    "url": "https://terra.snellman.net/",
-   "category": "platform",
+   "category": "board",
    "players": "2–5",
    "mode": "async",
    "cost": "free",
@@ -776,7 +788,7 @@
   {
    "name": "Innovation (isotropic)",
    "url": "https://innovation.isotropic.org/",
-   "category": "platform",
+   "category": "board",
    "players": "2–4",
    "mode": "async",
    "cost": "free",
@@ -795,10 +807,12 @@
    "mode": "screen",
    "cost": "free",
    "provenance": "original",
-   "notes": "61 party games — trivia, drawing, bluffing; 4-letter code on a host screen",
+   "notes": "61 trivia, drawing and bluffing games. Open the host screen and share the room code",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house",
+   "login": false
   },
   {
    "name": "Game Night",
@@ -811,7 +825,8 @@
    "notes": "32 games: Uno, Yahtzee, Battleship, Spades, chess; over Vercel quota",
    "http": 503,
    "status": "flaky",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "Boardly",
@@ -821,10 +836,12 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "12 games: Yahtzee, Find the Spy, Memory; share a link, 16 seats premium",
+   "notes": "Yahtzee, Memory and Guess the Spy. Create a room and share its link with guests",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "mixed",
+   "login": false
   },
   {
    "name": "PLAYROOM",
@@ -837,7 +854,8 @@
    "notes": "Japanese arcade puzzle races; 9 games in English",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house"
   },
   {
    "name": "Slorp",
@@ -850,7 +868,8 @@
    "notes": "11 games: 3 party, 4 for two, 3 action; no accounts",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house"
   },
   {
    "name": "LanPlay",
@@ -863,7 +882,8 @@
    "notes": "14 mini-games, TV plus phones as controllers; room code",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house"
   },
   {
    "name": "SpyPals",
@@ -954,7 +974,8 @@
    "notes": "Two-player board games, room code",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "Simple Card Games",
@@ -967,7 +988,8 @@
    "notes": "Spades, hearts, euchre, no sign-up",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "FunClubGroup",
@@ -1000,13 +1022,14 @@
    "url": "https://wavelengthgame.app/",
    "category": "party",
    "players": "2+",
-   "mode": "room",
+   "mode": "one-screen",
    "cost": "free",
    "provenance": "clone",
-   "notes": "Wavelength, no sign-up; teams, or co-op with two",
+   "notes": "Pass one device. Two-player co-op or teams of four or more people total",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "netgames.io",
@@ -1019,20 +1042,22 @@
    "notes": "7 games: Werewolf 3–21, Avalon 5–10, Secret Sith 5–10, Spyfall, Codewords, Enigma, Love Letter 2–4",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "Flip 7 (rooms and bots)",
    "url": "https://flip7cards.com/",
    "category": "board",
-   "players": "1–8",
+   "players": "2–8",
    "mode": "room",
    "cost": "free",
    "provenance": "clone",
-   "notes": "Rooms for 8 with AI seats, 6-character code, no account",
+   "notes": "Rooms for up to 8 with a shareable link. Also has local play and solo AI",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "One Night (browser)",
@@ -1055,11 +1080,12 @@
    "mode": "room",
    "cost": "free",
    "provenance": "official",
-   "notes": "2,500 titles, sandbox physics; free tier limits tables",
+   "notes": "Sandbox with tabletop setups for many titles. Players move pieces and follow the rules",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": true
+   "login": true,
+   "site_kind": "tabletop"
   },
   {
    "name": "Gem Merchant",
@@ -1099,7 +1125,8 @@
    "login": true,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "Playboard.gg",
@@ -1113,7 +1140,8 @@
    "login": false,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "Taboo Party",
@@ -1169,7 +1197,8 @@
    "login": true,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house"
   },
   {
    "name": "BS.FYI",
@@ -1195,7 +1224,8 @@
    "notes": "~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts; most rooms seat 8",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "PaperGames.io",
@@ -1234,7 +1264,8 @@
    "notes": "23 party games plus an async quiz; 2–30 seats by game, no account",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house"
   },
   {
    "name": "GameWave",
@@ -1247,7 +1278,8 @@
    "notes": "Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "Cards Against Formality",
@@ -1273,7 +1305,8 @@
    "notes": "Jackbox- and Telestrations-style mini-game suite",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house"
   },
   {
    "name": "Scam With Your Friends",
@@ -1443,7 +1476,8 @@
    "notes": "7 games incl. Spyfall, Wavelength, ITO; 4-digit code, no signup",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "Clocktower Online",
@@ -1562,7 +1596,8 @@
    "notes": "Free platform for co-op card games: Marvel Champions, LotR LCG, WotR card game",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "tabletop"
   },
   {
    "name": "247 Checkers",
@@ -1589,7 +1624,8 @@
    "login": true,
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "tabletop"
   },
   {
    "name": "Nanagrams",
@@ -1773,7 +1809,8 @@
    "notes": "61 games incl. chess, Go, backgammon; share a link, no signup",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "PlayStrategy",
@@ -1786,13 +1823,14 @@
    "notes": "Chess, draughts, Go, backgammon and variants; free, open source",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "Rally the Troops",
    "url": "https://rally-the-troops.com/",
    "category": "board",
-   "players": "2",
+   "players": "varies",
    "mode": "async",
    "cost": "free",
    "provenance": "clone",
@@ -1800,7 +1838,8 @@
    "login": true,
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "Online Board Gamers",
@@ -1814,7 +1853,8 @@
    "login": true,
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "lidraughts",
@@ -1957,7 +1997,8 @@
    "notes": "11 games incl. Greed Island, Fakeypedia, Hive Mind; 4-letter code",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house"
   },
   {
    "name": "Greed Island",
@@ -1996,7 +2037,8 @@
    "notes": "19 originals: Imposter Word, Bomb Relay, Spectrum Shift",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house"
   },
   {
    "name": "Room For Games",
@@ -2009,7 +2051,8 @@
    "notes": "Who Am I?, Forbidden Words, Hangman; four languages",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house"
   },
   {
    "name": "BoardGameJoin",
@@ -2074,7 +2117,8 @@
    "notes": "50+ party games, 4-letter code, no signup; 1–12 seats by game",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "Juergen Koller games",
@@ -2087,7 +2131,8 @@
    "notes": "29 games, six-digit code, 12 languages, no account",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "Asobi Lounge",
@@ -2097,11 +2142,11 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "original",
-   "notes": "67 Japanese games: shogi, mahjong, go; 65 need no login",
-   "login": true,
+   "notes": "Shogi, mahjong, go and house card games. Game cards show whether signup is required",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "mixed"
   },
   {
    "name": "muta.pro",
@@ -2257,7 +2302,8 @@
    "notes": "Six games: trivia, Pictionary, Scattergories, Know Me Best",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "GHQ",
@@ -2287,18 +2333,14 @@
   },
   {
    "name": "War of the Ring (online)",
-   "url": "https://warofthering.online",
+   "url": "https://wotr.behindmedia.com/",
    "category": "board",
    "players": "2",
    "mode": "lobby",
    "cost": "free",
    "provenance": "clone",
    "notes": "WotR 2nd ed plus Lords of Middle-earth; bots, real-time or async",
-   "login": true,
-   "http": 200,
-   "status": "moved",
-   "last_checked": "2026-11-30",
-   "redirect": "behindmedia.com"
+   "login": true
   },
   {
    "name": "Tatane",
@@ -2498,7 +2540,8 @@
    "notes": "Prompt generators: Never Have I Ever, Would You Rather",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "tool"
   },
   {
    "name": "Jigoku Online (L5R LCG)",
@@ -2637,17 +2680,13 @@
   },
   {
    "name": "Dicey Deal",
-   "url": "https://kiraya.io",
+   "url": "https://diceydeal.com/",
    "category": "board",
    "players": "2+",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Property-trading original; rooms with friends",
-   "http": 200,
-   "status": "moved",
-   "last_checked": "2026-11-30",
-   "redirect": "diceydeal.com"
+   "notes": "Property-trading original; rooms with friends"
   },
   {
    "name": "Hanafuda Legends",
@@ -2688,7 +2727,8 @@
    "login": true,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "tabletop"
   },
   {
    "name": "Oust.gg",
@@ -2822,7 +2862,8 @@
    "notes": "40 two-player pass-and-play boards on one device",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "DUPE",
@@ -2852,17 +2893,14 @@
   },
   {
    "name": "Dots and Boxes (rooms)",
-   "url": "https://dots-and-boxes-game-three.vercel.app",
+   "url": "https://www.dotboxes.com/",
    "category": "board",
-   "players": "2",
+   "players": "2–6",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Rooms with real-time chat; board size options",
-   "http": 200,
-   "status": "moved",
-   "last_checked": "2026-11-30",
-   "redirect": "dotboxes.com"
+   "notes": "Private rooms with a join code. Choose the grid size",
+   "login": false
   },
   {
    "name": "Boardgamers.Space",
@@ -2982,7 +3020,8 @@
    "notes": "Each on their own phone, game up on the TV; several party games",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house"
   },
   {
    "name": "Party Game Hub",
@@ -2995,7 +3034,8 @@
    "notes": "Party games for teams; English and German",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog"
   },
   {
    "name": "OnePhone Party",
@@ -3008,7 +3048,8 @@
    "notes": "Pass-one-phone games; several modes, no install",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "house"
   },
   {
    "name": "Abstract Play",
@@ -3130,6 +3171,17 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Flip 7 (Board Game Arena)",
+   "url": "https://boardgamearena.com/gamepanel?game=flipseven",
+   "category": "board",
+   "players": "3–12",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "official",
+   "notes": "Free to host on BGA. Supports larger groups at one table",
+   "login": true
   }
  ],
  "dead": [
@@ -3764,22 +3816,22 @@
  ],
  "sdj2026": [
   {
-   "name": "JinxO",
+   "name": "Dito! (JinxO)",
    "award": "Spiel des Jahres",
    "where": null,
-   "note": "word association, 4–7"
+   "note": "Word association, 3–7 at the table"
   },
   {
    "name": "Rebirth",
    "award": "Kennerspiel",
    "where": null,
-   "note": "Knizia"
+   "note": "Tile placement, 2–4 at the table"
   },
   {
-   "name": "Moomoo Island",
+   "name": "Mookie Island (Die Insel der Mookies)",
    "award": "Kinderspiel",
    "where": null,
-   "note": "kids"
+   "note": "Two children, ages 4 and up"
   },
   {
    "name": "Take Time",
@@ -3818,82 +3870,152 @@
   "free": [
    {
     "name": "Yahtzee",
-    "plays": 18495442
+    "plays": 18495442,
+    "url": "https://boardgamearena.com/gamepanel?game=yatzy"
    },
    {
     "name": "6 nimmt!",
-    "plays": 9011727
+    "plays": 9011727,
+    "url": "https://boardgamearena.com/gamepanel?game=sechsnimmt"
    },
    {
     "name": "Connect 4",
-    "plays": 4744575
+    "plays": 4744575,
+    "url": "https://boardgamearena.com/gamepanel?game=connectfour"
    },
    {
     "name": "Flip 7",
-    "plays": 1861939
+    "plays": 1861939,
+    "url": "https://boardgamearena.com/gamepanel?game=flipseven"
    },
    {
     "name": "Battleships Pencil & Paper",
-    "plays": 733978
+    "plays": 733978,
+    "url": "https://boardgamearena.com/gamepanel?game=battleship"
    },
    {
     "name": "The Crew",
-    "plays": 567925
+    "plays": 567925,
+    "url": "https://boardgamearena.com/gamepanel?game=thecrew"
    },
    {
     "name": "No Thanks!",
-    "plays": 433947
+    "plays": 433947,
+    "url": "https://boardgamearena.com/gamepanel?game=nothanks"
    },
    {
     "name": "The Crew: Mission Deep Sea",
-    "plays": 347579
+    "plays": 347579,
+    "url": "https://boardgamearena.com/gamepanel?game=thecrewdeepsea"
    },
    {
     "name": "Flip 7: With A Vengeance",
-    "plays": 262252
+    "plays": 262252,
+    "url": "https://boardgamearena.com/gamepanel?game=flipsevenwithavengeance"
    },
    {
     "name": "Concept",
-    "plays": 165353
+    "plays": 165353,
+    "url": "https://boardgamearena.com/gamepanel?game=concept"
    },
    {
     "name": "The Fate of the Fellowship",
-    "plays": 63981
+    "plays": 63981,
+    "url": "https://boardgamearena.com/gamepanel?game=fateoffellowship"
    },
    {
     "name": "Dobble Connect",
-    "plays": 31231
+    "plays": 31231,
+    "url": "https://boardgamearena.com/gamepanel?game=dobbleconnect"
    }
   ],
   "premium": [
    {
     "name": "Splendor",
-    "plays": 11400530
+    "plays": 11400530,
+    "url": "https://boardgamearena.com/gamepanel?game=splendor"
    },
    {
     "name": "Ticket to Ride",
-    "plays": 18438957
+    "plays": 18438957,
+    "url": "https://boardgamearena.com/gamepanel?game=tickettoride"
    },
    {
     "name": "Carcassonne",
-    "plays": 15987221
+    "plays": 15987221,
+    "url": "https://boardgamearena.com/gamepanel?game=carcassonne"
    },
    {
     "name": "Sushi Go!",
-    "plays": 3959350
+    "plays": 3959350,
+    "url": "https://boardgamearena.com/gamepanel?game=sushigo"
    },
    {
     "name": "King of Tokyo",
-    "plays": 3056167
+    "plays": 3056167,
+    "url": "https://boardgamearena.com/gamepanel?game=kingoftokyo"
    },
    {
     "name": "Love Letter",
-    "plays": 940989
+    "plays": 940989,
+    "url": "https://boardgamearena.com/gamepanel?game=loveletter"
    },
    {
     "name": "For Sale",
-    "plays": 881299
+    "plays": 881299,
+    "url": "https://boardgamearena.com/gamepanel?game=forsale"
    }
-  ]
- }
+  ],
+  "checked_on": "2026-12-02"
+ },
+ "quick_picks": [
+  {
+   "url": "https://codenames.game/",
+   "situation": "Word clues for two teams",
+   "setup": "4+ in teams. Share the room link and use voice chat."
+  },
+  {
+   "url": "https://skribbl.io/",
+   "situation": "Drawing on a call",
+   "setup": "Create a private room with a nickname, then share the invite link."
+  },
+  {
+   "url": "https://flip7-digital.vercel.app",
+   "situation": "One device at the table",
+   "setup": "2–8 players. Start a round and pass the device."
+  },
+  {
+   "url": "https://www.dotboxes.com/",
+   "situation": "Quick strategy for two",
+   "setup": "Start a private game and share its code. The site supports up to six."
+  }
+ ],
+ "title_groups": [
+  {
+   "name": "Codenames",
+   "bgg": 178900,
+   "versions": [
+    "https://codenames.game/",
+    "https://www.horsepaste.com/"
+   ]
+  },
+  {
+   "name": "Flip 7",
+   "bgg": 420087,
+   "versions": [
+    "https://gamesnight.me/games/flip7",
+    "https://flip7cards.com/",
+    "https://flip7-digital.vercel.app",
+    "https://boardgamearena.com/gamepanel?game=flipseven"
+   ]
+  },
+  {
+   "name": "Wavelength",
+   "bgg": 262543,
+   "versions": [
+    "https://longwave.web.app/",
+    "https://wavelengthgame.app/"
+   ]
+  }
+ ]
 }
