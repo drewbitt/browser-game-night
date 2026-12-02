@@ -1,6 +1,17 @@
 {
  "games": [
   {
+   "name": "CheckersClub",
+   "url": "https://checkersclub.com/lobby",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "classic",
+   "notes": "American, Spanish, Brazilian and international. Casual invite links, bots and puzzles. Account for rated play",
+   "login": false
+  },
+  {
    "name": "Just One",
    "url": "https://just1.herokuapp.com/",
    "category": "word",

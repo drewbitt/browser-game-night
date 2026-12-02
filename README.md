@@ -2,7 +2,7 @@
 
 [![link probe](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml/badge.svg)](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml) [![CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)
 
-238 browser listings for game night in the room or on a call.
+239 browser listings for game night in the room or on a call.
 
 [Play tonight](#play-tonight) · [Find a title](#find-a-title) · [Browse games](#browse-games) · [Multi-game sites](#multi-game-sites) · [Virtual tables and tools](#virtual-tables-and-tools)
 
@@ -169,6 +169,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Blazing 8s](https://blaze-arena8.pages.dev/) | 2–6 | room link/code | classic rules | Crazy Eights with avatars and a room code; no login |
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | room link/code | adaptation | Unofficial table for the 2025 SdJ winner; co-op defusing |
 | [Boxcars (bgammon)](https://bgammon.org) | 2 | lobby | classic rules | Open-source backgammon; rated games, browser or app |
+| [CheckersClub](https://checkersclub.com/lobby) | 2 | lobby | classic rules | no signup · American, Spanish, Brazilian and international. Casual invite links, bots and puzzles. Account for rated play |
 | [Colonist](https://colonist.io/) | 4–8 | room link/code | adaptation | Catan with public matchmaking and friend rooms; 4–8 seats, no signup |
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | inspired | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Dicey Deal](https://diceydeal.com/) | 2–8 | room link/code | inspired | no signup · Property trading with custom deals and optional bots. Private rooms |
@@ -400,7 +401,7 @@ Selected titles from the [award jury](https://www.spiel-des-jahres.de/en/bestof2
 
 ## Reading the tables
 
-Link check 2026-11-30 · 228 HTTP 200 · 5 inconclusive · 5 older or unchecked.
+Link check 2026-11-30 · 228 HTTP 200 · 5 inconclusive · 6 older or unchecked.
 
 The weekly probe checks web responses. Dated browser notes describe what opened during manual review. The [archive](data/games.json) records excluded links and their latest probe results.
 
