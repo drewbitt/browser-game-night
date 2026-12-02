@@ -22,6 +22,7 @@ import urllib.request
 import urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "games.json"
@@ -79,7 +80,9 @@ def fetch(url: str, timeout: float, transport: str = "auto"):
             return r.status_code, r.text, str(r.url)
         except Exception:
             pass                      # one transport's quirk is not proof of death
-    r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout, context=CTX)
+    # iPhone requests to the App Store get an app-only redirect instead of the web listing.
+    headers = {} if urlsplit(url).hostname == "apps.apple.com" else UA
+    r = urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=timeout, context=CTX)
     return r.status, r.read(80000).decode("utf8", "ignore"), r.geturl()
 
 
@@ -153,11 +156,13 @@ def probe_rows(rows, key="url", timeout=20, workers=16, *, archived=False):
 def main(argv) -> int:
     data = json.loads(DATA.read_text())
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    checked_rows = [("", "url", data["games"])]
     counts = probe_rows(data["games"])
     for g in data["games"]:
         g["last_checked"] = today
     for key, field, workers in (("apps", "url", 8), ("sdj2026", "where", 4)):
         rows = [r for r in (data.get(key) or []) if r.get(field)]
+        checked_rows.append((key, field, rows))
         for status, n in probe_rows(rows, key=field, timeout=15, workers=workers).items():
             counts[f"{key}_{status}"] = n
     dead = data.get("dead") or []
@@ -169,10 +174,12 @@ def main(argv) -> int:
             counts[f"deadlist_{k}"] = v
     DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
     print(f"{today}: " + ", ".join(f"{k}={v}" for k, v in sorted(counts.items())))
-    for g in data["games"]:
-        if g["status"] not in ("ok",):
-            extra = f" -> {g['redirect']}" if g.get("redirect") else ""
-            print(f"  {g['status']:6} {g['http']:>3} {g['url']}{extra}")
+    for section, field, rows in checked_rows:
+        label = f"{section} " if section else ""
+        for row in rows:
+            if row["status"] != "ok":
+                extra = f" -> {row['redirect']}" if row.get("redirect") else ""
+                print(f"  {label}{row['status']:6} {row['http']:>3} {row[field]}{extra}")
     if "--dead" in argv:
         for d in dead:
             if d["probe"]["status"] == "ok" and d["status"] not in ("dupe", "solo"):

@@ -109,7 +109,7 @@ if out:
     for line in out.splitlines():
         if line.startswith("## Apps"):
             break
-        if line.startswith(("| Game | Players |", "| Site | Library |", "| Site | Notes |")):
+        if line.startswith(("| Game | Players |", "| Site | Common setup |", "| Site | Notes |")):
             width = line.count("|")
             continue
         if line.startswith("|---"):

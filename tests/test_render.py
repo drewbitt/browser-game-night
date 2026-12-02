@@ -27,7 +27,8 @@ data = {
          "status": "ok", "last_checked": "2026-11-28"},
         {"name": "Uncertain", "url": "https://f.example/", "category": "party", "players": "2–4",
          "mode": "room", "cost": "free", "provenance": "original", "notes": "bot wall",
-         "status": "flaky", "last_checked": "2026-11-28"},
+         "status": "flaky", "last_checked": "2026-11-28",
+         "link_review": {"date": "2026-11-29", "finding": "Lobby opened in browser"}},
         {"name": "Never Probed", "url": "https://b.example/", "category": "word", "players": "2+",
          "mode": "room", "cost": "free", "provenance": "clone", "notes": "no last_checked"},
         {"name": "Orphan", "url": "https://c.example/", "category": "typo-category", "players": "2+",
@@ -70,6 +71,8 @@ check("unknown category does not vanish silently", "Orphan" not in out1)
 inconclusive = [line for line in out1.splitlines() if line.startswith(("| [Flaky App]", "| [Uncertain]"))]
 check("shows inconclusive app and game checks",
       len(inconclusive) == 2 and all("**link check inconclusive**" in line for line in inconclusive))
+check("shows manual observations alongside the separate probe result",
+      any("Lobby opened in browser on 2026-11-29" in line for line in inconclusive))
 check("link summary distinguishes 200, inconclusive and unchecked",
       "Link check 2026-11-28 · 1 HTTP 200 · 1 inconclusive · 4 older or unchecked." in out1)
 
@@ -82,7 +85,7 @@ check("same-title versions render together with the BGG entry",
 sites = out1.split("## Multi-game sites")[1].split("## Virtual tables and tools")[0]
 tables = out1.split("## Virtual tables and tools")[1].split("## Apps")[0]
 check("a catalog uses per-title seating and house games have a distinct label",
-      "| House games |" in sites and "| Game catalog |" in sites and "1–20" not in sites)
+      "### House games" in sites and "### Game catalogs" in sites and "1–20" not in sites)
 check("virtual tabletop appears with tools", "[Card Table]" in tables and "[Card Table]" not in sites)
 
 import re as _re

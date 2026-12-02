@@ -78,6 +78,9 @@ srv2.server_close()
 check("connection refused", verify.probe(f"http://127.0.0.1:{dead_port}/", timeout=3)[0], "dead")
 with patch.object(verify, "fetch", side_effect=gaierror(EAI_NONAME, "Name or service not known")):
     check("bad domain", verify.probe("https://bad.example/")[0], "dead")
+with patch.object(verify.urllib.request, "urlopen") as urlopen:
+    verify.fetch("https://apps.apple.com/us/app/example/id123", timeout=5, transport="urllib")
+    check("App Store probe skips the iPhone user agent", urlopen.call_args.args[0].get_header("User-agent"), None)
 
 archive = [{"url": base + "/ok", "why": "same rules as the main entry", "status": "dupe",
             "probe": {"status": "moved", "http": 200, "redirect": "old.example"}}]

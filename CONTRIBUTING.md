@@ -28,7 +28,7 @@ commits the result. The probe fills in `last_checked`.
 | `players` | `varies`, `2`, `2+`, `2–8`, `3–12+` | en dash, no spaces |
 | `mode` | `room` `screen` `one-screen` `lobby` `async` | see below |
 | `cost` | `free` or anything else | anything else renders a paid-tier tag |
-| `provenance` | `official` `clone` `original` | |
+| `provenance` | `official` `adaptation` `classic` `inspired` `original` `unknown` | game origin or rules. Library rows display `site_kind` |
 | `notes` | text, 130 chars | what it is, in one clause; no pipes, no newlines |
 | `login` | `true`, `false` or omitted | required, verified optional, or unrecorded. Describe host and guest differences in notes |
 
@@ -60,6 +60,13 @@ language options, player capacity or pass-and-play. Put the difference in the
 version's notes. Related games with materially different rules can have their
 own entries.
 
+Use the publisher's site, developer credits or rules to choose a provenance
+label. `official` requires a publisher or licensed release. Use `adaptation`
+for a version of a specific game and `inspired` for a distinct game that borrows
+ideas or mechanics. `classic` covers long-established rules such as backgammon
+or charades. `original` means the game originated as a browser title.
+Use `unknown` when the relationship is unclear.
+
 ### Modes
 
 - `room`: everyone on their own device, joined by a code or link. The default.
@@ -89,6 +96,10 @@ Add the URL to `dead` in `data/games.json` with a `why` and a `status` from
 probe saves the latest link check under `probe`. The top-level status records
 the decision to exclude the site. For an existing listing, record a replacement
 in its notes so readers can find another way to play.
+
+When reviewing an inconclusive link, add an optional `link_review` with the
+`date` and a short `finding` such as “Lobby opened in browser.” A loaded page,
+a created room, and a successful guest join are different observations.
 
 ## License
 

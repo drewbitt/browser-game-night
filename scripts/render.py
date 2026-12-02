@@ -17,7 +17,7 @@ CATS = [
     ("platform", "Platforms"),
 ]
 SITE_KINDS = {
-    "catalog": "Game catalog",
+    "catalog": "Game catalogs",
     "house": "House games",
     "mixed": "House games and adaptations",
     "community": "Community-made games",
@@ -29,7 +29,15 @@ TOOL_KINDS = {"tabletop", "tool"}
 # public matchmaking, turn-based
 MODE = {"room": "room link/code", "screen": "screen + phones", "one-screen": "one device",
         "lobby": "lobby", "async": "async"}
-PROV = {"official": "official", "clone": "clone", "original": "original"}
+PROV = {
+    "official": "official",
+    "adaptation": "adaptation",
+    "clone": "adaptation",
+    "classic": "classic rules",
+    "inspired": "inspired",
+    "original": "browser original",
+    "unknown": "unconfirmed",
+}
 UNAVAILABLE = {"dead", "hijack", "closed"}
 
 
@@ -53,6 +61,8 @@ def status_note(row) -> str:
     status = row.get("status")
     if status == "moved":
         return f"**redirects** to {row.get('redirect', 'another domain')}"
+    if status == "flaky" and (review := row.get("link_review")):
+        return f"**link check inconclusive** · {review['finding']} on {review['date']}"
     return {
         "dead": "**unreachable**",
         "hijack": "**possibly repurposed**",
@@ -161,12 +171,16 @@ def main() -> None:
         out.append("")
     if sites:
         out += ['<a name="platforms"></a>', "", "## Multi-game sites", "",
-                "Pick a title on the site to check seats, signup and price.", "",
-                "| Site | Library | Common setup | Notes |", "|---|---|---|---|"]
-        for g in sorted(sites, key=lambda g: (g.get("status") in UNAVAILABLE, g["name"].lower())):
-            out.append(f"| {listing_link(g)} | {SITE_KINDS[site_kind(g)]} | {cell(play_mode(g))} | "
-                       f"{cell(listing_notes(g))} |")
-        out += ["", "For more places to play, browse the "
+                "Pick a title on the site to check seats, signup and price.", ""]
+        for kind, heading in SITE_KINDS.items():
+            rows = [g for g in sites if site_kind(g) == kind]
+            if not rows:
+                continue
+            out += [f"### {heading}", "", "| Site | Common setup | Notes |", "|---|---|---|"]
+            for g in sorted(rows, key=lambda g: (g.get("status") in UNAVAILABLE, g["name"].lower())):
+                out.append(f"| {listing_link(g)} | {cell(play_mode(g))} | {cell(listing_notes(g))} |")
+            out.append("")
+        out += ["For more places to play, browse the "
                 "[BoardGameGeek directory](https://boardgamegeek.com/wiki/page/on-line_games) or look up "
                 "a title in [BoardGameHelpers](https://www.boardgamehelpers.com/OnlineGameCatalogue.aspx).", ""]
     if tables:
@@ -217,9 +231,9 @@ def main() -> None:
 
     out += ["## Reading the tables", ""]
     if summary := probe_summary(games):
-        out += [summary, "", "The weekly probe checks web responses. Playing a game requires a "
-                "separate room check. The [archive](data/games.json) records excluded links and "
-                "their latest probe results.", ""]
+        out += [summary, "", "The weekly probe checks web responses. Dated browser notes describe "
+                "what opened during manual review. The [archive](data/games.json) records excluded "
+                "links and their latest probe results.", ""]
     out += ["**Players** uses the browser version's count. A plus sign gives a minimum or an open "
             "upper end. `varies` means the count depends on the title or settings.", "",
             "- **Room link/code** means everyone joins from their own device.",
@@ -227,11 +241,14 @@ def main() -> None:
             "- **One device** means you pass around or share a single screen.",
             "- **Lobby** means you can find a public table or opponent.",
             "- **Async** means you can take turns on your own time.", "",
-            "`Type` is where the build came from. **official** is the publisher's own, **clone** "
-            "reimplements someone else's design, and **original** was made for that one site.", "",
+            "**Type** describes the game or its relationship to an existing title. **Official** covers "
+            "publisher releases and licensed versions. **Adaptation** implements a specific game. "
+            "**Classic rules** covers established games such as chess and Dots and Boxes. **Inspired** "
+            "uses familiar ideas with meaningful changes. **Browser original** is a game created for "
+            "the web. **Unconfirmed** means the relationship is unclear.", "",
             "## Adding a game", "",
             "See [Contributing](CONTRIBUTING.md) to add a game, a site or another way to play a title.", "",
-            "The list is CC0. The games are not: every link belongs to whoever runs it.", ""]
+            "The directory is licensed under [CC0](LICENSE). Linked games belong to their respective owners.", ""]
     (ROOT / "README.md").write_text("\n".join(out) + "\n")
     print(f"README.md: {len(games)} browser listings ({ok} ok)")
 

@@ -76,6 +76,10 @@ def main() -> int:
         kind = g.get("site_kind")
         if kind is not None and (not isinstance(kind, str) or kind not in render.SITE_KINDS):
             err(f"{n}: unknown site_kind {kind!r}")
+        review = g.get("link_review")
+        if review is not None and (not isinstance(review, dict) or not review.get("finding")
+                                   or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(review.get("date")))):
+            err(f"{n}: link_review needs a date and finding")
 
     direct_urls = {g.get("url") for g in games if render.site_kind(g) is None}
     for pick in data.get("quick_picks") or []:
@@ -134,7 +138,9 @@ def main() -> int:
         for x in bga.get(bucket) or []:
             if not x.get("name"):
                 err(f"bga.{bucket}: entry without a name")
-            if x.get("url") and not str(x["url"]).startswith("https://boardgamearena.com/gamepanel?game="):
+            if x.get("url") and not re.fullmatch(
+                r"https://(?:[a-z0-9-]+\.)?boardgamearena\.com/gamepanel\?game=[a-z0-9]+", str(x["url"])
+            ):
                 err(f"bga.{bucket}: expected a direct Board Game Arena game link")
 
     if errors:
