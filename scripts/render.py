@@ -105,6 +105,44 @@ def render_title_groups(titles, by_url):
     return out
 
 
+def render_browse(direct, sites):
+    """Give each listing one table row and link to it from its other genres."""
+    sections = []
+    headings = []
+    related = sorted(
+        (g for g in direct if g.get("genres") and g.get("status") in (None, "ok")),
+        key=lambda g: g["name"].casefold(),
+    )
+    catalogs = sorted(
+        (g for g in sites if g.get("genres") and g.get("status") in (None, "ok")),
+        key=lambda g: g["name"].casefold(),
+    )
+    for key, title in CATS:
+        rows = [g for g in direct if g["category"] == key]
+        related_links = [listing_link(g) for g in related
+                         if g["category"] != key and key in g["genres"]]
+        site_links = [listing_link(g) for g in catalogs if key in g["genres"]]
+        if not (rows or related_links or site_links):
+            continue
+        headings.append(link(title, "#" + title.lower().replace(" ", "-")))
+        sections += [f"### {title}", ""]
+        if related_links:
+            sections += ["**Also play** · " + " · ".join(related_links), ""]
+        if site_links:
+            label = "multi-game site" if len(site_links) == 1 else "multi-game sites"
+            sections += ["<details>", f"<summary>Browse {len(site_links)} {label}</summary>", "",
+                         " · ".join(site_links), "", "</details>", ""]
+        if rows:
+            sections += ["| Game | Players | How | Type | Notes |", "|---|---|---|---|---|"]
+            for g in sorted(rows, key=lambda g: (g.get("status") in UNAVAILABLE, g["name"].lower())):
+                sections.append(f"| {listing_link(g)} | {cell(g['players'])} | {cell(play_mode(g))} | "
+                                f"{cell(PROV.get(g['provenance'], g['provenance']))} | {cell(listing_notes(g))} |")
+            sections.append("")
+    if not sections:
+        return []
+    return ["## Browse games", "", " · ".join(headings), ""] + sections
+
+
 def probe_summary(games) -> str:
     checked = max((g["last_checked"] for g in games if g.get("last_checked")), default="")
     if not checked:
@@ -134,6 +172,7 @@ def main() -> None:
     direct = [g for g in games if site_kind(g) is None]
     sites = [g for g in games if site_kind(g) is not None and site_kind(g) not in TOOL_KINDS]
     tables = [g for g in games if site_kind(g) in TOOL_KINDS]
+    browse = render_browse(direct, sites)
     picks = [(p, by_url[p["url"]]) for p in (data.get("quick_picks") or [])
              if by_url[p["url"]].get("status") in (None, "ok")]
     titles = data.get("title_groups") or []
@@ -145,7 +184,7 @@ def main() -> None:
     sections = [
         (picks, "Play tonight", "#play-tonight"),
         (titles, "Find a title", "#find-a-title"),
-        (direct, "Browse games", "#browse-games"),
+        (browse, "Browse games", "#browse-games"),
         (sites, "Multi-game sites", "#multi-game-sites"),
         (tables, "Virtual tables and tools", "#virtual-tables-and-tools"),
     ]
@@ -157,18 +196,7 @@ def main() -> None:
         out.append("")
     if titles:
         out += render_title_groups(titles, by_url)
-    if direct:
-        out += ["## Browse games", ""]
-    for key, title in CATS:
-        rows = [g for g in direct if g["category"] == key]
-        if not rows:
-            continue
-        rows.sort(key=lambda g: (g.get("status") in UNAVAILABLE, g["name"].lower()))
-        out += [f"### {title}", "", "| Game | Players | How | Type | Notes |", "|---|---|---|---|---|"]
-        for g in rows:
-            out.append(f"| {listing_link(g)} | {cell(g['players'])} | {cell(play_mode(g))} | "
-                       f"{cell(PROV.get(g['provenance'], g['provenance']))} | {cell(listing_notes(g))} |")
-        out.append("")
+    out += browse
     if sites:
         out += ['<a name="platforms"></a>', "", "## Multi-game sites", "",
                 "Pick a title on the site to check seats, signup and price.", ""]

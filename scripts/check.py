@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import render  # noqa: E402
 
 CATS = {c for c, _ in render.CATS}
+GENRES = CATS - {"platform"}
 MODES = set(render.MODE)
 PROVS = set(render.PROV)
 PLAYERS = re.compile(r"^(?:varies|\d+|\d+\+|\d+[–-]\d+\+?|—)$")
@@ -76,6 +77,15 @@ def main() -> int:
         kind = g.get("site_kind")
         if kind is not None and (not isinstance(kind, str) or kind not in render.SITE_KINDS):
             err(f"{n}: unknown site_kind {kind!r}")
+        genres = g.get("genres", [])
+        if (not isinstance(genres, list)
+                or any(not isinstance(genre, str) or genre not in GENRES for genre in genres)
+                or len(set(genres)) != len(genres)):
+            err(f"{n}: genres must be a list of distinct gameplay categories")
+        elif render.site_kind(g) is None and g.get("category") in genres:
+            err(f"{n}: genres lists the additional categories for a direct game")
+        elif genres and isinstance(kind, str) and kind in render.TOOL_KINDS:
+            err(f"{n}: genres applies to games and playable catalogs")
         review = g.get("link_review")
         if review is not None and (not isinstance(review, dict) or not review.get("finding")
                                    or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(review.get("date")))):

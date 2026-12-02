@@ -23,7 +23,8 @@ commits the result. The probe fills in `last_checked`.
 |---|---|---|
 | `name` | text, 44 chars | the game, not the site, except on platform rows |
 | `url` | http(s) | the thing you would send a friend |
-| `category` | `word` `drawing` `deduction` `party` `board` `platform` | gameplay category or platform |
+| `category` | `word` `drawing` `deduction` `party` `board` `platform` | primary gameplay category, or `platform` for a site or tool |
+| `genres` | optional list of gameplay categories | additional genres for a game, or genres offered by a library |
 | `site_kind` | `catalog` `house` `mixed` `community` `tabletop` `tool` | for multi-game sites and tools |
 | `players` | `varies`, `2`, `2+`, `2–8`, `3–12+` | en dash, no spaces |
 | `mode` | `room` `screen` `one-screen` `lobby` `async` | see below |
@@ -39,13 +40,19 @@ commits the result. The probe fills in `last_checked`.
 - `deduction`: hidden roles. Someone at the table is lying about who they are.
 - `party` covers prompts, trivia and social games.
 - `board` covers tabletop, card and strategy games.
-- `platform` is for catalogs without a single gameplay category.
+- `platform` is for libraries and tools.
 
 Use `site_kind` when the link opens a library or tool. Use `catalog` for a library
 of familiar or licensed titles, `house` for a site's own game lineup, `mixed`
 for both, and `community` for games built and shared by users. Use `tabletop`
 for a shared table or simulator, and `tool` for helpers such as prompt
 generators. A game page on a larger site can still be a direct game entry.
+
+Use `genres` to link a game from another category when that activity is central
+to its rules. For a library, check its public game list and tag the genres
+represented by playable titles. Name representative titles in `notes` when that
+helps readers choose a site. Each listing has one full row, and the genre
+sections link to additional relevant games and libraries.
 
 ### Quick picks and versions
 

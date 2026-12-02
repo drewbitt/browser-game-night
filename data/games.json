@@ -115,7 +115,10 @@
    "notes": "Taboo, charades and password rounds; 4-letter code",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "party"
+   ]
   },
   {
    "name": "Internet Scrabble Club",
@@ -264,7 +267,10 @@
    "notes": "Impostor drawing, ~4 min rounds, QR join",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "deduction"
+   ]
   },
   {
    "name": "Traitors",
@@ -355,7 +361,10 @@
    "notes": "Coup, share code",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Secret Hitler (ethanl)",
@@ -401,35 +410,49 @@
   {
    "name": "Table Party",
    "url": "https://tableparty.io/",
-   "category": "party",
+   "category": "platform",
    "players": "1–100",
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Game cards show seats and time. Spectrum and Scribble Race list up to 100 seats. Channel Surf lists 30",
+   "notes": "Word Grid, Undercover, Lucky Seven and Channel Surf (up to 30). Scribble Race and Spectrum seat up to 100",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Rocketcrab",
    "url": "https://rocketcrab.com/",
-   "category": "party",
+   "category": "platform",
    "players": "2+",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Play community party games or build and share your own in Nova",
+   "notes": "Drawphone, Codewords, Avalon, Love Letter and trivia. Browse games or build and share one in Nova",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "community"
+   "site_kind": "community",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "GameBuddies",
    "url": "https://gamebuddies.io/",
-   "category": "party",
+   "category": "platform",
    "players": "2+",
    "mode": "room",
    "cost": "free",
@@ -438,12 +461,18 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "mixed"
+   "site_kind": "mixed",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party"
+   ]
   },
   {
    "name": "Twentyroll",
    "url": "https://twentyroll.com/",
-   "category": "party",
+   "category": "platform",
    "players": "2–12",
    "mode": "room",
    "cost": "free+paid",
@@ -452,7 +481,12 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "house"
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "deduction",
+    "party"
+   ]
   },
   {
    "name": "GamingCouch",
@@ -472,16 +506,20 @@
   {
    "name": "Tavernly",
    "url": "https://tavernly.io/",
-   "category": "board",
+   "category": "platform",
    "players": "1–8",
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Familiar games with rooms and bots. Seats depend on the title",
+   "notes": "Familiar board games and Quillery, a word-tile game. Private rooms and bots. Seats vary",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "board"
+   ]
   },
   {
    "name": "Bomb Busters table",
@@ -579,16 +617,23 @@
   {
    "name": "Gidd.io",
    "url": "https://gidd.io",
-   "category": "board",
+   "category": "platform",
    "players": "2–8",
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "UNO, Yahtzee, Categories, GeoGuess; room codes",
+   "notes": "Crazy Eights, Yatzy, Categories, Werewolf, Guess Drawing and GeoClash. Create a lobby and pick a game",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Deck of Cards",
@@ -644,7 +689,13 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": true
+   "login": true,
+   "genres": [
+    "word",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Yucata",
@@ -825,7 +876,7 @@
   {
    "name": "Blip Party",
    "url": "https://www.blipparty.com/",
-   "category": "party",
+   "category": "platform",
    "players": "1–8",
    "mode": "screen",
    "cost": "free",
@@ -835,7 +886,13 @@
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "house",
-   "login": false
+   "login": false,
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party"
+   ]
   },
   {
    "name": "Game Night",
@@ -859,17 +916,24 @@
   {
    "name": "Boardly",
    "url": "https://boardly.online/",
-   "category": "party",
+   "category": "platform",
    "players": "1–16",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Guest rooms by link. Each game lists seats and time, including 3–10 and about 10 min for Guess the Spy",
+   "notes": "Guess the Spy, Alias, Sketch & Guess and Yahtzee. Guest rooms by link. Game cards show seats and time",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "mixed",
-   "login": false
+   "login": false,
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "PLAYROOM",
@@ -888,16 +952,22 @@
   {
    "name": "Slorp",
    "url": "https://slorp.net/",
-   "category": "party",
+   "category": "platform",
    "players": "1–10",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "11 games: 3 party, 4 for two, 3 action; no accounts",
+   "notes": "Odd Duck, Catsup and Smart Cookies for groups. Draw My Words and One-Word Clues for two",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "house"
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party"
+   ]
   },
   {
    "name": "LanPlay",
@@ -916,7 +986,7 @@
   {
    "name": "SpyPals",
    "url": "https://spypals.com/",
-   "category": "deduction",
+   "category": "platform",
    "players": "3–12",
    "mode": "room",
    "cost": "free",
@@ -925,7 +995,11 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "house"
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "deduction"
+   ]
   },
   {
    "name": "Sus Party",
@@ -1065,16 +1139,21 @@
   {
    "name": "netgames.io",
    "url": "https://netgames.io/games/",
-   "category": "deduction",
+   "category": "platform",
    "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "7 games: Werewolf 3–21, Avalon 5–10, Secret Sith 5–10, Spyfall, Codewords, Enigma, Love Letter 2–4",
+   "notes": "One Night Ultimate Werewolf 3–29, Avalon 5–10, Codewords 4+, Love Letter 2–4 and three more",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "deduction",
+    "board"
+   ]
   },
   {
    "name": "Flip 7 (rooms and bots)",
@@ -1132,17 +1211,18 @@
    "last_checked": "2026-11-30"
   },
   {
-   "name": "FateRound",
+   "name": "Wordle (FateRound)",
    "url": "https://fateround.com/games/wordle",
    "category": "word",
-   "players": "2+",
+   "players": "1–20",
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Wordle race and other room-code word games",
+   "notes": "Race through the same set of Wordle puzzles. Friends join by room code",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Casual Arena",
@@ -1200,7 +1280,10 @@
    "login": false,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "word"
+   ]
   },
   {
    "name": "Herd Games",
@@ -1296,7 +1379,7 @@
   {
    "name": "PlayNinja",
    "url": "https://playninja.co/games",
-   "category": "party",
+   "category": "platform",
    "players": "2–30",
    "mode": "room",
    "cost": "free",
@@ -1305,12 +1388,19 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "house"
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "GameWave",
    "url": "https://gamewave.fun/",
-   "category": "party",
+   "category": "platform",
    "players": "2–10",
    "mode": "room",
    "cost": "free",
@@ -1319,7 +1409,13 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Cards Against Formality",
@@ -1509,7 +1605,7 @@
   {
    "name": "Huddle",
    "url": "https://www.huddlenight.com/games",
-   "category": "party",
+   "category": "platform",
    "players": "2–12",
    "mode": "room",
    "cost": "free",
@@ -1518,7 +1614,12 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "deduction",
+    "party"
+   ]
   },
   {
    "name": "Clocktower Online",
@@ -1810,12 +1911,12 @@
   {
    "name": "Decryptr",
    "url": "https://www.decryptr.io/",
-   "category": "deduction",
+   "category": "word",
    "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Enter a nickname, then share the game's invite link. Play in two teams with voice chat separately",
+   "notes": "Decrypto clue game for two teams. Enter a nickname and share the link. Use separate team voice chats",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
@@ -1850,7 +1951,7 @@
   {
    "name": "boardgames.zone",
    "url": "https://boardgames.zone/",
-   "category": "board",
+   "category": "platform",
    "players": "2–8",
    "mode": "room",
    "cost": "free",
@@ -1859,7 +1960,11 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "board"
+   ]
   },
   {
    "name": "PlayStrategy",
@@ -1981,7 +2086,10 @@
    "notes": "Everyone shares the secret word but the chameleon",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "deduction"
+   ]
   },
   {
    "name": "Imposter",
@@ -1994,7 +2102,10 @@
    "notes": "Secret word, clues, one player bluffing; room codes, up to 20",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "deduction"
+   ]
   },
   {
    "name": "Crosswords Arena",
@@ -2078,7 +2189,7 @@
   {
    "name": "OnlineParty.Games",
    "url": "https://onlineparty.games/play",
-   "category": "party",
+   "category": "platform",
    "players": "2–16",
    "mode": "room",
    "cost": "free",
@@ -2087,12 +2198,19 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "site_kind": "house"
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Room For Games",
    "url": "https://roomforgames.com/",
-   "category": "party",
+   "category": "platform",
    "players": "2–20",
    "mode": "room",
    "cost": "free",
@@ -2101,7 +2219,13 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "site_kind": "house"
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "drawing",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "BoardGameJoin",
@@ -2111,10 +2235,17 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "147 games — 97 board, 30 card — 6-char code, no account",
+   "notes": "Board and card classics, drawing telephone and Werewolf. Six-character invite code, no signup",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Board Game Universe",
@@ -2124,29 +2255,40 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "40+ card and board classics, chat, no signup; 1–6 by game",
+   "notes": "Board and card classics, Word Tiles and Word Battle. Guest rooms and table chat",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "word",
+    "board"
+   ]
   },
   {
    "name": "Boardit",
    "url": "https://playboardit.com/",
-   "category": "party",
+   "category": "platform",
    "players": "2+",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Property Rush, Trivia Tavern, Ludo, Who's the Spy; 5-char code",
+   "notes": "Property Rush, Trivia Tavern, Ludo, Who's the Spy and Draw and Guess. Five-character codes",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "site_kind": "mixed"
+   "site_kind": "mixed",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Game Night Central",
    "url": "https://gamenightcentral.net/",
-   "category": "party",
+   "category": "platform",
    "players": "1–12",
    "mode": "room",
    "cost": "free",
@@ -2155,12 +2297,19 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Juergen Koller games",
    "url": "https://games.juergenkoller.software/",
-   "category": "party",
+   "category": "platform",
    "players": "2+",
    "mode": "room",
    "cost": "free",
@@ -2169,7 +2318,14 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Asobi Lounge",
@@ -2188,16 +2344,19 @@
   },
   {
    "name": "muta.pro",
-   "url": "https://muta.pro/",
+   "url": "https://muta.pro/en/",
    "category": "platform",
-   "players": "2–5",
+   "players": "varies",
    "mode": "lobby",
    "cost": "free",
    "provenance": "original",
-   "notes": "30 games: durak, chess, backgammon, mafia; six languages",
-   "status": "ok",
-   "http": 200,
-   "last_checked": "2026-11-30"
+   "notes": "Mafia (6–16), Alias and Charades (4–16), and board and card classics. English catalog",
+   "genres": [
+    "word",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "LexiClash",
@@ -2236,7 +2395,12 @@
    "notes": "Secret Hitler, Obshyr, Canard; room codes, no signup; 2–10 by game",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Little Golem",
@@ -2267,15 +2431,21 @@
   {
    "name": "Bluffdeck",
    "url": "https://bluffdeck.vercel.app/",
-   "category": "party",
-   "players": "3–12",
+   "category": "platform",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
-   "provenance": "original",
-   "notes": "QR code instead of a room code; imposter prompts, votes",
+   "provenance": "adaptation",
+   "notes": "Imposter, Mafia, Who Said That? and Most Likely. Share the room code or QR link",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "deduction",
+    "party"
+   ]
   },
   {
    "name": "Orcade",
@@ -2285,10 +2455,13 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Mini-game gauntlet on a timer; create or join a room",
+   "notes": "Timed mini-games include Draw Flaw, a draw-and-guess round. Create or join a room",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "drawing"
+   ]
   },
   {
    "name": "Flying Kings Draughts",
@@ -2332,7 +2505,7 @@
   {
    "name": "GoTrivia",
    "url": "https://gotrivia.org/",
-   "category": "party",
+   "category": "platform",
    "players": "2+",
    "mode": "room",
    "cost": "free",
@@ -2341,7 +2514,12 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "drawing",
+    "party"
+   ]
   },
   {
    "name": "GHQ",
@@ -2717,7 +2895,7 @@
   {
    "name": "HopLobby",
    "url": "https://hoplobby.com",
-   "category": "party",
+   "category": "platform",
    "players": "2+",
    "mode": "room",
    "cost": "free",
@@ -2726,7 +2904,12 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "house"
+   "site_kind": "house",
+   "genres": [
+    "drawing",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Dicey Deal",
@@ -3061,7 +3244,7 @@
   {
    "name": "Join Me Games",
    "url": "https://joinme.games",
-   "category": "party",
+   "category": "platform",
    "players": "2+",
    "mode": "screen",
    "cost": "free",
@@ -3070,26 +3253,38 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "house"
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "drawing",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Party Game Hub",
    "url": "https://partygamehub.app",
-   "category": "party",
+   "category": "platform",
    "players": "2+",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Party games for teams; English and German",
+   "notes": "Meme games, trivia, Word Spy and Draw & Pass. Five languages, no signup",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party"
+   ]
   },
   {
    "name": "OnePhone Party",
    "url": "https://onephone.party",
-   "category": "party",
+   "category": "platform",
    "players": "2+",
    "mode": "one-screen",
    "cost": "free",
@@ -3098,7 +3293,12 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "house"
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "deduction",
+    "party"
+   ]
   },
   {
    "name": "Abstract Play",
@@ -3219,7 +3419,12 @@
    "notes": "42 games: chess, Go, gin rummy, trivia, word races; tournaments",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "word",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Flip 7 (Board Game Arena)",
@@ -3235,14 +3440,20 @@
   {
    "name": "Doot",
    "url": "https://doot.games/",
-   "category": "party",
+   "category": "platform",
    "players": "varies",
    "mode": "screen",
    "cost": "free",
    "provenance": "original",
    "site_kind": "community",
-   "notes": "Trivia, prompts and creator-made games. Host on a shared screen. Phones join by code or QR",
-   "login": false
+   "notes": "Doodle Chain, Faker, Categories, trivia and community games. Shared screen with code or QR join",
+   "login": false,
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party"
+   ]
   },
   {
    "name": "GuessSong",
