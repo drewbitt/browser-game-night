@@ -2,7 +2,7 @@
 
 [![link probe](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml/badge.svg)](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml) [![CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)
 
-239 browser listings for game night in the room or on a call.
+243 browser listings for game night in the room or on a call.
 
 [Play tonight](#play-tonight) · [Find a title](#find-a-title) · [Browse games](#browse-games) · [Multi-game sites](#multi-game-sites) · [Virtual tables and tools](#virtual-tables-and-tools)
 
@@ -39,7 +39,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 <summary>Flip 7 · 4 versions</summary>
 
 - [Flip 7 (room codes)](https://gamesnight.me/games/flip7) · 2–7 players · room link/code · no signup · Private multiplayer or solo against bots. Share a link or room code
-- [Flip 7 (rooms and bots)](https://flip7cards.com/) · 2–8 players · room link/code · no signup · Rooms for up to 8 with a shareable link. Also has local play and solo AI
+- [Flip 7 (rooms and bots)](https://flip7cards.com/) · 2–8 players · room link/code · no signup · Live rooms for up to eight by link or code. Also local play and solo AI. Site estimates about 5 min
 - [Flip 7 (pass & play)](https://flip7-digital.vercel.app) · 2–8 players · one device · no signup · Pass one device, first to 200 points
 - [Flip 7 (Board Game Arena)](https://boardgamearena.com/gamepanel?game=flipseven) · 3–12 players · lobby · needs an account · Free to host on BGA. Supports larger groups at one table
 
@@ -51,7 +51,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 <summary>Wavelength · 2 versions</summary>
 
 - [Longwave](https://longwave.web.app/) · 2+ players · room link/code · no signup · Real-time Wavelength. Each player joins the room link and can use voice chat
-- [Wavelength Game](https://wavelengthgame.app/) · 2+ players · one device · no signup · Pass one device. Two-player co-op or teams of four or more people total
+- [Wavelength Game](https://wavelengthgame.app/) · 2+ players · one device · no signup · Pass one device. Two-player co-op or teams of four or more. Site estimates 10–15 min
 
 [BoardGameGeek entry](https://boardgamegeek.com/boardgame/262543)
 
@@ -79,7 +79,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Letter Jam (official)](https://letterjam.game/) | 2–6 | room link/code | official | Co-op word building by CGE |
 | [LexiClash](https://lexiclash.live/) | 2+ | room link/code | inspired | 60-second Boggle races, six languages, room codes |
 | [Lexulous](https://lexulous.com/) | 2–4 | async | inspired | Scrabble-style, turn by turn or by email |
-| [Nanagrams](https://nanagrams.io/) | 2–8 | room link/code | adaptation | Bananagrams; up to 8 with voice chat, no sign-up |
+| [Nanagrams](https://nanagrams.io/) | 2–8 | room link/code | inspired | no signup · Bananagrams-style tile racing. Private rooms for up to eight with voice chat. Optional account saves stats |
 | [One Word](https://oneword.games/) | 3–7 | room link/code | adaptation | Just One, cleaner UI |
 | [Planet Crossword](https://hovercats.gg/) | 2+ | room link/code | browser original | Collaborative crossword; free to play |
 | [PlayScrabble](https://playscrabble.com/) | 2–4 | room link/code | official | Licensed Scopely browser game. Play friends, strangers or the computer |
@@ -96,17 +96,19 @@ Open a title to compare browser versions. Player counts and setup are per versio
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
-| [Broken Picturephone](https://www.brokenpicturephone.com/) | varies | room link/code | inspired | Draw-and-caption books; name plus room code, no account |
+| [Broken Picturephone](https://www.brokenpicturephone.com/) | varies | room link/code | inspired | no signup · Draw-and-caption books. Enter a name and room code. The host admits players from a waitlist |
+| [Depixtion](https://depixtion.pages.dev/) | 2+ | one device | inspired | no signup · Draw and guess on a shared pixel grid. Add custom words and an optional round timer |
 | [DoodleGuesser](https://doodleguesser.com/) | 2–8 | room link/code | browser original | 80-second turns, invite link |
 | [Drawasaurus](https://www.drawasaurus.org) | 4–16 | room link/code | browser original | Custom words, extra settings; host slides 4 to 16 seats |
 | [Drawception](https://drawception.com/) | 12 | async | inspired | Picture telephone with strangers, ten-minute rounds; 12 panels |
 | [Drawgame.io](https://drawgame.io/) | 2–8 | room link/code | browser original | Draw and guess, no ads |
 | [Drawphone](https://drawphone.tannerkrewson.com/) | 3+ | room link/code | inspired | Code join, adjustable timer, no colour |
-| [Gartic Phone](https://garticphone.com/) | varies | room link/code | inspired | Telephone drawing; the family default |
+| [Gartic Phone](https://garticphone.com/) | varies | room link/code | inspired | no signup · Drawing telephone. Anonymous mode uses a nickname. The site suggests a separate voice call |
 | [Imposketch](https://imposketch.io/) | 3–8 | room link/code | browser original | Impostor drawing, ~4 min rounds, QR join |
 | [Sketch with Friends](https://sketchwithfriends.com/) | 2–10 | room link/code | inspired | Pictionary, party modifiers |
 | [Sketchful.io](https://sketchful.io/) | 2–256 | room link/code | browser original | Skribbl alternative, custom words; host sets the cap, 2 to 256 |
 | [skribbl.io](https://skribbl.io/) | 2–20 | room link/code | browser original | no signup · Private room links, multiple languages and custom word lists |
+| [SWYTCH](https://swytch-sh-app.onrender.com/) | 3–8 | room link/code | inspired | no signup · Two artists trade the pen every 20 seconds while others guess. Share a room code. Server can take ~50 s to wake |
 
 ### Deduction
 
@@ -115,7 +117,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Avalon.fun](https://avalon.fun/) | 5–10 | room link/code | adaptation | Avalon, lighter UI |
 | [Clocktower Online](https://clocktower.online/) | 5–20 | room link/code | adaptation | Blood on the Clocktower town square and grimoire for the storyteller |
 | [Coup Online](https://www.chickenkoup.com/) | 2–6 | room link/code | adaptation | Coup, share code |
-| [Decryptr](https://www.decryptr.io/) | varies | room link/code | adaptation | Decrypto by invite link; type a nickname, no account |
+| [Decryptr](https://www.decryptr.io/) | varies | room link/code | adaptation | no signup · Enter a nickname, then share the game's invite link. Play in two teams with voice chat separately |
 | [Kaboom](https://www.playkaboom.com/) | 6–30 | room link/code | adaptation | Two Rooms and a Boom; roles dealt to each phone, in person |
 | [mafia.gg](https://mafia.gg/) | 4+ | lobby | classic rules | Text-based Mafia |
 | [One Night (browser)](https://onuw-online.com/) | 3–12 | room link/code | adaptation | Free browser ONUW; Bezier's iOS app is also free |
@@ -140,24 +142,26 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [DUPE](https://play-dupe.vercel.app) | 2+ | room link/code | browser original | Online multiplayer bluffing; guest rooms |
 | [Flub](https://flub.party) | 2–8 | room link/code | browser original | Race to name a topic on a shared suit; portrait phone game |
 | [Greed Island](https://beanbag.joinity.site/games/greedisland/) | 2–12 | room link/code | inspired | Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards |
+| [GuessSong](https://www.guessong.app/) | 2+ | one device | browser original | no signup · Host plays clips from a public Spotify playlist. Guess aloud and let the host score on one device |
 | [Longwave](https://longwave.web.app/) | 2+ | room link/code | adaptation | no signup · Real-time Wavelength. Each player joins the room link and can use voice chat |
 | [Massive Decks](https://md.rereadgames.com/) | 3+ | room link/code | adaptation | Cards Against Humanity with your own imported decks |
 | [Mintiendo](https://mintiendo.vercel.app) | 3–8 | room link/code | browser original | Lying game: one truth, everyone else bluffs; one phone each |
 | [Most Likely To](https://mostlikelyto.app) | 2+ | one device | classic rules | Swipe prompts on one device; same content as the app |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | room link/code | browser original | Host-run quiz, join on phone |
+| [NumWit](https://numwit.prajvex.com/) | 3–8 | room link/code | inspired | no signup · Pick the number closest to 80% of the group's average. Private rooms, public play and bots |
 | [Orcade](https://orcade.netlify.app/) | 2+ | room link/code | browser original | Mini-game gauntlet on a timer; create or join a room |
 | [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) | 3+ | room link/code | adaptation | Cards Against Humanity clone; the long-running one |
 | [Quack Stanley](https://quackstanley.net/) | 3+ | room link/code | inspired | Snake Oil-style pitch game; phones in the room, 3+ players |
 | [Quiz & Bluff](https://quizandbluff.com/en/) | 3–10 | room link/code | adaptation | Balderdash by another name; starts at 3 seats, bots fill |
 | [Scam With Your Friends](https://scam.gamefun.world/) | 1–4 | room link/code | adaptation | Web recreation of the co-op call-centre game. Voice chat for up to four |
-| [Wavelength Game](https://wavelengthgame.app/) | 2+ | one device | adaptation | no signup · Pass one device. Two-player co-op or teams of four or more people total |
+| [Wavelength Game](https://wavelengthgame.app/) | 2+ | one device | adaptation | no signup · Pass one device. Two-player co-op or teams of four or more. Site estimates 10–15 min |
 | [Wits & Wagers](https://witswagers.live/) | 3–7 | room link/code | adaptation | **link check inconclusive** · Game setup opened in browser on 2026-12-02 · Betting trivia: closest guess wins, no need to be right |
 
 ### Cards and boards
 
 | Game | Players | How | Type | Notes |
 |---|---|---|---|---|
-| [247 Checkers](https://247checkers.com/) | 2 | room link/code | classic rules | Checkers against a friend or the computer; no sign-in |
+| [247 Checkers](https://247checkers.com/) | 2 | room link/code | classic rules | no signup · Play a friend with a private code or share one device. Also has computer opponents and public matchmaking |
 | [4 in a Row](https://4inarow.online/) | 2 | room link/code | classic rules | Four in a Row: friend link, one screen, or random opponent |
 | [Ashes Ascendancy (Ashteki)](https://ashteki.com) | 2 | lobby | adaptation | needs an account · Community server for Ashes Reborn; deck building |
 | [Assedio](https://assedio.online) | 2 | room link/code | browser original | Italian; castle card duel, guest play, beta |
@@ -170,7 +174,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | room link/code | adaptation | Unofficial table for the 2025 SdJ winner; co-op defusing |
 | [Boxcars (bgammon)](https://bgammon.org) | 2 | lobby | classic rules | Open-source backgammon; rated games, browser or app |
 | [CheckersClub](https://checkersclub.com/lobby) | 2 | lobby | classic rules | no signup · American, Spanish, Brazilian and international. Casual invite links, bots and puzzles. Account for rated play |
-| [Colonist](https://colonist.io/) | 4–8 | room link/code | adaptation | Catan with public matchmaking and friend rooms; 4–8 seats, no signup |
+| [Colonist](https://colonist.io/) | varies | room link/code | adaptation | Free base game. Seats vary by mode, and one member can unlock hosted expansions for the whole room · paid tier |
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | inspired | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Dicey Deal](https://diceydeal.com/) | 2–8 | room link/code | inspired | no signup · Property trading with custom deals and optional bots. Private rooms |
 | [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official client; base set free, expansions by subscription · paid tier |
@@ -180,14 +184,15 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Flip 7 (Board Game Arena)](https://boardgamearena.com/gamepanel?game=flipseven) | 3–12 | lobby | official | needs an account · Free to host on BGA. Supports larger groups at one table |
 | [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | one device | adaptation | no signup · Pass one device, first to 200 points |
 | [Flip 7 (room codes)](https://gamesnight.me/games/flip7) | 2–7 | room link/code | adaptation | no signup · Private multiplayer or solo against bots. Share a link or room code |
-| [Flip 7 (rooms and bots)](https://flip7cards.com/) | 2–8 | room link/code | adaptation | no signup · Rooms for up to 8 with a shareable link. Also has local play and solo AI |
+| [Flip 7 (rooms and bots)](https://flip7cards.com/) | 2–8 | room link/code | adaptation | no signup · Live rooms for up to eight by link or code. Also local play and solo AI. Site estimates about 5 min |
 | [Flying Kings Draughts](https://flyingking.vercel.app/) | 2 | room link/code | classic rules | 8×8, 12×12 and 16×16 draughts with flying kings |
+| [Foony Hearts](https://foony.com/games/hearts) | 3–6 | room link/code | classic rules | no signup · Hearts for three to six. Private invite rooms, bots, and a choice of a 50-, 100- or 150-point game |
 | [Gem Merchant](https://gemerchant.org/) | 2–4 | room link/code | adaptation | Splendor, bots or friends, no sign-up |
 | [GEMP (Star Wars CCG)](https://gemp.starwarsccg.org/gemp-swccg/) | 2 | lobby | adaptation | needs an account · Star Wars CCG, the dead-licence card game, in the browser |
 | [GHQ](https://www.playghq.com/) | 2 | lobby | adaptation | Kurt Vonnegut's lost 2-player game; rapid, rated, pass-and-play |
-| [Gomoku](https://gomoku.online) | 2 | room link/code | classic rules | Link rooms or same device; 10–20 boards, no account |
+| [Gomoku](https://gomoku.online) | 2 | room link/code | classic rules | no signup · Invite a friend by link, use one device, or play AI. Boards include 10×10, 15×15 and 20×20 |
 | [GOTA](https://gota.gg) | 2–8 | lobby | adaptation | Game of the Amazons; 6×6 to 16×16 boards, local play, lobbies |
-| [Hanab Live](https://hanab.live) | 2–5 | room link/code | adaptation | needs an account · Free co-op Hanabi with replays; account for stats |
+| [Hanab Live](https://hanab.live) | 2–5 | room link/code | adaptation | needs an account · Free co-op Hanabi with replays. A new username and password create an account |
 | [Hanafuda Legends](https://hanafudalegends.com) | 2 | room link/code | classic rules | Koi-Koi; private rooms, ranked seasons, 12 languages, no signup |
 | [Hearthsea](https://hearthsea.com) | 2–6 | room link/code | inspired | Catan-style, people and AI; username invites or a QR code |
 | [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | adaptation | needs an account · Beta; sign in with Google or GitHub |
@@ -214,13 +219,13 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Pizza-BG](https://pizzaboardgame.com) | 2 | room link/code | browser original | needs an account · Cozy abstract; join rooms, players chat, bots |
 | [PlayDrift Dominoes](https://dominoes.playdrift.com/) | 2 | lobby | classic rules | Dominoes with strangers: draw, block, all-fives; 2 players |
 | [PlayHex](https://playhex.org/) | 2 | lobby | classic rules | Hex; open source, play people or bots |
-| [Quoridor](https://quoridor.online) | 2 | lobby | adaptation | Matchmaking or private room; username only, no signup |
+| [Quoridor](https://quoridor.online) | 2 | lobby | adaptation | no signup · Two-player races. Use matchmaking, a private link or code, or share one device |
 | [Qwixx Online](https://qwixx.online/) | 2–5 | one device | adaptation | Roll-and-write sheets on one device; unaffiliated build |
 | [Richup](https://richup.io/) | 2–8 | room link/code | adaptation | Monopoly with trading, no account |
 | [Set with Friends](https://setwithfriends.com/) | 2+ | room link/code | adaptation | Real-time Set; join any open room, no account |
 | [SKYJO](https://skyjo-game.vercel.app/) | 2–4 | one device | adaptation | Local 2–4, or online 2 via a copy-paste code |
 | [Swords and Ravens](https://swordsandravens.net/) | 3–6 | async | adaptation | needs an account · A Game of Thrones BG, 2nd ed plus all three expansions |
-| [Table Mahjong](https://tablemahjong.com/online-mahjong/) | 4 | room link/code | classic rules | Hong Kong mahjong; private rooms, no account |
+| [Table Mahjong](https://tablemahjong.com/online-mahjong/) | 2–4 | room link/code | classic rules | no signup · Hong Kong mahjong on a four-seat table. Private link or four-letter code. AI fills empty seats |
 | [Tak](https://playtak.com) | 2 | lobby | adaptation | Guest play, lobby, spectators and tournaments |
 | [Tapatan](https://playtapatan.com) | 2 | lobby | classic rules | Traditional Filipino three-in-a-row; ranked matchmaking |
 | [Tatane](https://playtatane.com) | 2 | room link/code | browser original | Card duel; invite link or bot, no signup; English, French, Spanish |
@@ -257,12 +262,11 @@ Pick a title on the site to check seats, signup and price.
 | [Bodogemu](https://bodogemu.com) | async | needs an account · Turn-based: Amazons, Breakthrough, Dou Shou Qi, Atari Go |
 | [BrettspielWelt](https://www.brettspielwelt.de/) | lobby | needs an account · Carcassonne, Catan, Puerto Rico, Tichu, YINSH, DVONN; English toggle |
 | [BS.FYI](https://bs.fyi/) | room link/code | **link check inconclusive** · Dou Dizhu and its table-code form opened on 2026-12-02 · Dou Dizhu, Big 2, Tiến Lên and other card and board classics. Private tables and AI |
-| [BuddyBoardGames](https://buddyboardgames.com/) | room link/code | ~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts; most rooms seat 8 |
+| [BuddyBoardGames](https://buddyboardgames.com/) | room link/code | no signup · Familiar cards and boards with private rooms. Each game's card shows how many seats it supports |
 | [Card Game Parade](https://cardgameparade.com) | lobby | 16 card games: Hearts, Spades, Euchre, Cribbage, Canasta |
 | [Casual Arena](https://www.casualarena.com/) | room link/code | needs an account · Pool, cards and board games |
 | [Covert Board](https://covertboard.com/) | room link/code | Secret Hitler, Obshyr, Canard; room codes, no signup; 2–10 by game |
-| [Deckchair Games](https://deckchair.games) | lobby | 41 games, no sign-up; Hearts and Spades seat 4 online |
-| [Foony](https://foony.com/games/hearts) | room link/code | Hearts and other classic cards, no signup |
+| [Deckchair Games](https://deckchair.games) | room link/code | no signup · Private tables by link or four-letter code for cards such as Hearts and Spades. Bots can fill seats |
 | [FreeBoardGames.org](https://www.freeboardgames.org/) | room link/code | Open source: Skat, Doppelkopf, Bridge plus Sushi Go and Skull clones |
 | [FunNode](https://www.funnode.com) | lobby | Chess, backgammon, spades, Farkle, Liar's Dice; no install |
 | [Game Night](https://gamenight.zone/) | room link/code | **link check inconclusive** · Chess and its friend-play setup opened on 2026-12-02 · no signup · Chess, card games and board classics. Share a private link or room code |
@@ -285,13 +289,12 @@ Pick a title on the site to check seats, signup and price.
 | [Party Game Hub](https://partygamehub.app) | room link/code | Party games for teams; English and German |
 | [Play Abstract Games](https://playabstractgames.com) | lobby | needs an account · Connect 4, Reversi, Gomoku, Checkers, chess; account |
 | [Play Lounge](https://playlounge.live/) | room link/code | Two-player board games, room code |
-| [Playboard](https://playboard.gg/) | lobby | Connect Four, word search, typing races; live tables |
-| [Playboard.gg](https://playboard.gg/en) | room link/code | no signup · Room code board games, guest play allowed |
+| [Playboard](https://playboard.gg/en) | room link/code | no signup · Classic games with per-title seat counts and private invite links. Chess, checkers and backgammon |
 | [PlayOK](https://www.playok.com/) | lobby | Busy lobbies: xiangqi, canasta, chess, go; no install |
 | [PlayStrategy](https://playstrategy.org/) | lobby | Chess, draughts, Go, backgammon and variants; free, open source |
 | [Rally the Troops](https://rally-the-troops.com/) | async | needs an account · Wargames, invite or lobby, no ads |
 | [Simple Card Games](https://www.simplecardgames.com/) | room link/code | Spades, hearts, euchre, no sign-up |
-| [Table Party](https://tableparty.io/) | room link/code | 51 games incl. Art Fraud, Spectrum, Clover; 2–12 seats, Channel Surf 30 |
+| [Table Party](https://tableparty.io/) | room link/code | Game cards show seats and time. Spectrum and Scribble Race list up to 100 seats. Channel Surf lists 30 |
 | [Tabletop Games (pass & play)](https://tabletop-games.vercel.app) | one device | 40 two-player pass-and-play boards on one device |
 | [Tavernly](https://tavernly.io/) | room link/code | Familiar games with rooms and bots. Seats depend on the title |
 | [Trickster Cards](https://www.trickstercards.com/) | room link/code | Euchre/Hearts/Spades/500 + video chat |
@@ -304,7 +307,7 @@ Pick a title on the site to check seats, signup and price.
 | [Beanbag](https://beanbag.joinity.site/) | room link/code | 11 games incl. Greed Island, Fakeypedia, Hive Mind; 4-letter code |
 | [Blip Party](https://www.blipparty.com/) | screen + phones | no signup · 61 trivia, drawing and bluffing games. Open the host screen and share the room code |
 | [GameSocial](https://gamesocial.io/) | room link/code | needs an account · Party games played on phones |
-| [GamingCouch](https://gamingcouch.com/) | screen + phones | Physics party arcade, 1–8 players, phones as controllers |
+| [GamingCouch](https://gamingcouch.com/) | screen + phones | no signup · Arcade party games with a shared screen and phone controllers. Remote groups can screen-share |
 | [Herd Games](https://herdgamesonline.com/) | room link/code | needs an account · Match the Herd, team trivia |
 | [HopLobby](https://hoplobby.com) | room link/code | One lobby link: kart racing, party boards, bluffing cards |
 | [Join Me Games](https://joinme.games) | screen + phones | Each on their own phone, game up on the TV; several party games |
@@ -318,15 +321,15 @@ Pick a title on the site to check seats, signup and price.
 | [Room For Games](https://roomforgames.com/) | room link/code | Who Am I?, Forbidden Words, Hangman; four languages |
 | [Slorp](https://slorp.net/) | room link/code | 11 games: 3 party, 4 for two, 3 action; no accounts |
 | [SpyPals](https://spypals.com/) | room link/code | Imposter and Traitor: The Final War; rooms, no account |
-| [Twentyroll](https://twentyroll.com/) | room link/code | Imposter and trivia. Free account to host, guests join by code. Paid options lift hosting limits · paid tier |
+| [Twentyroll](https://twentyroll.com/) | room link/code | Free account hosts up to three games a day. Guests join by code. Includes Imposter and Trivia Night · paid tier |
 
 ### House games and adaptations
 
 | Site | Common setup | Notes |
 |---|---|---|
-| [Asobi Lounge](https://asobi-lounge.com/) | lobby | Shogi, mahjong, go and house card games. Game cards show whether signup is required |
+| [Asobi Lounge](https://asobi-lounge.com/) | lobby | needs an account · Shogi, mahjong, go and house games. Online matches use Google sign-in. Guests can play solo or against AI |
 | [Boardit](https://playboardit.com/) | room link/code | Property Rush, Trivia Tavern, Ludo, Who's the Spy; 5-char code |
-| [Boardly](https://boardly.online/) | room link/code | no signup · Yahtzee, Memory and Guess the Spy. Create a room and share its link with guests |
+| [Boardly](https://boardly.online/) | room link/code | no signup · Guest rooms by link. Each game lists seats and time, including 3–10 and about 10 min for Guess the Spy |
 | [FunClubGroup](https://funclubgroup.com/) | screen + phones | Trivia, bingo, spin wheel on the big screen; QR join, no signup |
 | [GameBuddies](https://gamebuddies.io/) | room link/code | Bingo, Letter Rush, Schooled!, WereBuddies |
 
@@ -334,6 +337,7 @@ Pick a title on the site to check seats, signup and price.
 
 | Site | Common setup | Notes |
 |---|---|---|
+| [Doot](https://doot.games/) | screen + phones | no signup · Trivia, prompts and creator-made games. Host on a shared screen. Phones join by code or QR |
 | [Rocketcrab](https://rocketcrab.com/) | room link/code | Play community party games or build and share your own in Nova |
 
 For more places to play, browse the [BoardGameGeek directory](https://boardgamegeek.com/wiki/page/on-line_games) or look up a title in [BoardGameHelpers](https://www.boardgamehelpers.com/OnlineGameCatalogue.aspx).
@@ -401,7 +405,7 @@ Selected titles from the [award jury](https://www.spiel-des-jahres.de/en/bestof2
 
 ## Reading the tables
 
-Link check 2026-11-30 · 228 HTTP 200 · 5 inconclusive · 6 older or unchecked.
+Link check 2026-11-30 · 227 HTTP 200 · 5 inconclusive · 11 older or unchecked.
 
 The weekly probe checks web responses. Dated browser notes describe what opened during manual review. The [archive](data/games.json) records excluded links and their latest probe results.
 

@@ -180,10 +180,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "inspired",
-   "notes": "Telephone drawing; the family default",
+   "notes": "Drawing telephone. Anonymous mode uses a nickname. The site suggests a separate voice call",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "skribbl.io",
@@ -246,10 +247,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "inspired",
-   "notes": "Draw-and-caption books; name plus room code, no account",
+   "notes": "Draw-and-caption books. Enter a name and room code. The host admits players from a waitlist",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Imposketch",
@@ -400,11 +402,11 @@
    "name": "Table Party",
    "url": "https://tableparty.io/",
    "category": "party",
-   "players": "1–30",
+   "players": "1–100",
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "51 games incl. Art Fraud, Spectrum, Clover; 2–12 seats, Channel Surf 30",
+   "notes": "Game cards show seats and time. Spectrum and Scribble Race list up to 100 seats. Channel Surf lists 30",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -446,7 +448,7 @@
    "mode": "room",
    "cost": "free+paid",
    "provenance": "original",
-   "notes": "Imposter and trivia. Free account to host, guests join by code. Paid options lift hosting limits",
+   "notes": "Free account hosts up to three games a day. Guests join by code. Includes Imposter and Trivia Night",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -460,11 +462,12 @@
    "mode": "screen",
    "cost": "free",
    "provenance": "original",
-   "notes": "Physics party arcade, 1–8 players, phones as controllers",
+   "notes": "Arcade party games with a shared screen and phone controllers. Remote groups can screen-share",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "house"
+   "site_kind": "house",
+   "login": false
   },
   {
    "name": "Tavernly",
@@ -525,11 +528,11 @@
    "name": "Colonist",
    "url": "https://colonist.io/",
    "category": "board",
-   "players": "4–8",
+   "players": "varies",
    "mode": "room",
-   "cost": "free",
+   "cost": "free+paid",
    "provenance": "adaptation",
-   "notes": "Catan with public matchmaking and friend rooms; 4–8 seats, no signup",
+   "notes": "Free base game. Seats vary by mode, and one member can unlock hosted expansions for the whole room",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30"
@@ -771,7 +774,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Free co-op Hanabi with replays; account for stats",
+   "notes": "Free co-op Hanabi with replays. A new username and password create an account",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -861,7 +864,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Yahtzee, Memory and Guess the Spy. Create a room and share its link with guests",
+   "notes": "Guest rooms by link. Each game lists seats and time, including 3–10 and about 10 min for Guess the Spy",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -977,18 +980,18 @@
    "last_checked": "2026-11-30"
   },
   {
-   "name": "Foony",
+   "name": "Foony Hearts",
    "url": "https://foony.com/games/hearts",
    "category": "board",
    "players": "3–6",
    "mode": "room",
    "cost": "free",
-   "provenance": "original",
-   "notes": "Hearts and other classic cards, no signup",
+   "provenance": "classic",
+   "notes": "Hearts for three to six. Private invite rooms, bots, and a choice of a 50-, 100- or 150-point game",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "login": false
   },
   {
    "name": "Play Lounge",
@@ -1053,7 +1056,7 @@
    "mode": "one-screen",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Pass one device. Two-player co-op or teams of four or more people total",
+   "notes": "Pass one device. Two-player co-op or teams of four or more. Site estimates 10–15 min",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -1081,7 +1084,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Rooms for up to 8 with a shareable link. Also has local play and solo AI",
+   "notes": "Live rooms for up to eight by link or code. Also local play and solo AI. Site estimates about 5 min",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -1157,14 +1160,14 @@
    "site_kind": "catalog"
   },
   {
-   "name": "Playboard.gg",
+   "name": "Playboard",
    "url": "https://playboard.gg/en",
    "category": "board",
-   "players": "2–4",
+   "players": "1–4",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Room code board games, guest play allowed",
+   "notes": "Classic games with per-title seat counts and private invite links. Chess, checkers and backgammon",
    "login": false,
    "http": 200,
    "status": "ok",
@@ -1255,11 +1258,12 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts; most rooms seat 8",
+   "notes": "Familiar cards and boards with private rooms. Each game's card shows how many seats it supports",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "login": false
   },
   {
    "name": "PaperGames.io",
@@ -1479,14 +1483,15 @@
    "name": "Table Mahjong",
    "url": "https://tablemahjong.com/online-mahjong/",
    "category": "board",
-   "players": "4",
+   "players": "2–4",
    "mode": "room",
    "cost": "free",
    "provenance": "classic",
-   "notes": "Hong Kong mahjong; private rooms, no account",
+   "notes": "Hong Kong mahjong on a four-seat table. Private link or four-letter code. AI fills empty seats",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Mahjong4Friends",
@@ -1643,10 +1648,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "classic",
-   "notes": "Checkers against a friend or the computer; no sign-in",
+   "notes": "Play a friend with a private code or share one device. Also has computer opponents and public matchmaking",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Screentop",
@@ -1670,11 +1676,12 @@
    "players": "2–8",
    "mode": "room",
    "cost": "free",
-   "provenance": "adaptation",
-   "notes": "Bananagrams; up to 8 with voice chat, no sign-up",
+   "provenance": "inspired",
+   "notes": "Bananagrams-style tile racing. Private rooms for up to eight with voice chat. Optional account saves stats",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Qwixx Online",
@@ -1808,10 +1815,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Decrypto by invite link; type a nickname, no account",
+   "notes": "Enter a nickname, then share the game's invite link. Play in two teams with voice chat separately",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Pretend You're Xyzzy",
@@ -2122,19 +2130,6 @@
    "last_checked": "2026-11-30"
   },
   {
-   "name": "Playboard",
-   "url": "https://playboard.gg/",
-   "category": "platform",
-   "players": "2+",
-   "mode": "lobby",
-   "cost": "free",
-   "provenance": "original",
-   "notes": "Connect Four, word search, typing races; live tables",
-   "status": "ok",
-   "http": 200,
-   "last_checked": "2026-11-30"
-  },
-  {
    "name": "Boardit",
    "url": "https://playboardit.com/",
    "category": "party",
@@ -2184,11 +2179,12 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "original",
-   "notes": "Shogi, mahjong, go and house card games. Game cards show whether signup is required",
+   "notes": "Shogi, mahjong, go and house games. Online matches use Google sign-in. Guests can play solo or against AI",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "site_kind": "mixed"
+   "site_kind": "mixed",
+   "login": true
   },
   {
    "name": "muta.pro",
@@ -2459,10 +2455,11 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Matchmaking or private room; username only, no signup",
+   "notes": "Two-player races. Use matchmaking, a private link or code, or share one device",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Pentago",
@@ -2486,10 +2483,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "classic",
-   "notes": "Link rooms or same device; 10–20 boards, no account",
+   "notes": "Invite a friend by link, use one device, or play AI. Boards include 10×10, 15×15 and 20×20",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Dots and Boxes",
@@ -2855,14 +2853,15 @@
    "name": "Deckchair Games",
    "url": "https://deckchair.games",
    "category": "platform",
-   "players": "2+",
-   "mode": "lobby",
+   "players": "varies",
+   "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "41 games, no sign-up; Hearts and Spades seat 4 online",
+   "notes": "Private tables by link or four-letter code for cards such as Hearts and Spades. Bots can fill seats",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Boardzilla",
@@ -3232,6 +3231,62 @@
    "provenance": "official",
    "notes": "Free to host on BGA. Supports larger groups at one table",
    "login": true
+  },
+  {
+   "name": "Doot",
+   "url": "https://doot.games/",
+   "category": "party",
+   "players": "varies",
+   "mode": "screen",
+   "cost": "free",
+   "provenance": "original",
+   "site_kind": "community",
+   "notes": "Trivia, prompts and creator-made games. Host on a shared screen. Phones join by code or QR",
+   "login": false
+  },
+  {
+   "name": "GuessSong",
+   "url": "https://www.guessong.app/",
+   "category": "party",
+   "players": "2+",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Host plays clips from a public Spotify playlist. Guess aloud and let the host score on one device",
+   "login": false
+  },
+  {
+   "name": "NumWit",
+   "url": "https://numwit.prajvex.com/",
+   "category": "party",
+   "players": "3–8",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "inspired",
+   "notes": "Pick the number closest to 80% of the group's average. Private rooms, public play and bots",
+   "login": false
+  },
+  {
+   "name": "SWYTCH",
+   "url": "https://swytch-sh-app.onrender.com/",
+   "category": "drawing",
+   "players": "3–8",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "inspired",
+   "notes": "Two artists trade the pen every 20 seconds while others guess. Share a room code. Server can take ~50 s to wake",
+   "login": false
+  },
+  {
+   "name": "Depixtion",
+   "url": "https://depixtion.pages.dev/",
+   "category": "drawing",
+   "players": "2+",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "inspired",
+   "notes": "Draw and guess on a shared pixel grid. Add custom words and an optional round timer",
+   "login": false
   }
  ],
  "dead": [
@@ -3730,6 +3785,12 @@
     "http": 200,
     "last_checked": "2026-11-30"
    }
+  },
+  {
+   "url": "https://playboard.gg/",
+   "why": "Redirects to the same Playboard catalog as its English route.",
+   "use": "https://playboard.gg/en",
+   "status": "dupe"
   }
  ],
  "apps": [
