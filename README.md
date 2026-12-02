@@ -2,7 +2,7 @@
 
 [![link probe](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml/badge.svg)](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml) [![CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)
 
-237 games that run in a browser tab, for a night with other people in the room or on the call. All answered the last probe on 2026-11-30. Anything that died is recorded with a replacement rather than dropped.
+238 games that run in a browser tab, for a night with other people in the room or on the call. All answered the last probe on 2026-11-30. Anything that died is recorded with a replacement rather than dropped.
 
 ## Word
 
@@ -167,6 +167,7 @@
 | [BS.FYI](https://bs.fyi/) | 2–8 | phones | original | 52 card classics: Big Two, Dou Dizhu, Skat, Belote; 2–8 at a table |
 | [BuddyBoardGames](https://buddyboardgames.com/) | 2–8 | phones | original | ~35 games: Azul, Uno, Set, Wizard, Mahjong, Hearts; most rooms seat 8 |
 | [Casual Arena](https://www.casualarena.com/) | 2+ | phones | original | needs an account · Pool, cards and board games |
+| [CheckersClub](https://checkersclub.com/) | 2 | lobby | original | American, Spanish, Brazilian and international 10x10 checkers; guest play, bots and puzzles |
 | [Colonist](https://colonist.io/) | 4–8 | phones | clone | Catan with public matchmaking and friend rooms; 4–8 seats, no signup |
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | clone | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Deck of Cards](https://deck.of.cards/) | 2+ | phones | original | Physics card table, no rules |
