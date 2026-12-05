@@ -3498,6 +3498,66 @@
    "provenance": "inspired",
    "notes": "Draw and guess on a shared pixel grid. Add custom words and an optional round timer",
    "login": false
+  },
+  {
+   "name": "Thereish",
+   "url": "https://thereish.app/",
+   "category": "word",
+   "players": "2–6",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Two words, everyone writes a bridge, and an AI grades how close the table landed",
+   "login": false
+  },
+  {
+   "name": "Sheriff of Nottingham",
+   "url": "https://sheriff-of-nottingham.eastasia.cloudapp.azure.com/",
+   "category": "board",
+   "players": "3–6",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "adaptation",
+   "notes": "Unofficial; bluffing and bribery, room code, Royal Goods and Black Market modules",
+   "login": false
+  },
+  {
+   "name": "Drawblins",
+   "url": "https://drawblins.com/",
+   "category": "party",
+   "genres": [
+    "drawing",
+    "word"
+   ],
+   "site_kind": "house",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "20 games, rooms to 500, one leaderboard; event mode lets 30 play while the room watches",
+   "login": false
+  },
+  {
+   "name": "TileLord",
+   "url": "https://tilelord.com/play",
+   "category": "board",
+   "players": "2–5",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "adaptation",
+   "notes": "Carcassonne with six expansions, private lobbies and timers; solo needs no account",
+   "login": true
+  },
+  {
+   "name": "Catardom",
+   "url": "https://catardom.com/",
+   "category": "board",
+   "players": "4",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Catan-style trade plus dice combat, walls and captures; guest seats, AI fill, quick match",
+   "login": false
   }
  ],
  "dead": [
