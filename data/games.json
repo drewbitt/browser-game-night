@@ -3573,6 +3573,20 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-05"
+  },
+  {
+   "name": "Masq",
+   "url": "https://masq.games/",
+   "category": "deduction",
+   "players": "2+",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "inspired",
+   "notes": "Pass one phone; Spyfall-style roles, shared-word and duel modes; the jester can steal the round",
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-05"
   }
  ],
  "dead": [

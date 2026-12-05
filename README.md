@@ -2,7 +2,7 @@
 
 [![link probe](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml/badge.svg)](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml) [![CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)
 
-248 browser listings for game night in the room or on a call.
+249 browser listings for game night in the room or on a call.
 
 [Play tonight](#play-tonight) · [Find a title](#find-a-title) · [Browse games](#browse-games) · [Multi-game sites](#multi-game-sites) · [Virtual tables and tools](#virtual-tables-and-tools)
 
@@ -150,6 +150,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Coup Online](https://www.chickenkoup.com/) | 2–6 | room link/code | adaptation | Coup, share code |
 | [Kaboom](https://www.playkaboom.com/) | 6–30 | room link/code | adaptation | Two Rooms and a Boom; roles dealt to each phone, in person |
 | [mafia.gg](https://mafia.gg/) | 4+ | lobby | classic rules | Text-based Mafia |
+| [Masq](https://masq.games/) | 2+ | one device | inspired | no signup · Pass one phone; Spyfall-style roles, shared-word and duel modes; the jester can steal the round |
 | [One Night (browser)](https://onuw-online.com/) | 3–12 | room link/code | adaptation | Free browser ONUW; Bezier's iOS app is also free |
 | [Pro Avalon](https://www.proavalon.com) | 5–10 | lobby | adaptation | Avalon with persistent lobbies |
 | [Secret Hitler (.io)](https://secrethitler.io) | 5–10 | lobby | adaptation | **link check inconclusive** · Public lobby opened in browser on 2026-12-02 · Public lobby and spectator view. An account is required to host |
@@ -457,7 +458,7 @@ Selected titles from the [award jury](https://www.spiel-des-jahres.de/en/bestof2
 
 ## Reading the tables
 
-Link check 2026-12-05 · 5 HTTP 200 · 243 older or unchecked.
+Link check 2026-12-05 · 6 HTTP 200 · 243 older or unchecked.
 
 The weekly probe checks web responses. Dated browser notes describe what opened during manual review. The [archive](data/games.json) records excluded links and their latest probe results.
 
