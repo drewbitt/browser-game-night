@@ -313,7 +313,7 @@ Pick a title on the site to check seats, signup and price.
 | [Bodogemu](https://bodogemu.com) | async | needs an account · Turn-based: Amazons, Breakthrough, Dou Shou Qi, Atari Go |
 | [BrettspielWelt](https://www.brettspielwelt.de/) | lobby | needs an account · Carcassonne, Catan, Puerto Rico, Tichu, YINSH, DVONN; English toggle |
 | [BS.FYI](https://bs.fyi/) | room link/code | **link check inconclusive** · Dou Dizhu and its table-code form opened on 2026-12-02 · Dou Dizhu, Big 2, Tiến Lên and other card and board classics. Private tables and AI |
-| [BuddyBoardGames](https://buddyboardgames.com/) | room link/code | no signup · Familiar cards and boards with private rooms. Each game's card shows how many seats it supports |
+| [BuddyBoardGames](https://buddyboardgames.com/) | room link/code | no signup · 40 classics in one room name: Uno, Yahtzee, Canasta, Euchre, Mahjong, Azul; light ads |
 | [Card Game Parade](https://cardgameparade.com) | lobby | 16 card games: Hearts, Spades, Euchre, Cribbage, Canasta |
 | [Casual Arena](https://www.casualarena.com/) | room link/code | needs an account · Pool, cards and board games |
 | [Covert Board](https://covertboard.com/) | room link/code | Secret Hitler, Obshyr, Canard; room codes, no signup; 2–10 by game |
@@ -322,7 +322,7 @@ Pick a title on the site to check seats, signup and price.
 | [FunNode](https://www.funnode.com) | lobby | Chess, backgammon, spades, Farkle, Liar's Dice; no install |
 | [Game Night](https://gamenight.zone/) | room link/code | **link check inconclusive** · Chess and its friend-play setup opened on 2026-12-02 · no signup · Chess, card games and board classics. Share a private link or room code |
 | [Game Night Central](https://gamenightcentral.net/) | room link/code | 50+ party games, 4-letter code, no signup; 1–12 seats by game |
-| [Game Park](https://game-park.com) | lobby | needs an account · Real-time and turn-based euros: Nidavellir, Faraway, Captain Flip |
+| [Game Park](https://game-park.com) | lobby | needs an account · Licensed euros: Nidavellir, Faraway, Living Forest; hosting a friendly game needs a subscription |
 | [GameWave](https://gamewave.fun/) | room link/code | Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up |
 | [Gidd.io](https://gidd.io) | room link/code | Crazy Eights, Yatzy, Categories, Werewolf, Guess Drawing and GeoClash. Create a lobby and pick a game |
 | [GoTrivia](https://gotrivia.org/) | room link/code | Six games: trivia, Pictionary, Scattergories, Know Me Best |
