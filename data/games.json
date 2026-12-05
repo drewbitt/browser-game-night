@@ -3508,7 +3508,10 @@
    "cost": "free",
    "provenance": "original",
    "notes": "Two words, everyone writes a bridge, and an AI grades how close the table landed",
-   "login": false
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-05"
   },
   {
    "name": "Sheriff of Nottingham",
@@ -3519,7 +3522,10 @@
    "cost": "free",
    "provenance": "adaptation",
    "notes": "Unofficial; bluffing and bribery, room code, Royal Goods and Black Market modules",
-   "login": false
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-05"
   },
   {
    "name": "Drawblins",
@@ -3535,7 +3541,10 @@
    "cost": "free",
    "provenance": "original",
    "notes": "20 games, rooms to 500, one leaderboard; event mode lets 30 play while the room watches",
-   "login": false
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-05"
   },
   {
    "name": "TileLord",
@@ -3545,8 +3554,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Carcassonne with six expansions, private lobbies and timers; solo needs no account",
-   "login": true
+   "notes": "Carcassonne with 6+ expansions, private lobbies and timers; solo needs no account",
+   "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-05"
   },
   {
    "name": "Catardom",
@@ -3557,7 +3569,10 @@
    "cost": "free",
    "provenance": "original",
    "notes": "Catan-style trade plus dice combat, walls and captures; guest seats, AI fill, quick match",
-   "login": false
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-05"
   }
  ],
  "dead": [

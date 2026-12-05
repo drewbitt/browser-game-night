@@ -280,7 +280,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Tatane](https://playtatane.com) | 2 | room link/code | browser original | Card duel; invite link or bot, no signup; English, French, Spanish |
 | [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | adaptation | needs an account · Async Terra Mystica with seasonal tournaments; account |
 | [The Iron Throne (AGoT LCG)](https://theironthrone.net) | 2 | lobby | adaptation | needs an account · A Game of Thrones LCG; every house, lobby play |
-| [TileLord](https://tilelord.com/play) | 2–5 | room link/code | adaptation | needs an account · Carcassonne with six expansions, private lobbies and timers; solo needs no account |
+| [TileLord](https://tilelord.com/play) | 2–5 | room link/code | adaptation | needs an account · Carcassonne with 6+ expansions, private lobbies and timers; solo needs no account |
 | [Uno Freak](https://play.unofreak.com/) | 2–10 | room link/code | adaptation | UNO clone |
 | [War of the Ring (online)](https://wotr.behindmedia.com/) | 2 | lobby | adaptation | needs an account · WotR 2nd ed plus Lords of Middle-earth; bots, real-time or async |
 
@@ -457,7 +457,7 @@ Selected titles from the [award jury](https://www.spiel-des-jahres.de/en/bestof2
 
 ## Reading the tables
 
-Link check 2026-11-30 · 226 HTTP 200 · 5 inconclusive · 17 older or unchecked.
+Link check 2026-12-05 · 5 HTTP 200 · 243 older or unchecked.
 
 The weekly probe checks web responses. Dated browser notes describe what opened during manual review. The [archive](data/games.json) records excluded links and their latest probe results.
 
