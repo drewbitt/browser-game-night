@@ -148,7 +148,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Masq](https://masq.games/) | 2+ | one device | inspired | no signup · Pass one phone; Spyfall-style roles, shared-word and duel modes; the jester can steal the round |
 | [One Night (browser)](https://onuw-online.com/) | 3–12 | room link/code | adaptation | no signup · Free browser ONUW; Bezier's iOS app is also free |
 | [Pro Avalon](https://www.proavalon.com) | 5–10 | lobby | adaptation | needs an account · Avalon with persistent lobbies |
-| [Secret Hitler (.io)](https://secrethitler.io) | 5–10 | lobby | adaptation | **link check inconclusive** · Public lobby opened in browser on 2026-12-02 · Public lobby and spectator view. An account is required to host |
+| [Secret Hitler (.io)](https://secrethitler.io) | 5–10 | lobby | adaptation | **link check inconclusive** · Works; Cloudflare challenges automated probes on 2026-12-06 · Public lobby and spectator view. An account is required to host |
 | [Secret Hitler (ethanl)](https://secret.ethanl.ee/) | 5–10 | room link/code | adaptation | no signup · Board-view implementation |
 | [Spyfall Online](https://spyfall.ch/en) | 3–12 | room link/code | adaptation | no signup · Quick lobby, rounds in the browser; 3–6 and 7–12 lobbies |
 | [Sus Party](https://susparty.com/) | 3–20+ | room link/code | inspired | no signup · Among Us IRL with real-world tasks |

@@ -3004,8 +3004,8 @@
    "status": "flaky",
    "last_checked": "2026-11-30",
    "link_review": {
-    "date": "2026-12-02",
-    "finding": "Public lobby opened in browser"
+    "date": "2026-12-06",
+    "finding": "Works; Cloudflare challenges automated probes"
    }
   },
   {
