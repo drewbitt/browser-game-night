@@ -286,7 +286,8 @@
    "last_checked": "2026-11-30",
    "genres": [
     "deduction"
-   ]
+   ],
+   "login": false
   },
   {
    "name": "Traitors",
@@ -442,7 +443,7 @@
    "name": "Table Party",
    "url": "https://tableparty.io/",
    "category": "platform",
-   "players": "1–100",
+   "players": "2–100",
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
@@ -527,7 +528,7 @@
    "name": "GamingCouch",
    "url": "https://gamingcouch.com/",
    "category": "party",
-   "players": "1–8",
+   "players": "2–8",
    "mode": "screen",
    "cost": "free",
    "provenance": "original",
@@ -542,7 +543,7 @@
    "name": "Tavernly",
    "url": "https://tavernly.io/",
    "category": "platform",
-   "players": "1–8",
+   "players": "2–8",
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
@@ -554,7 +555,8 @@
    "genres": [
     "word",
     "board"
-   ]
+   ],
+   "login": false
   },
   {
    "name": "Bomb Busters table",
@@ -620,10 +622,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Monopoly with trading, no account",
+   "notes": "Monopoly with trading",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Uno Freak",
@@ -647,7 +650,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Real-time Set; join any open room, no account",
+   "notes": "Real-time Set; join any open room",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -694,11 +697,11 @@
    "name": "PlayingCards.io",
    "url": "https://playingcards.io/",
    "category": "board",
-   "players": "1–20",
+   "players": "2–20",
    "mode": "room",
    "cost": "free+paid",
    "provenance": "original",
-   "notes": "Private card tables with preset and custom layouts. Players move cards and enforce the rules",
+   "notes": "Private card tables with preset and custom layouts; Premium unlocks extra rooms and layouts",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -835,7 +838,12 @@
    "notes": "Chess, backgammon, spades, Farkle, Liar's Dice; no install",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false,
+   "genres": [
+    "word",
+    "board"
+   ]
   },
   {
    "name": "VirtualTabletop.io",
@@ -845,7 +853,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Virtual table, no rules engine; rooms by name, no account",
+   "notes": "Virtual table, no rules engine; rooms by name",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -926,7 +934,7 @@
    "name": "Blip Party",
    "url": "https://www.blipparty.com/",
    "category": "platform",
-   "players": "1–8",
+   "players": "2–8",
    "mode": "screen",
    "cost": "free",
    "provenance": "original",
@@ -966,7 +974,7 @@
    "name": "Boardly",
    "url": "https://boardly.online/",
    "category": "platform",
-   "players": "1–16",
+   "players": "2–16",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
@@ -988,7 +996,7 @@
    "name": "PLAYROOM",
    "url": "https://playroom-game.com/en",
    "category": "party",
-   "players": "1–8",
+   "players": "2–8",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
@@ -1003,7 +1011,7 @@
    "name": "Slorp",
    "url": "https://slorp.net/",
    "category": "platform",
-   "players": "1–10",
+   "players": "2–10",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
@@ -1024,7 +1032,7 @@
    "name": "LanPlay",
    "url": "https://lanplays.com/",
    "category": "party",
-   "players": "1–8",
+   "players": "2–8",
    "mode": "screen",
    "cost": "free",
    "provenance": "original",
@@ -1043,7 +1051,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Imposter and Traitor: The Final War; rooms, no account",
+   "notes": "Imposter and Traitor: The Final War; rooms",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -1107,7 +1115,8 @@
    "notes": "Draw and guess, no ads",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Foony Hearts",
@@ -1166,7 +1175,7 @@
    "mode": "screen",
    "cost": "free",
    "provenance": "original",
-   "notes": "Trivia, bingo, spin wheel on the big screen; QR join, no signup",
+   "notes": "Trivia, bingo, spin wheel on the big screen; QR join",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -1317,7 +1326,7 @@
    "name": "Playboard",
    "url": "https://playboard.gg/en",
    "category": "board",
-   "players": "1–4",
+   "players": "2–4",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
@@ -1378,7 +1387,7 @@
    "name": "GameSocial",
    "url": "https://gamesocial.io/",
    "category": "party",
-   "players": "1–8",
+   "players": "2–8",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
@@ -1461,7 +1470,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "23 party games plus an async quiz; 2–30 seats by game, no account",
+   "notes": "23 party games plus an async quiz; 2–30 seats by game",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -1529,7 +1538,7 @@
    "name": "Scam With Your Friends",
    "url": "https://scam.gamefun.world/",
    "category": "party",
-   "players": "1–4",
+   "players": "2–4",
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
@@ -1701,7 +1710,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "7 games incl. Spyfall, Wavelength, ITO; 4-digit code, no signup",
+   "notes": "7 games incl. Spyfall, Wavelength, ITO; 4-digit code",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
@@ -1709,7 +1718,8 @@
    "genres": [
     "word",
     "deduction",
-    "party"
+    "party",
+    "board"
    ]
   },
   {
@@ -1792,7 +1802,8 @@
    "notes": "Guest seat, create or join a room",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Spyfall Online",
@@ -1802,7 +1813,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "No signup, quick lobby, rounds in the browser; 3–6 and 7–12 lobbies",
+   "notes": "Quick lobby, rounds in the browser; 3–6 and 7–12 lobbies",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
@@ -1891,7 +1902,8 @@
    "notes": "Roll-and-write sheets on one device; unaffiliated build",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Drawception",
@@ -1954,7 +1966,8 @@
    "site_kind": "house",
    "genres": [
     "board"
-   ]
+   ],
+   "login": false
   },
   {
    "name": "Quack Stanley",
@@ -2063,7 +2076,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "61 games incl. chess, Go, backgammon; share a link, no signup",
+   "notes": "61 games incl. chess, Go, backgammon; share a link",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
@@ -2071,7 +2084,8 @@
    "genres": [
     "word",
     "board"
-   ]
+   ],
+   "login": false
   },
   {
    "name": "PlayStrategy",
@@ -2188,7 +2202,8 @@
    "last_checked": "2026-11-30",
    "genres": [
     "deduction"
-   ]
+   ],
+   "login": false
   },
   {
    "name": "Chameleon (Find the Fox)",
@@ -2292,7 +2307,11 @@
    "notes": "Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Laser Chess",
@@ -2325,9 +2344,9 @@
     "word",
     "drawing",
     "deduction",
-    "party",
-    "board"
-   ]
+    "party"
+   ],
+   "login": false
   },
   {
    "name": "Room For Games",
@@ -2347,17 +2366,18 @@
     "drawing",
     "party",
     "board"
-   ]
+   ],
+   "login": false
   },
   {
    "name": "BoardGameJoin",
    "url": "https://boardgamejoin.com/",
    "category": "platform",
-   "players": "1–100",
+   "players": "2–100",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Board and card classics, drawing telephone and Werewolf. Six-character invite code, no signup",
+   "notes": "Board and card classics, drawing telephone and Werewolf. Six-character invite code",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
@@ -2374,7 +2394,7 @@
    "name": "Board Game Universe",
    "url": "https://boardgameuniverse.com/",
    "category": "platform",
-   "players": "1–6",
+   "players": "2–6",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
@@ -2414,11 +2434,11 @@
    "name": "Game Night Central",
    "url": "https://gamenightcentral.net/",
    "category": "platform",
-   "players": "1–12",
+   "players": "2–12",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "50+ party games, 4-letter code, no signup; 1–12 seats by game",
+   "notes": "50+ party games, 4-letter code; 1–12 seats by game",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
@@ -2429,7 +2449,8 @@
     "deduction",
     "party",
     "board"
-   ]
+   ],
+   "login": false
   },
   {
    "name": "Juergen Koller games",
@@ -2439,7 +2460,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "29 games, six-digit code, 12 languages, no account",
+   "notes": "29 games, six-digit code, 12 languages",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
@@ -2450,13 +2471,14 @@
     "deduction",
     "party",
     "board"
-   ]
+   ],
+   "login": true
   },
   {
    "name": "Asobi Lounge",
    "url": "https://asobi-lounge.com/",
    "category": "platform",
-   "players": "1–20",
+   "players": "2–20",
    "mode": "lobby",
    "cost": "free",
    "provenance": "original",
@@ -2497,7 +2519,8 @@
    "notes": "60-second Boggle races, six languages, room codes",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Antakshari Online",
@@ -2514,7 +2537,8 @@
    "site_kind": "house",
    "genres": [
     "word"
-   ]
+   ],
+   "login": false
   },
   {
    "name": "Covert Board",
@@ -2524,15 +2548,15 @@
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Secret Hitler, Obshyr, Canard; room codes, no signup; 2–10 by game",
+   "notes": "Secret Hitler, Obshyr, Canard; room codes; 2–10 by game",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
    "genres": [
     "deduction",
-    "party",
     "board"
-   ]
+   ],
+   "login": false
   },
   {
    "name": "Little Golem",
@@ -2660,7 +2684,8 @@
     "word",
     "drawing",
     "party"
-   ]
+   ],
+   "login": false
   },
   {
    "name": "GHQ",
@@ -2680,14 +2705,15 @@
    "name": "Big Bean Battle",
    "url": "https://bigbeanbattle.com/",
    "category": "board",
-   "players": "1–8",
+   "players": "2–8",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
    "notes": "Push beans for garden plots, up to 8; join or host",
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "War of the Ring (online)",
@@ -2711,7 +2737,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Card duel; invite link or bot, no signup; English, French, Spanish",
+   "notes": "Card duel; invite link or bot; English, French, Spanish",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -2721,14 +2747,15 @@
    "name": "Fate of the Fellowship (fan)",
    "url": "https://scottenoc.github.io/Fate-of-the-fellowship/",
    "category": "board",
-   "players": "1–7",
+   "players": "2–7",
    "mode": "one-screen",
    "cost": "free",
    "provenance": "adaptation",
    "notes": "Unofficial; campaign modifiers, Firebase room codes",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Quiz Toolkit",
@@ -2738,11 +2765,12 @@
    "mode": "screen",
    "cost": "free",
    "provenance": "original",
-   "notes": "Host on the TV; phones join as QR buzzers, custom quizzes, no account",
+   "notes": "Host on the TV; phones join as QR buzzers, custom quizzes",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "tool"
+   "site_kind": "tool",
+   "login": false
   },
   {
    "name": "Bodogemu",
@@ -2769,7 +2797,8 @@
    "notes": "Guest play, lobby, spectators and tournaments",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Quoridor",
@@ -2821,14 +2850,15 @@
    "mode": "room",
    "cost": "free",
    "provenance": "classic",
-   "notes": "Create a room or play a live visitor; no account",
+   "notes": "Create a room or play a live visitor",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-06",
    "link_review": {
     "date": "2026-12-02",
     "finding": "Game page opened in browser"
-   }
+   },
+   "login": false
   },
   {
    "name": "Ashes Ascendancy (Ashteki)",
@@ -2869,7 +2899,8 @@
    "notes": "Unlicensed Radlands; quickplay lobbies, custom game, passive AI",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Bad Cards",
@@ -2999,10 +3030,18 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Link battles and a daily puzzle; Korean and English, no signup",
+   "notes": "Link battles and a daily puzzle; Korean and English",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false,
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Omok Board",
@@ -3012,7 +3051,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "original",
-   "notes": "14 games: omok, chess, 2048; AI or online, English UI, no signup",
+   "notes": "14 games: omok, chess, 2048; AI or online, English UI",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -3060,10 +3099,10 @@
    "last_checked": "2026-11-30",
    "site_kind": "house",
    "genres": [
-    "drawing",
-    "party",
-    "board"
-   ]
+    "board",
+    "party"
+   ],
+   "login": false
   },
   {
    "name": "Dicey Deal",
@@ -3087,7 +3126,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "classic",
-   "notes": "Koi-Koi; private rooms, ranked seasons, 12 languages, no signup",
+   "notes": "Koi-Koi; private rooms, ranked seasons, 12 languages",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30"
@@ -3188,7 +3227,11 @@
    "notes": "16 card games: Hearts, Spades, Euchre, Cribbage, Canasta",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Deckchair Games",
@@ -3243,7 +3286,8 @@
    "notes": "Railways of the Lost Atlas; live or a turn a day, hot-seat too",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-12-06"
+   "last_checked": "2026-12-06",
+   "login": false
   },
   {
    "name": "Tabletop Games (pass & play)",
@@ -3257,7 +3301,11 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "login": false,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "DUPE",
@@ -3284,7 +3332,8 @@
    "notes": "Lying game: one truth, everyone else bluffs; one phone each",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Dots and Boxes (rooms)",
@@ -3395,7 +3444,8 @@
    "notes": "Traditional Filipino three-in-a-row; ranked matchmaking",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "SpellHuntr",
@@ -3434,7 +3484,8 @@
     "drawing",
     "party",
     "board"
-   ]
+   ],
+   "login": false
   },
   {
    "name": "Party Game Hub",
@@ -3444,7 +3495,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Meme games, trivia, Word Spy and Draw & Pass. Five languages, no signup",
+   "notes": "Meme games, trivia, Word Spy and Draw & Pass. Five languages",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -3516,7 +3567,8 @@
    "notes": "Monopoly-style: room codes, open tables and a board builder",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Flub",
@@ -3543,7 +3595,8 @@
    "notes": "Taboo with public quick play; English, Portuguese, Spanish",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "openEtG",
@@ -3570,7 +3623,8 @@
    "notes": "Game of the Amazons; 6×6 to 16×16 boards, local play, lobbies",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "login": false
   },
   {
    "name": "Pizza-BG",
@@ -3653,7 +3707,10 @@
    "site_kind": "house",
    "genres": [
     "party"
-   ]
+   ],
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
   },
   {
    "name": "NumWit",

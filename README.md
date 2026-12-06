@@ -31,7 +31,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 <summary>Dots and Boxes · 2 versions</summary>
 
 - [Dots and Boxes (rooms)](https://www.dotboxes.com/) · 2–6 players · room link/code · no signup · Private rooms with a join code. Choose the grid size
-- [Dots and Boxes](https://www.dotsandboxes.online/) · 2 players · room link/code · Create a room or play a live visitor; no account
+- [Dots and Boxes](https://www.dotsandboxes.online/) · 2 players · room link/code · no signup · Create a room or play a live visitor
 
 </details>
 
@@ -66,9 +66,9 @@ Open a title to compare browser versions. Player counts and setup are per versio
 **Also play** · [Undercover Word](https://undercoverword.com/)
 
 <details>
-<summary>Browse 38 multi-game sites</summary>
+<summary>Browse 40 multi-game sites</summary>
 
-[Antakshari Online](https://antakshari.online/) · [Blip Party](https://www.blipparty.com/) · [Bluffdeck](https://bluffdeck.vercel.app/) · [Board Game Arena](https://boardgamearena.com/) · [Board Game Universe](https://boardgameuniverse.com/) · [BoardBattle](https://boardbattle.io) · [BoardGameJoin](https://boardgamejoin.com/) · [boardgames.zone](https://boardgames.zone/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Doot](https://doot.games/) · [Drawblins](https://drawblins.com/) · [Foony Hearts](https://foony.com/games/hearts) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [GoTrivia](https://gotrivia.org/) · [Huddle](https://www.huddlenight.com/games) · [Join Me Games](https://joinme.games) · [Juergen Koller games](https://games.juergenkoller.software/) · [Kinda Fun](https://kinda.fun/) · [muta.pro](https://muta.pro/en/) · [netgames.io](https://netgames.io/games/) · [OnePhone Party](https://onephone.party) · [OnlineParty.Games](https://onlineparty.games/play) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Pocket Circle](https://lucasforza.github.io/ImpostorGame/) · [Rocketcrab](https://rocketcrab.com/) · [Room For Games](https://roomforgames.com/) · [Slorp](https://slorp.net/) · [SpellHuntr](https://spellhuntr.com) · [SpyPals](https://spypals.com/) · [Table Party](https://tableparty.io/) · [Tavernly](https://tavernly.io/) · [Twentyroll](https://twentyroll.com/) · [Wordle (FateRound)](https://fateround.com/games/wordle)
+[Antakshari Online](https://antakshari.online/) · [Blip Party](https://www.blipparty.com/) · [Bluffdeck](https://bluffdeck.vercel.app/) · [Board Game Arena](https://boardgamearena.com/) · [Board Game Universe](https://boardgameuniverse.com/) · [BoardBattle](https://boardbattle.io) · [BoardGameJoin](https://boardgamejoin.com/) · [boardgames.zone](https://boardgames.zone/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Doot](https://doot.games/) · [Drawblins](https://drawblins.com/) · [Foony Hearts](https://foony.com/games/hearts) · [FunNode](https://www.funnode.com) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [GoTrivia](https://gotrivia.org/) · [Huddle](https://www.huddlenight.com/games) · [Join Me Games](https://joinme.games) · [Juergen Koller games](https://games.juergenkoller.software/) · [Kinda Fun](https://kinda.fun/) · [muta.pro](https://muta.pro/en/) · [netgames.io](https://netgames.io/games/) · [noriboard](https://noriboard.com) · [OnePhone Party](https://onephone.party) · [OnlineParty.Games](https://onlineparty.games/play) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Pocket Circle](https://lucasforza.github.io/ImpostorGame/) · [Rocketcrab](https://rocketcrab.com/) · [Room For Games](https://roomforgames.com/) · [Slorp](https://slorp.net/) · [SpellHuntr](https://spellhuntr.com) · [SpyPals](https://spypals.com/) · [Table Party](https://tableparty.io/) · [Tavernly](https://tavernly.io/) · [Twentyroll](https://twentyroll.com/) · [Wordle (FateRound)](https://fateround.com/games/wordle)
 
 </details>
 
@@ -87,7 +87,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Internet Scrabble Club](https://www.isc.ro/) | 2–4 | lobby | adaptation | needs an account · Serious Scrabble, signup + invites |
 | [Just One](https://just1.herokuapp.com/) | 3+ | room link/code | adaptation | no signup · Co-op clue-giving; the classic clone |
 | [Letter Jam (official)](https://letterjam.game/) | 2–6 | room link/code | official | no signup · Co-op word building by CGE |
-| [LexiClash](https://lexiclash.live/) | 2+ | room link/code | inspired | 60-second Boggle races, six languages, room codes |
+| [LexiClash](https://lexiclash.live/) | 2+ | room link/code | inspired | no signup · 60-second Boggle races, six languages, room codes |
 | [Lexulous](https://lexulous.com/) | 2–4 | async | inspired | needs an account · Scrabble-style, turn by turn or by email |
 | [Nanagrams](https://nanagrams.io/) | 2–8 | room link/code | inspired | no signup · Bananagrams-style tile racing. Private rooms for up to eight with voice chat. Optional account saves stats |
 | [One Word](https://oneword.games/) | 3–7 | room link/code | adaptation | no signup · Just One, cleaner UI |
@@ -100,14 +100,14 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [The Wiki Game](https://www.thewikigame.com/) | 2+ | room link/code | browser original | no signup · Wikipedia link race, room codes |
 | [Thereish](https://thereish.app/) | 2–6 | room link/code | browser original | no signup · Two words, everyone writes a bridge, and an AI grades how close the table landed |
 | [Woogles](https://woogles.io/) | 2 | lobby | adaptation | no signup · Competitive Scrabble rulesets, free and open source |
-| [WordBan](https://wordban.io) | 2+ | room link/code | adaptation | Taboo with public quick play; English, Portuguese, Spanish |
+| [WordBan](https://wordban.io) | 2+ | room link/code | adaptation | no signup · Taboo with public quick play; English, Portuguese, Spanish |
 
 ### Drawing
 
 <details>
 <summary>Browse 21 multi-game sites</summary>
 
-[Blip Party](https://www.blipparty.com/) · [BoardGameJoin](https://boardgamejoin.com/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Doot](https://doot.games/) · [Drawblins](https://drawblins.com/) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [Gidd.io](https://gidd.io) · [GoTrivia](https://gotrivia.org/) · [HopLobby](https://hoplobby.com) · [Join Me Games](https://joinme.games) · [Juergen Koller games](https://games.juergenkoller.software/) · [OnlineParty.Games](https://onlineparty.games/play) · [Orcade](https://orcade.netlify.app/) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Rocketcrab](https://rocketcrab.com/) · [Room For Games](https://roomforgames.com/) · [Slorp](https://slorp.net/) · [Table Party](https://tableparty.io/)
+[Blip Party](https://www.blipparty.com/) · [BoardGameJoin](https://boardgamejoin.com/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Doot](https://doot.games/) · [Drawblins](https://drawblins.com/) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [Gidd.io](https://gidd.io) · [GoTrivia](https://gotrivia.org/) · [Join Me Games](https://joinme.games) · [Juergen Koller games](https://games.juergenkoller.software/) · [noriboard](https://noriboard.com) · [OnlineParty.Games](https://onlineparty.games/play) · [Orcade](https://orcade.netlify.app/) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Rocketcrab](https://rocketcrab.com/) · [Room For Games](https://roomforgames.com/) · [Slorp](https://slorp.net/) · [Table Party](https://tableparty.io/)
 
 </details>
 
@@ -118,10 +118,10 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [DoodleGuesser](https://doodleguesser.com/) | 2–8 | room link/code | browser original | needs an account · 80-second turns, invite link |
 | [Drawasaurus](https://www.drawasaurus.org) | 4–16 | room link/code | browser original | no signup · Custom words, extra settings; host slides 4 to 16 seats |
 | [Drawception](https://drawception.com/) | 12 | async | inspired | no signup · Picture telephone with strangers, ten-minute rounds; 12 panels |
-| [Drawgame.io](https://drawgame.io/) | 2–8 | room link/code | browser original | Draw and guess, no ads |
+| [Drawgame.io](https://drawgame.io/) | 2–8 | room link/code | browser original | no signup · Draw and guess, no ads |
 | [Drawphone](https://drawphone.tannerkrewson.com/) | 3+ | room link/code | inspired | no signup · Code join, adjustable timer, no colour |
 | [Gartic Phone](https://garticphone.com/) | varies | room link/code | inspired | no signup · Drawing telephone. Anonymous mode uses a nickname. The site suggests a separate voice call |
-| [Imposketch](https://imposketch.io/) | 3–8 | room link/code | browser original | Impostor drawing, ~4 min rounds, QR join |
+| [Imposketch](https://imposketch.io/) | 3–8 | room link/code | browser original | no signup · Impostor drawing, ~4 min rounds, QR join |
 | [Sketch with Friends](https://sketchwithfriends.com/) | 2–10 | room link/code | inspired | no signup · Pictionary, party modifiers |
 | [Sketchful.io](https://sketchful.io/) | 2–256 | room link/code | browser original | no signup · Skribbl alternative, custom words; host sets the cap, 2 to 256 |
 | [skribbl.io](https://skribbl.io/) | 2–20 | room link/code | browser original | no signup · Private room links, multiple languages and custom word lists |
@@ -132,9 +132,9 @@ Open a title to compare browser versions. Player counts and setup are per versio
 **Also play** · [Chameleon (Find the Fox)](https://find-the-fox.com/) · [Imposketch](https://imposketch.io/) · [Imposter](https://imposter.app/online/) · [Quiz & Bluff](https://quizandbluff.com/en/)
 
 <details>
-<summary>Browse 27 multi-game sites</summary>
+<summary>Browse 28 multi-game sites</summary>
 
-[Blip Party](https://www.blipparty.com/) · [Bluffdeck](https://bluffdeck.vercel.app/) · [Board Game Arena](https://boardgamearena.com/) · [BoardGameJoin](https://boardgamejoin.com/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Covert Board](https://covertboard.com/) · [Doot](https://doot.games/) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [Huddle](https://www.huddlenight.com/games) · [Juergen Koller games](https://games.juergenkoller.software/) · [muta.pro](https://muta.pro/en/) · [netgames.io](https://netgames.io/games/) · [OnePhone Party](https://onephone.party) · [OnlineParty.Games](https://onlineparty.games/play) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Pocket Circle](https://lucasforza.github.io/ImpostorGame/) · [Rocketcrab](https://rocketcrab.com/) · [Slorp](https://slorp.net/) · [SpyPals](https://spypals.com/) · [Table Party](https://tableparty.io/) · [Twentyroll](https://twentyroll.com/) · [Ultimafia](https://ultimafia.com/)
+[Blip Party](https://www.blipparty.com/) · [Bluffdeck](https://bluffdeck.vercel.app/) · [Board Game Arena](https://boardgamearena.com/) · [BoardGameJoin](https://boardgamejoin.com/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Covert Board](https://covertboard.com/) · [Doot](https://doot.games/) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [Huddle](https://www.huddlenight.com/games) · [Juergen Koller games](https://games.juergenkoller.software/) · [muta.pro](https://muta.pro/en/) · [netgames.io](https://netgames.io/games/) · [noriboard](https://noriboard.com) · [OnePhone Party](https://onephone.party) · [OnlineParty.Games](https://onlineparty.games/play) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Pocket Circle](https://lucasforza.github.io/ImpostorGame/) · [Rocketcrab](https://rocketcrab.com/) · [Slorp](https://slorp.net/) · [SpyPals](https://spypals.com/) · [Table Party](https://tableparty.io/) · [Twentyroll](https://twentyroll.com/) · [Ultimafia](https://ultimafia.com/)
 
 </details>
 
@@ -150,7 +150,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Pro Avalon](https://www.proavalon.com) | 5–10 | lobby | adaptation | needs an account · Avalon with persistent lobbies |
 | [Secret Hitler (.io)](https://secrethitler.io) | 5–10 | lobby | adaptation | **link check inconclusive** · Public lobby opened in browser on 2026-12-02 · Public lobby and spectator view. An account is required to host |
 | [Secret Hitler (ethanl)](https://secret.ethanl.ee/) | 5–10 | room link/code | adaptation | no signup · Board-view implementation |
-| [Spyfall Online](https://spyfall.ch/en) | 3–12 | room link/code | adaptation | no signup · No signup, quick lobby, rounds in the browser; 3–6 and 7–12 lobbies |
+| [Spyfall Online](https://spyfall.ch/en) | 3–12 | room link/code | adaptation | no signup · Quick lobby, rounds in the browser; 3–6 and 7–12 lobbies |
 | [Sus Party](https://susparty.com/) | 3–20+ | room link/code | inspired | no signup · Among Us IRL with real-world tasks |
 | [Town of Salem](https://www.townofsalem.io/) | 7–15 | lobby | inspired | needs an account · Mafia-style role chaos in public queues; 7–15 seats |
 | [Undercover Word](https://undercoverword.com/) | 4–10 | room link/code | unconfirmed | no signup · Undercover / Who's the Spy, 4–10 players, guest play |
@@ -163,7 +163,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 <details>
 <summary>Browse 36 multi-game sites</summary>
 
-[Bad Cards](https://bad.cards) · [Blip Party](https://www.blipparty.com/) · [Bluffdeck](https://bluffdeck.vercel.app/) · [Board Game Arena](https://boardgamearena.com/) · [BoardBattle](https://boardbattle.io) · [BoardGameJoin](https://boardgamejoin.com/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Covert Board](https://covertboard.com/) · [Doot](https://doot.games/) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [GoTrivia](https://gotrivia.org/) · [GuessSong](https://www.guessong.app/) · [HopLobby](https://hoplobby.com) · [Huddle](https://www.huddlenight.com/games) · [Join Me Games](https://joinme.games) · [Juergen Koller games](https://games.juergenkoller.software/) · [Kinda Fun](https://kinda.fun/) · [muta.pro](https://muta.pro/en/) · [OnePhone Party](https://onephone.party) · [OnlineParty.Games](https://onlineparty.games/play) · [Orcade](https://orcade.netlify.app/) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Pocket Circle](https://lucasforza.github.io/ImpostorGame/) · [Rocketcrab](https://rocketcrab.com/) · [Room For Games](https://roomforgames.com/) · [Slorp](https://slorp.net/) · [SpellHuntr](https://spellhuntr.com) · [Table Party](https://tableparty.io/) · [Twentyroll](https://twentyroll.com/) · [Ultimafia](https://ultimafia.com/) · [Wordle (FateRound)](https://fateround.com/games/wordle)
+[Bad Cards](https://bad.cards) · [Blip Party](https://www.blipparty.com/) · [Bluffdeck](https://bluffdeck.vercel.app/) · [Board Game Arena](https://boardgamearena.com/) · [BoardBattle](https://boardbattle.io) · [BoardGameJoin](https://boardgamejoin.com/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Doot](https://doot.games/) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [GoTrivia](https://gotrivia.org/) · [GuessSong](https://www.guessong.app/) · [HopLobby](https://hoplobby.com) · [Huddle](https://www.huddlenight.com/games) · [Join Me Games](https://joinme.games) · [Juergen Koller games](https://games.juergenkoller.software/) · [Kinda Fun](https://kinda.fun/) · [muta.pro](https://muta.pro/en/) · [noriboard](https://noriboard.com) · [OnePhone Party](https://onephone.party) · [OnlineParty.Games](https://onlineparty.games/play) · [Orcade](https://orcade.netlify.app/) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Pocket Circle](https://lucasforza.github.io/ImpostorGame/) · [Rocketcrab](https://rocketcrab.com/) · [Room For Games](https://roomforgames.com/) · [Slorp](https://slorp.net/) · [SpellHuntr](https://spellhuntr.com) · [Table Party](https://tableparty.io/) · [Twentyroll](https://twentyroll.com/) · [Ultimafia](https://ultimafia.com/) · [Wordle (FateRound)](https://fateround.com/games/wordle)
 
 </details>
 
@@ -172,28 +172,28 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Cards Against Formality](https://www.cardsagainstformality.io/) | 3–10 | room link/code | adaptation | needs an account · Unofficial CAH; 3–10 players, room link, 23 languages |
 | [DUPE](https://play-dupe.vercel.app) | 2+ | room link/code | browser original | no signup · Online multiplayer bluffing; guest rooms |
 | [Flub](https://flub.party) | 2–8 | room link/code | browser original | no signup · Race to name a topic on a shared suit; portrait phone game |
-| [Greed Island](https://beanbag.joinity.site/games/greedisland/) | 2–12 | room link/code | inspired | Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards |
+| [Greed Island](https://beanbag.joinity.site/games/greedisland/) | 2–12 | room link/code | inspired | no signup · Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards |
 | [Longwave](https://longwave.web.app/) | 2+ | room link/code | adaptation | no signup · Real-time Wavelength. Each player joins the room link and can use voice chat |
 | [Massive Decks](https://md.rereadgames.com/) | 3+ | room link/code | adaptation | no signup · Cards Against Humanity with your own imported decks |
-| [Mintiendo](https://mintiendo.vercel.app) | 3–8 | room link/code | browser original | Lying game: one truth, everyone else bluffs; one phone each |
+| [Mintiendo](https://mintiendo.vercel.app) | 3–8 | room link/code | browser original | no signup · Lying game: one truth, everyone else bluffs; one phone each |
 | [Most Likely To](https://mostlikelyto.app) | 2+ | one device | classic rules | no signup · Swipe prompts on one device; same content as the app |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | room link/code | browser original | no signup · Host-run quiz, join on phone |
 | [NumWit](https://numwit.prajvex.com/) | 3–8 | room link/code | inspired | no signup · Pick the number closest to 80% of the group's average. Private rooms, public play and bots |
 | [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) | 3+ | room link/code | adaptation | no signup · Cards Against Humanity clone; the long-running one |
 | [Quack Stanley](https://quackstanley.net/) | 3+ | room link/code | inspired | no signup · Snake Oil-style pitch game; phones in the room, 3+ players |
-| [Quiz & Bluff](https://quizandbluff.com/en/) | 3–10 | room link/code | adaptation | Balderdash by another name; starts at 3 seats, bots fill |
-| [Scam With Your Friends](https://scam.gamefun.world/) | 1–4 | room link/code | adaptation | no signup · Web recreation of the co-op call-centre game. Voice chat for up to four |
+| [Quiz & Bluff](https://quizandbluff.com/en/) | 3–10 | room link/code | adaptation | no signup · Balderdash by another name; starts at 3 seats, bots fill |
+| [Scam With Your Friends](https://scam.gamefun.world/) | 2–4 | room link/code | adaptation | no signup · Web recreation of the co-op call-centre game. Voice chat for up to four |
 | [Wavelength Game](https://wavelengthgame.app/) | 2+ | one device | adaptation | no signup · Pass one device. Two-player co-op or teams of four or more. Site estimates 10–15 min |
 | [Wits & Wagers](https://witswagers.live/) | 3–7 | room link/code | adaptation | **link check inconclusive** · Game setup opened in browser on 2026-12-02 · no signup · Betting trivia: closest guess wins, no need to be right |
 
 ### Cards and boards
 
-**Also play** · [Coup Online](https://www.chickenkoup.com/)
+**Also play** · [Coup Online](https://www.chickenkoup.com/) · [Greed Island](https://beanbag.joinity.site/games/greedisland/)
 
 <details>
-<summary>Browse 25 multi-game sites</summary>
+<summary>Browse 29 multi-game sites</summary>
 
-[4 in a Row](https://4inarow.online/) · [Board Game Arena](https://boardgamearena.com/) · [Board Game Universe](https://boardgameuniverse.com/) · [BoardBattle](https://boardbattle.io) · [BoardGameJoin](https://boardgamejoin.com/) · [boardgames.zone](https://boardgames.zone/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Covert Board](https://covertboard.com/) · [Foony Hearts](https://foony.com/games/hearts) · [Game Night Central](https://gamenightcentral.net/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [HopLobby](https://hoplobby.com) · [Join Me Games](https://joinme.games) · [Juergen Koller games](https://games.juergenkoller.software/) · [muta.pro](https://muta.pro/en/) · [netgames.io](https://netgames.io/games/) · [OnlineParty.Games](https://onlineparty.games/play) · [PlayNinja](https://playninja.co/games) · [Rocketcrab](https://rocketcrab.com/) · [Room For Games](https://roomforgames.com/) · [Table Party](https://tableparty.io/) · [Tavernly](https://tavernly.io/) · [Wordle (FateRound)](https://fateround.com/games/wordle)
+[4 in a Row](https://4inarow.online/) · [Board Game Arena](https://boardgamearena.com/) · [Board Game Universe](https://boardgameuniverse.com/) · [BoardBattle](https://boardbattle.io) · [BoardGameJoin](https://boardgamejoin.com/) · [boardgames.zone](https://boardgames.zone/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Card Game Parade](https://cardgameparade.com) · [Covert Board](https://covertboard.com/) · [Foony Hearts](https://foony.com/games/hearts) · [FunNode](https://www.funnode.com) · [Game Night Central](https://gamenightcentral.net/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [HopLobby](https://hoplobby.com) · [Huddle](https://www.huddlenight.com/games) · [Join Me Games](https://joinme.games) · [Juergen Koller games](https://games.juergenkoller.software/) · [muta.pro](https://muta.pro/en/) · [netgames.io](https://netgames.io/games/) · [noriboard](https://noriboard.com) · [PlayNinja](https://playninja.co/games) · [Rocketcrab](https://rocketcrab.com/) · [Room For Games](https://roomforgames.com/) · [Table Party](https://tableparty.io/) · [Tabletop Games (pass & play)](https://tabletop-games.vercel.app) · [Tavernly](https://tavernly.io/) · [Wordle (FateRound)](https://fateround.com/games/wordle)
 
 </details>
 
@@ -205,8 +205,8 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Azul Tiles](https://www.azultiles.com/) | 2–4 | lobby | adaptation | needs an account · Azul; create a game or join the open-games list |
 | [Backgammon Galaxy](https://backgammongalaxy.com/) | 2 | lobby | classic rules | no signup · Backgammon; live lobby and tournaments |
 | [Backstabbr](https://backstabbr.com) | 2–7 | async | adaptation | needs an account · Diplomacy; live or async, no dice, pure negotiation |
-| [Badlands Online (Radlands)](https://badlands.gugs.dev/) | 2 | lobby | adaptation | Unlicensed Radlands; quickplay lobbies, custom game, passive AI |
-| [Big Bean Battle](https://bigbeanbattle.com/) | 1–8 | room link/code | browser original | Push beans for garden plots, up to 8; join or host |
+| [Badlands Online (Radlands)](https://badlands.gugs.dev/) | 2 | lobby | adaptation | no signup · Unlicensed Radlands; quickplay lobbies, custom game, passive AI |
+| [Big Bean Battle](https://bigbeanbattle.com/) | 2–8 | room link/code | browser original | no signup · Push beans for garden plots, up to 8; join or host |
 | [Blazing 8s](https://blaze-arena8.pages.dev/) | 2–6 | room link/code | classic rules | needs an account · Crazy Eights with avatars and a room code; no login |
 | [Bomb Busters table](https://bombbusters.app/) | 2–5 | room link/code | adaptation | no signup · Unofficial table for the 2025 SdJ winner; co-op defusing |
 | [Boxcars (bgammon)](https://bgammon.org) | 2 | lobby | classic rules | no signup · Open-source backgammon; rated games, browser or app |
@@ -216,9 +216,9 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | inspired | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Dicey Deal](https://diceydeal.com/) | 2–8 | room link/code | inspired | no signup · Property trading with custom deals and optional bots. Private rooms |
 | [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official client; base set free, expansions by subscription · paid tier |
-| [Dots and Boxes](https://www.dotsandboxes.online/) | 2 | room link/code | classic rules | Create a room or play a live visitor; no account |
+| [Dots and Boxes](https://www.dotsandboxes.online/) | 2 | room link/code | classic rules | no signup · Create a room or play a live visitor |
 | [Dots and Boxes (rooms)](https://www.dotboxes.com/) | 2–6 | room link/code | classic rules | no signup · Private rooms with a join code. Choose the grid size |
-| [Fate of the Fellowship (fan)](https://scottenoc.github.io/Fate-of-the-fellowship/) | 1–7 | one device | adaptation | Unofficial; campaign modifiers, Firebase room codes |
+| [Fate of the Fellowship (fan)](https://scottenoc.github.io/Fate-of-the-fellowship/) | 2–7 | one device | adaptation | no signup · Unofficial; campaign modifiers, Firebase room codes |
 | [Flip 7 (Board Game Arena)](https://boardgamearena.com/gamepanel?game=flipseven) | 3–12 | lobby | official | needs an account · Free to host on BGA. Supports larger groups at one table |
 | [Flip 7 (pass & play)](https://flip7-digital.vercel.app) | 2–8 | one device | adaptation | no signup · Pass one device, first to 200 points |
 | [Flip 7 (room codes)](https://gamesnight.me/games/flip7) | 2–7 | room link/code | adaptation | no signup · Private multiplayer or solo against bots. Share a link or room code |
@@ -228,9 +228,9 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [GEMP (Star Wars CCG)](https://gemp.starwarsccg.org/gemp-swccg/) | 2 | lobby | adaptation | needs an account · Star Wars CCG, the dead-licence card game, in the browser |
 | [GHQ](https://www.playghq.com/) | 2 | lobby | adaptation | no signup · Kurt Vonnegut's lost 2-player game; rapid, rated, pass-and-play |
 | [Gomoku](https://gomoku.online) | 2 | room link/code | classic rules | no signup · Invite a friend by link, use one device, or play AI. Boards include 10×10, 15×15 and 20×20 |
-| [GOTA](https://gota.gg) | 2–8 | lobby | adaptation | Game of the Amazons; 6×6 to 16×16 boards, local play, lobbies |
+| [GOTA](https://gota.gg) | 2–8 | lobby | adaptation | no signup · Game of the Amazons; 6×6 to 16×16 boards, local play, lobbies |
 | [Hanab Live](https://hanab.live) | 2–5 | room link/code | adaptation | needs an account · Free co-op Hanabi with replays. A new username and password create an account |
-| [Hanafuda Legends](https://hanafudalegends.com) | 2 | room link/code | classic rules | Koi-Koi; private rooms, ranked seasons, 12 languages, no signup |
+| [Hanafuda Legends](https://hanafudalegends.com) | 2 | room link/code | classic rules | Koi-Koi; private rooms, ranked seasons, 12 languages |
 | [Hearthsea](https://hearthsea.com) | 2–6 | room link/code | inspired | needs an account · Catan-style, people and AI; username invites or a QR code |
 | [Innovation (isotropic)](https://innovation.isotropic.org/) | 2–4 | async | adaptation | needs an account · Beta; sign in with Google or GitHub |
 | [Isle of Sevens](https://isleofsevens.com) | 3–4 | room link/code | inspired | needs an account · 3D Catan with a daily puzzle, leaderboards, bots and a tutorial |
@@ -239,13 +239,13 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Jinteki](https://www.jinteki.net/) | 2 | lobby | adaptation | needs an account · Android: Netrunner; expects you to know the game |
 | [KeyForge (The Crucible)](https://thecrucible.online) | 2 | lobby | adaptation | needs an account · Community server; archon and sealed decks |
 | [Labyrinth](https://labyrinth-boardgame.pages.dev/) | 2–4 | room link/code | adaptation | no signup · Peer-to-peer; the host's browser runs the game |
-| [Landgrab](https://landgrab.top) | 2–6 | room link/code | inspired | Monopoly-style: room codes, open tables and a board builder |
+| [Landgrab](https://landgrab.top) | 2–6 | room link/code | inspired | no signup · Monopoly-style: room codes, open tables and a board builder |
 | [Laser Chess](https://gamesnight.me/games/laser-chess) | 2 | room link/code | inspired | needs an account · Khet-style laser duel; casual or ranked, share a link |
-| [Liar's Dice Project](https://liarsdiceproject.com/) | varies | room link/code | classic rules | Guest seat, create or join a room |
+| [Liar's Dice Project](https://liarsdiceproject.com/) | varies | room link/code | classic rules | no signup · Guest seat, create or join a room |
 | [Lichess](https://lichess.org/) | 2 | lobby | classic rules | needs an account · Chess; ad-free and open source, no paywalls |
 | [lidraughts](https://lidraughts.org/) | 2 | lobby | classic rules | needs an account · Draughts and checkers variants; free, open source |
 | [ligungi](https://ligungi.org) | 2 | lobby | adaptation | needs an account · Browser adaptation of Gungi's 2022 rules. Friend games, puzzles and rated play |
-| [Lost Atlas Live](https://play.lostatlas.live/) | 2+ | room link/code | adaptation | Railways of the Lost Atlas; live or a turn a day, hot-seat too |
+| [Lost Atlas Live](https://play.lostatlas.live/) | 2+ | room link/code | adaptation | no signup · Railways of the Lost Atlas; live or a turn a day, hot-seat too |
 | [Mahjong4Friends](https://mahjong4friends.com/) | 4 | room link/code | classic rules | no signup · American (NMJL) or Chinese mahjong; rooms or bots |
 | [Monopoly Online](https://monopoly-game.io/en) | 2–5 | lobby | adaptation | needs an account · Guest play, no registration; real-time rooms |
 | [openEtG](https://etg.dek.im) | 2 | lobby | adaptation | needs an account · Elements-style CCG; accounts, chat and PvP |
@@ -257,16 +257,16 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [PlayDrift Dominoes](https://dominoes.playdrift.com/) | 2 | lobby | classic rules | no signup · Dominoes with strangers: draw, block, all-fives; 2 players |
 | [PlayHex](https://playhex.org/) | 2 | lobby | classic rules | no signup · Hex; open source, play people or bots |
 | [Quoridor](https://quoridor.online) | 2 | lobby | adaptation | no signup · Two-player races. Use matchmaking, a private link or code, or share one device |
-| [Qwixx Online](https://qwixx.online/) | 2–5 | one device | adaptation | Roll-and-write sheets on one device; unaffiliated build |
-| [Richup](https://richup.io/) | 2–8 | room link/code | adaptation | Monopoly with trading, no account |
-| [Set with Friends](https://setwithfriends.com/) | 2+ | room link/code | adaptation | no signup · Real-time Set; join any open room, no account |
+| [Qwixx Online](https://qwixx.online/) | 2–5 | one device | adaptation | no signup · Roll-and-write sheets on one device; unaffiliated build |
+| [Richup](https://richup.io/) | 2–8 | room link/code | adaptation | no signup · Monopoly with trading |
+| [Set with Friends](https://setwithfriends.com/) | 2+ | room link/code | adaptation | no signup · Real-time Set; join any open room |
 | [Sheriff of Nottingham](https://sheriff-of-nottingham.eastasia.cloudapp.azure.com/) | 3–6 | room link/code | adaptation | no signup · Unofficial; bluffing and bribery, room code, Royal Goods and Black Market modules |
 | [SKYJO](https://skyjo-game.vercel.app/) | 2–4 | one device | adaptation | no signup · Local 2–4, or online 2 via a copy-paste code |
 | [Swords and Ravens](https://swordsandravens.net/) | 3–6 | async | adaptation | needs an account · A Game of Thrones BG, 2nd ed plus all three expansions |
 | [Table Mahjong](https://tablemahjong.com/online-mahjong/) | 2–4 | room link/code | classic rules | no signup · Hong Kong mahjong on a four-seat table. Private link or four-letter code. AI fills empty seats |
-| [Tak](https://playtak.com) | 2 | lobby | adaptation | Guest play, lobby, spectators and tournaments |
-| [Tapatan](https://playtapatan.com) | 2 | lobby | classic rules | Traditional Filipino three-in-a-row; ranked matchmaking |
-| [Tatane](https://playtatane.com) | 2 | room link/code | browser original | no signup · Card duel; invite link or bot, no signup; English, French, Spanish |
+| [Tak](https://playtak.com) | 2 | lobby | adaptation | no signup · Guest play, lobby, spectators and tournaments |
+| [Tapatan](https://playtapatan.com) | 2 | lobby | classic rules | no signup · Traditional Filipino three-in-a-row; ranked matchmaking |
+| [Tatane](https://playtatane.com) | 2 | room link/code | browser original | no signup · Card duel; invite link or bot; English, French, Spanish |
 | [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | adaptation | needs an account · Async Terra Mystica with seasonal tournaments; account |
 | [The Iron Throne (AGoT LCG)](https://theironthrone.net) | 2 | lobby | adaptation | needs an account · A Game of Thrones LCG; every house, lobby play |
 | [TileLord](https://tilelord.com/play) | 2–5 | room link/code | adaptation | needs an account · Carcassonne with 6+ expansions, private lobbies and timers; solo needs no account |
@@ -293,41 +293,41 @@ Pick a title on the site to check seats, signup and price.
 | [Board Game Xtreme](https://boardgamextreme.online) | lobby | no signup · Brass: Birmingham, Eclipse, SETI, Dominant Species, Sagrada; async |
 | [BoardBattle](https://boardbattle.io) | lobby | no signup · 42 games: chess, Go, gin rummy, trivia, word races; tournaments |
 | [BoardGame Battles](https://boardgamebattles.app) | lobby | no signup · Portuguese classics: truco, buraco, domino, xadrez, ludo; English version |
-| [BoardGameJoin](https://boardgamejoin.com/) | room link/code | needs an account · Board and card classics, drawing telephone and Werewolf. Six-character invite code, no signup |
+| [BoardGameJoin](https://boardgamejoin.com/) | room link/code | needs an account · Board and card classics, drawing telephone and Werewolf. Six-character invite code |
 | [BoardGamePlay](https://boardgameplay.com/) | room link/code | needs an account · Six euros only: Rurik, Manhattan Project: Energy Empire |
 | [Boardgamers.Space](https://boardgamers.space) | lobby | needs an account · Power Grid, Gaia Project, Puerto Rico 1897, Clash of Cultures; leagues |
-| [boardgames.zone](https://boardgames.zone/) | room link/code | 61 games incl. chess, Go, backgammon; share a link, no signup |
+| [boardgames.zone](https://boardgames.zone/) | room link/code | no signup · 61 games incl. chess, Go, backgammon; share a link |
 | [BoardSpace](https://boardspace.net/) | lobby | needs an account · Abstracts: Hex, Twixt, YINSH, DVONN, Tzaar, Gobblet; account |
 | [Boardzilla](https://boardzilla.io) | lobby | needs an account · Beta: 7 Wonders Duel, Chicago Express and more |
 | [Bodogemu](https://bodogemu.com) | async | needs an account · Turn-based: Amazons, Breakthrough, Dou Shou Qi, Atari Go |
 | [BrettspielWelt](https://www.brettspielwelt.de/) | lobby | needs an account · Carcassonne, Catan, Puerto Rico, Tichu, YINSH, DVONN; English toggle |
 | [BS.FYI](https://bs.fyi/) | room link/code | **link check inconclusive** · Dou Dizhu and its table-code form opened on 2026-12-02 · needs an account · Dou Dizhu, Big 2, Tiến Lên and other card and board classics. Private tables and AI |
 | [BuddyBoardGames](https://buddyboardgames.com/) | room link/code | no signup · 40 classics in one room name: Uno, Yahtzee, Canasta, Euchre, Mahjong, Azul; light ads |
-| [Card Game Parade](https://cardgameparade.com) | lobby | 16 card games: Hearts, Spades, Euchre, Cribbage, Canasta |
+| [Card Game Parade](https://cardgameparade.com) | lobby | no signup · 16 card games: Hearts, Spades, Euchre, Cribbage, Canasta |
 | [Casual Arena](https://www.casualarena.com/) | room link/code | needs an account · Pool, cards and board games |
-| [Covert Board](https://covertboard.com/) | room link/code | Secret Hitler, Obshyr, Canard; room codes, no signup; 2–10 by game |
+| [Covert Board](https://covertboard.com/) | room link/code | no signup · Secret Hitler, Obshyr, Canard; room codes; 2–10 by game |
 | [Deckchair Games](https://deckchair.games) | room link/code | no signup · Private tables by link or four-letter code for cards such as Hearts and Spades. Bots can fill seats |
 | [Foony Hearts](https://foony.com/games/hearts) | room link/code | no signup · Hearts, Spades, Gin Rummy, Euchre, Chess, Go, 8-Ball Pool, Ludo, Checkers, Mancala, Sudoku; invite rooms + bots |
 | [FreeBoardGames.org](https://www.freeboardgames.org/) | room link/code | no signup · Open source: Skat, Doppelkopf, Bridge plus Sushi Go and Skull clones |
-| [FunNode](https://www.funnode.com) | lobby | Chess, backgammon, spades, Farkle, Liar's Dice; no install |
+| [FunNode](https://www.funnode.com) | lobby | no signup · Chess, backgammon, spades, Farkle, Liar's Dice; no install |
 | [Game Night](https://gamenight.zone/) | room link/code | no signup · Chess, card games and board classics. Share a private link or room code |
-| [Game Night Central](https://gamenightcentral.net/) | room link/code | 50+ party games, 4-letter code, no signup; 1–12 seats by game |
+| [Game Night Central](https://gamenightcentral.net/) | room link/code | no signup · 50+ party games, 4-letter code; 1–12 seats by game |
 | [Game Park](https://game-park.com) | lobby | needs an account · Licensed euros: Nidavellir, Faraway, Living Forest; hosting a friendly game needs a subscription |
 | [GameWave](https://gamewave.fun/) | room link/code | needs an account · Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up |
 | [Gidd.io](https://gidd.io) | room link/code | no signup · Crazy Eights, Yatzy, Categories, Werewolf, Guess Drawing and GeoClash. Create a lobby and pick a game |
-| [GoTrivia](https://gotrivia.org/) | room link/code | Six games: trivia, Pictionary, Scattergories, Know Me Best |
-| [Huddle](https://www.huddlenight.com/games) | room link/code | 7 games incl. Spyfall, Wavelength, ITO; 4-digit code, no signup |
+| [GoTrivia](https://gotrivia.org/) | room link/code | no signup · Six games: trivia, Pictionary, Scattergories, Know Me Best |
+| [Huddle](https://www.huddlenight.com/games) | room link/code | 7 games incl. Spyfall, Wavelength, ITO; 4-digit code |
 | [ItsYourTurn](https://itsyourturn.com) | async | needs an account · Async classics: chess, backgammon, Battleship, Othello |
-| [Juergen Koller games](https://games.juergenkoller.software/) | room link/code | 29 games, six-digit code, 12 languages, no account |
+| [Juergen Koller games](https://games.juergenkoller.software/) | room link/code | needs an account · 29 games, six-digit code, 12 languages |
 | [Little Golem](https://littlegolem.net/) | async | needs an account · Turn-based abstracts: Hex, Twixt, Go, chess; account |
 | [Mattle](https://mattle.online/) | room link/code | no signup · Splendor, 6 nimmt!, Take 5 reimplementations + clock tool; 2–5 by game |
 | [muta.pro](https://muta.pro/en/) | lobby | Mafia (6–16), Alias and Charades (4–16), and board and card classics. English catalog |
 | [netgames.io](https://netgames.io/games/) | room link/code | no signup · One Night Ultimate Werewolf 3–29, Avalon 5–10, Codewords 4+, Love Letter 2–4 and three more |
-| [noriboard](https://noriboard.com) | room link/code | Link battles and a daily puzzle; Korean and English, no signup |
-| [Omok Board](https://omokboard.com) | lobby | no signup · 14 games: omok, chess, 2048; AI or online, English UI, no signup |
+| [noriboard](https://noriboard.com) | room link/code | no signup · Link battles and a daily puzzle; Korean and English |
+| [Omok Board](https://omokboard.com) | lobby | no signup · 14 games: omok, chess, 2048; AI or online, English UI |
 | [Online Board Gamers](https://www.onlineboardgamers.com/) | async | needs an account · Splotter catalogue: Food Chain Magnate, Indonesia, Antiquity; 2–6 |
 | [PaperGames.io](https://papergames.io/en/) | room link/code | no signup · Chess, checkers, battleship, connect 4, backgammon, reversi |
-| [Party Game Hub](https://partygamehub.app) | room link/code | no signup · Meme games, trivia, Word Spy and Draw & Pass. Five languages, no signup |
+| [Party Game Hub](https://partygamehub.app) | room link/code | no signup · Meme games, trivia, Word Spy and Draw & Pass. Five languages |
 | [Play Abstract Games](https://playabstractgames.com) | lobby | needs an account · Connect 4, Reversi, Gomoku, Checkers, chess; account |
 | [Play Lounge](https://playlounge.live/) | room link/code | needs an account · Two-player board games, room code |
 | [Playboard](https://playboard.gg/en) | room link/code | no signup · Classic games with per-title seat counts and private invite links. Chess, checkers and backgammon |
@@ -337,8 +337,8 @@ Pick a title on the site to check seats, signup and price.
 | [Simple Card Games](https://www.simplecardgames.com/) | room link/code | needs an account · Spades, hearts, euchre, no sign-up |
 | [SpellHuntr](https://spellhuntr.com) | lobby | needs an account · Three games: Word Hunt, Takeover and Gauntlet; rooms and matchmaking, 2-8 |
 | [Table Party](https://tableparty.io/) | room link/code | no signup · Word Grid, Undercover, Lucky Seven and Channel Surf (up to 30). Scribble Race and Spectrum seat up to 100 |
-| [Tabletop Games (pass & play)](https://tabletop-games.vercel.app) | one device | 40 two-player pass-and-play boards on one device |
-| [Tavernly](https://tavernly.io/) | room link/code | Familiar board games and Quillery, a word-tile game. Private rooms and bots. Seats vary |
+| [Tabletop Games (pass & play)](https://tabletop-games.vercel.app) | one device | no signup · 40 two-player pass-and-play boards on one device |
+| [Tavernly](https://tavernly.io/) | room link/code | no signup · Familiar board games and Quillery, a word-tile game. Private rooms and bots. Seats vary |
 | [Trickster Cards](https://www.trickstercards.com/) | room link/code | no signup · Euchre/Hearts/Spades/500 + video chat |
 | [Ultimafia](https://ultimafia.com/) | lobby | needs an account · Mafia, Werewolf, Secret Hitler, Texas Hold'em; 100+ Mafia roles, custom setups, ranked play |
 | [Yucata](https://www.yucata.de/en) | async | needs an account · 200+ board and card games; free, ad-free, turn-based since the 90s |
@@ -347,8 +347,8 @@ Pick a title on the site to check seats, signup and price.
 
 | Site | Common setup | Notes |
 |---|---|---|
-| [4 in a Row](https://4inarow.online/) | room link/code | Four in a Row plus 3D variant and a separate 3x3 cube puzzle on the same domain |
-| [Antakshari Online](https://antakshari.online/) | room link/code | Word Chain and Word Scramble; private rooms or random matchmaking |
+| [4 in a Row](https://4inarow.online/) | room link/code | no signup · Four in a Row plus 3D variant and a separate 3x3 cube puzzle on the same domain |
+| [Antakshari Online](https://antakshari.online/) | room link/code | no signup · Word Chain and Word Scramble; private rooms or random matchmaking |
 | [Bad Cards](https://bad.cards) | room link/code | needs an account · Multi-game hub: Bad Cards fill-blank, Bad Memes caption, Bad Questions, Bad Texts, Dafuq, Drinking Rules · paid tier |
 | [Beanbag](https://beanbag.joinity.site/) | room link/code | needs an account · 11 games incl. Greed Island, Fakeypedia, Hive Mind; 4-letter code |
 | [Blip Party](https://www.blipparty.com/) | screen + phones | no signup · 61 trivia, drawing and bluffing games. Open the host screen and share the room code |
@@ -357,21 +357,21 @@ Pick a title on the site to check seats, signup and price.
 | [GamingCouch](https://gamingcouch.com/) | screen + phones | no signup · Arcade party games with a shared screen and phone controllers. Remote groups can screen-share |
 | [GuessSong](https://www.guessong.app/) | one device | no signup · Two games: one-device clip-guessing party game plus async Spotify Taste Quiz link |
 | [Herd Games](https://herdgamesonline.com/) | room link/code | needs an account · Match the Herd, team trivia |
-| [HopLobby](https://hoplobby.com) | room link/code | One lobby link: kart racing, party boards, bluffing cards |
-| [Join Me Games](https://joinme.games) | screen + phones | Each on their own phone, game up on the TV; several party games |
+| [HopLobby](https://hoplobby.com) | room link/code | no signup · One lobby link: kart racing, party boards, bluffing cards |
+| [Join Me Games](https://joinme.games) | screen + phones | no signup · Each on their own phone, game up on the TV; several party games |
 | [Kinda Fun](https://kinda.fun/) | room link/code | no signup · Invalid, This Meeting Has Points and The Wrongest Words; room codes |
 | [LanPlay](https://lanplays.com/) | screen + phones | no signup · 14 mini-games, TV plus phones as controllers; room code |
 | [LetsDrawIt](https://letsdraw.it/) | room link/code | needs an account · Guess n Draw, drawing contest and copy-the-picture, rooms |
 | [OnePhone Party](https://onephone.party) | one device | no signup · Pass-one-phone games; several modes, no install |
-| [OnlineParty.Games](https://onlineparty.games/play) | room link/code | 19 originals: Imposter Word, Bomb Relay, Spectrum Shift |
+| [OnlineParty.Games](https://onlineparty.games/play) | room link/code | no signup · 19 originals: Imposter Word, Bomb Relay, Spectrum Shift |
 | [Orcade](https://orcade.netlify.app/) | room link/code | no signup · 4 mini-games: Art Part, Draw Flaw, Path Math, Square Pair |
 | [Out of Context](https://outofcontext.party/) | room link/code | no signup · Jackbox- and Telestrations-style mini-game suite |
-| [PlayNinja](https://playninja.co/games) | room link/code | no signup · 23 party games plus an async quiz; 2–30 seats by game, no account |
+| [PlayNinja](https://playninja.co/games) | room link/code | no signup · 23 party games plus an async quiz; 2–30 seats by game |
 | [PLAYROOM](https://playroom-game.com/en) | room link/code | needs an account · Japanese arcade puzzle races; 9 games in English |
 | [Pocket Circle](https://lucasforza.github.io/ImpostorGame/) | one device | no signup · Impostor, Bomb, Who am I? and Twit; one phone, offline after caching, shared profiles |
-| [Room For Games](https://roomforgames.com/) | room link/code | Who Am I?, Forbidden Words, Hangman; four languages |
+| [Room For Games](https://roomforgames.com/) | room link/code | no signup · Who Am I?, Forbidden Words, Hangman; four languages |
 | [Slorp](https://slorp.net/) | room link/code | no signup · Odd Duck, Catsup and Smart Cookies for groups. Draw My Words and One-Word Clues for two |
-| [SpyPals](https://spypals.com/) | room link/code | no signup · Imposter and Traitor: The Final War; rooms, no account |
+| [SpyPals](https://spypals.com/) | room link/code | no signup · Imposter and Traitor: The Final War; rooms |
 | [Traitors](https://snakeout.tannerkrewson.com/) | room link/code | no signup · Two games: Sabotage (Resistance) and Banishment (Mafia); 5–10, bots fill 3–4 |
 | [Twentyroll](https://twentyroll.com/) | room link/code | needs an account · Free account hosts up to three games a day. Guests join by code. Includes Imposter and Trivia Night · paid tier |
 | [Wordle (FateRound)](https://fateround.com/games/wordle) | room link/code | no signup · 50+ room-code games incl Wordle, Chess, Ludo, Mafia, Codewords, Five Dice, Trivia, Rummy, Bingo |
@@ -383,7 +383,7 @@ Pick a title on the site to check seats, signup and price.
 | [Asobi Lounge](https://asobi-lounge.com/) | lobby | needs an account · Shogi, mahjong, go and house games. Online matches use Google sign-in. Guests can play solo or against AI |
 | [Boardit](https://playboardit.com/) | room link/code | needs an account · Property Rush, Trivia Tavern, Ludo, Who's the Spy and Draw and Guess. Five-character codes |
 | [Boardly](https://boardly.online/) | room link/code | no signup · Guess the Spy, Alias, Sketch & Guess and Yahtzee. Guest rooms by link. Game cards show seats and time |
-| [FunClubGroup](https://funclubgroup.com/) | screen + phones | needs an account · Trivia, bingo, spin wheel on the big screen; QR join, no signup |
+| [FunClubGroup](https://funclubgroup.com/) | screen + phones | needs an account · Trivia, bingo, spin wheel on the big screen; QR join |
 | [GameBuddies](https://gamebuddies.io/) | room link/code | no signup · Bingo, Letter Rush, Schooled!, WereBuddies |
 
 ### Community-made games
@@ -406,14 +406,14 @@ Use these for a shared table, pieces or prompts. Rule automation varies by tool.
 | [Deck of Cards](https://deck.of.cards/) | no signup · Physics card table, no rules |
 | [Decrypto (screen-share)](https://whoawhoa.github.io/decrypto/) | no signup · Codes only; screen-share and note-take |
 | [DragnCards](https://dragncards.com/) | no signup · Free platform for co-op card games: Marvel Champions, LotR LCG, WotR card game |
-| [PlayingCards.io](https://playingcards.io/) | needs an account · Private card tables with preset and custom layouts. Players move cards and enforce the rules · paid tier |
+| [PlayingCards.io](https://playingcards.io/) | needs an account · Private card tables with preset and custom layouts; Premium unlocks extra rooms and layouts · paid tier |
 | [PsyCat Games](https://www.psycatgames.com/) | no signup · Prompt generators: Never Have I Ever, Would You Rather |
-| [Quiz Toolkit](https://quiztoolkit.com) | Host on the TV; phones join as QR buzzers, custom quizzes, no account |
+| [Quiz Toolkit](https://quiztoolkit.com) | no signup · Host on the TV; phones join as QR buzzers, custom quizzes |
 | [Screentop](https://screentop.gg/) | needs an account · Browser tabletop: Ahoy, Beacon Patrol, Codex, City of Winter |
 | [Tabletopia](https://tabletopia.com/) | needs an account · Sandbox with tabletop setups for many titles. Players move pieces and follow the rules |
 | [Taboo (word generator)](https://playtaboo.com/) | no signup · No rooms; screen-share the word |
 | [Untap.in](https://untap.in) | needs an account · Play-test any TCG in the browser; manual rules, free |
-| [VirtualTabletop.io](https://virtualtabletop.io/) | no signup · Virtual table, no rules engine; rooms by name, no account |
+| [VirtualTabletop.io](https://virtualtabletop.io/) | no signup · Virtual table, no rules engine; rooms by name |
 
 <a name="free-on-board-game-arena"></a>
 
@@ -458,7 +458,7 @@ Selected titles from the [award jury](https://www.spiel-des-jahres.de/en/bestof2
 
 ## Reading the tables
 
-Link check 2026-12-06 · 15 HTTP 200 · 236 older or unchecked.
+Link check 2026-12-06 · 16 HTTP 200 · 235 older or unchecked.
 
 The weekly probe checks web responses. Dated browser notes describe what opened during manual review. The [archive](data/games.json) records excluded links and their latest probe results.
 
