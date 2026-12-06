@@ -2,7 +2,7 @@
 
 [![link probe](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml/badge.svg)](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml) [![CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)
 
-249 browser listings for game night in the room or on a call.
+251 browser listings for game night in the room or on a call.
 
 [Play tonight](#play-tonight) · [Find a title](#find-a-title) · [Browse games](#browse-games) · [Multi-game sites](#multi-game-sites) · [Virtual tables and tools](#virtual-tables-and-tools)
 
@@ -66,9 +66,9 @@ Open a title to compare browser versions. Player counts and setup are per versio
 **Also play** · [Undercover Word](https://undercoverword.com/)
 
 <details>
-<summary>Browse 32 multi-game sites</summary>
+<summary>Browse 34 multi-game sites</summary>
 
-[Blip Party](https://www.blipparty.com/) · [Bluffdeck](https://bluffdeck.vercel.app/) · [Board Game Arena](https://boardgamearena.com/) · [Board Game Universe](https://boardgameuniverse.com/) · [BoardBattle](https://boardbattle.io) · [BoardGameJoin](https://boardgamejoin.com/) · [boardgames.zone](https://boardgames.zone/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Doot](https://doot.games/) · [Drawblins](https://drawblins.com/) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [GoTrivia](https://gotrivia.org/) · [Huddle](https://www.huddlenight.com/games) · [Join Me Games](https://joinme.games) · [Juergen Koller games](https://games.juergenkoller.software/) · [muta.pro](https://muta.pro/en/) · [netgames.io](https://netgames.io/games/) · [OnePhone Party](https://onephone.party) · [OnlineParty.Games](https://onlineparty.games/play) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Rocketcrab](https://rocketcrab.com/) · [Room For Games](https://roomforgames.com/) · [Slorp](https://slorp.net/) · [SpyPals](https://spypals.com/) · [Table Party](https://tableparty.io/) · [Tavernly](https://tavernly.io/) · [Twentyroll](https://twentyroll.com/)
+[Blip Party](https://www.blipparty.com/) · [Bluffdeck](https://bluffdeck.vercel.app/) · [Board Game Arena](https://boardgamearena.com/) · [Board Game Universe](https://boardgameuniverse.com/) · [BoardBattle](https://boardbattle.io) · [BoardGameJoin](https://boardgamejoin.com/) · [boardgames.zone](https://boardgames.zone/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Doot](https://doot.games/) · [Drawblins](https://drawblins.com/) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [GoTrivia](https://gotrivia.org/) · [Huddle](https://www.huddlenight.com/games) · [Join Me Games](https://joinme.games) · [Juergen Koller games](https://games.juergenkoller.software/) · [Kinda Fun](https://kinda.fun/) · [muta.pro](https://muta.pro/en/) · [netgames.io](https://netgames.io/games/) · [OnePhone Party](https://onephone.party) · [OnlineParty.Games](https://onlineparty.games/play) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Pocket Circle](https://lucasforza.github.io/ImpostorGame/) · [Rocketcrab](https://rocketcrab.com/) · [Room For Games](https://roomforgames.com/) · [Slorp](https://slorp.net/) · [SpyPals](https://spypals.com/) · [Table Party](https://tableparty.io/) · [Tavernly](https://tavernly.io/) · [Twentyroll](https://twentyroll.com/)
 
 </details>
 
@@ -137,9 +137,9 @@ Open a title to compare browser versions. Player counts and setup are per versio
 **Also play** · [Chameleon (Find the Fox)](https://find-the-fox.com/) · [Imposketch](https://imposketch.io/) · [Imposter](https://imposter.app/online/)
 
 <details>
-<summary>Browse 25 multi-game sites</summary>
+<summary>Browse 26 multi-game sites</summary>
 
-[Blip Party](https://www.blipparty.com/) · [Bluffdeck](https://bluffdeck.vercel.app/) · [Board Game Arena](https://boardgamearena.com/) · [BoardGameJoin](https://boardgamejoin.com/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Covert Board](https://covertboard.com/) · [Doot](https://doot.games/) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [Huddle](https://www.huddlenight.com/games) · [Juergen Koller games](https://games.juergenkoller.software/) · [muta.pro](https://muta.pro/en/) · [netgames.io](https://netgames.io/games/) · [OnePhone Party](https://onephone.party) · [OnlineParty.Games](https://onlineparty.games/play) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Rocketcrab](https://rocketcrab.com/) · [Slorp](https://slorp.net/) · [SpyPals](https://spypals.com/) · [Table Party](https://tableparty.io/) · [Twentyroll](https://twentyroll.com/)
+[Blip Party](https://www.blipparty.com/) · [Bluffdeck](https://bluffdeck.vercel.app/) · [Board Game Arena](https://boardgamearena.com/) · [BoardGameJoin](https://boardgamejoin.com/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Covert Board](https://covertboard.com/) · [Doot](https://doot.games/) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [Huddle](https://www.huddlenight.com/games) · [Juergen Koller games](https://games.juergenkoller.software/) · [muta.pro](https://muta.pro/en/) · [netgames.io](https://netgames.io/games/) · [OnePhone Party](https://onephone.party) · [OnlineParty.Games](https://onlineparty.games/play) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Pocket Circle](https://lucasforza.github.io/ImpostorGame/) · [Rocketcrab](https://rocketcrab.com/) · [Slorp](https://slorp.net/) · [SpyPals](https://spypals.com/) · [Table Party](https://tableparty.io/) · [Twentyroll](https://twentyroll.com/)
 
 </details>
 
@@ -168,9 +168,9 @@ Open a title to compare browser versions. Player counts and setup are per versio
 **Also play** · [Fishbowl / Salad Bowl](https://fishbowl-game.com/)
 
 <details>
-<summary>Browse 28 multi-game sites</summary>
+<summary>Browse 30 multi-game sites</summary>
 
-[Blip Party](https://www.blipparty.com/) · [Bluffdeck](https://bluffdeck.vercel.app/) · [Board Game Arena](https://boardgamearena.com/) · [BoardBattle](https://boardbattle.io) · [BoardGameJoin](https://boardgamejoin.com/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Covert Board](https://covertboard.com/) · [Doot](https://doot.games/) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [GoTrivia](https://gotrivia.org/) · [HopLobby](https://hoplobby.com) · [Huddle](https://www.huddlenight.com/games) · [Join Me Games](https://joinme.games) · [Juergen Koller games](https://games.juergenkoller.software/) · [muta.pro](https://muta.pro/en/) · [OnePhone Party](https://onephone.party) · [OnlineParty.Games](https://onlineparty.games/play) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Rocketcrab](https://rocketcrab.com/) · [Room For Games](https://roomforgames.com/) · [Slorp](https://slorp.net/) · [Table Party](https://tableparty.io/) · [Twentyroll](https://twentyroll.com/)
+[Blip Party](https://www.blipparty.com/) · [Bluffdeck](https://bluffdeck.vercel.app/) · [Board Game Arena](https://boardgamearena.com/) · [BoardBattle](https://boardbattle.io) · [BoardGameJoin](https://boardgamejoin.com/) · [Boardit](https://playboardit.com/) · [Boardly](https://boardly.online/) · [Covert Board](https://covertboard.com/) · [Doot](https://doot.games/) · [Game Night Central](https://gamenightcentral.net/) · [GameBuddies](https://gamebuddies.io/) · [GameWave](https://gamewave.fun/) · [Gidd.io](https://gidd.io) · [GoTrivia](https://gotrivia.org/) · [HopLobby](https://hoplobby.com) · [Huddle](https://www.huddlenight.com/games) · [Join Me Games](https://joinme.games) · [Juergen Koller games](https://games.juergenkoller.software/) · [Kinda Fun](https://kinda.fun/) · [muta.pro](https://muta.pro/en/) · [OnePhone Party](https://onephone.party) · [OnlineParty.Games](https://onlineparty.games/play) · [Party Game Hub](https://partygamehub.app) · [PlayNinja](https://playninja.co/games) · [Pocket Circle](https://lucasforza.github.io/ImpostorGame/) · [Rocketcrab](https://rocketcrab.com/) · [Room For Games](https://roomforgames.com/) · [Slorp](https://slorp.net/) · [Table Party](https://tableparty.io/) · [Twentyroll](https://twentyroll.com/)
 
 </details>
 
@@ -364,6 +364,7 @@ Pick a title on the site to check seats, signup and price.
 | [Herd Games](https://herdgamesonline.com/) | room link/code | needs an account · Match the Herd, team trivia |
 | [HopLobby](https://hoplobby.com) | room link/code | One lobby link: kart racing, party boards, bluffing cards |
 | [Join Me Games](https://joinme.games) | screen + phones | Each on their own phone, game up on the TV; several party games |
+| [Kinda Fun](https://kinda.fun/) | room link/code | no signup · Invalid, This Meeting Has Points and The Wrongest Words; room codes |
 | [LanPlay](https://lanplays.com/) | screen + phones | 14 mini-games, TV plus phones as controllers; room code |
 | [LetsDrawIt](https://letsdraw.it/) | room link/code | Guess n Draw, drawing contest and copy-the-picture, rooms |
 | [OnePhone Party](https://onephone.party) | one device | Pass-one-phone games; several modes, no install |
@@ -371,6 +372,7 @@ Pick a title on the site to check seats, signup and price.
 | [Out of Context](https://outofcontext.party/) | room link/code | Jackbox- and Telestrations-style mini-game suite |
 | [PlayNinja](https://playninja.co/games) | room link/code | 23 party games plus an async quiz; 2–30 seats by game, no account |
 | [PLAYROOM](https://playroom-game.com/en) | room link/code | Japanese arcade puzzle races; 9 games in English |
+| [Pocket Circle](https://lucasforza.github.io/ImpostorGame/) | one device | no signup · Impostor, Bomb, Who am I? and Twit; one phone, offline after caching, shared profiles |
 | [Room For Games](https://roomforgames.com/) | room link/code | Who Am I?, Forbidden Words, Hangman; four languages |
 | [Slorp](https://slorp.net/) | room link/code | Odd Duck, Catsup and Smart Cookies for groups. Draw My Words and One-Word Clues for two |
 | [SpyPals](https://spypals.com/) | room link/code | Imposter and Traitor: The Final War; rooms, no account |
@@ -458,7 +460,7 @@ Selected titles from the [award jury](https://www.spiel-des-jahres.de/en/bestof2
 
 ## Reading the tables
 
-Link check 2026-12-05 · 6 HTTP 200 · 243 older or unchecked.
+Link check 2026-12-06 · 2 HTTP 200 · 249 older or unchecked.
 
 The weekly probe checks web responses. Dated browser notes describe what opened during manual review. The [archive](data/games.json) records excluded links and their latest probe results.
 

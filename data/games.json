@@ -3587,6 +3587,45 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-05"
+  },
+  {
+   "name": "Kinda Fun",
+   "url": "https://kinda.fun/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Invalid, This Meeting Has Points and The Wrongest Words; room codes",
+   "site_kind": "house",
+   "login": false,
+   "genres": [
+    "word",
+    "party"
+   ],
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "Pocket Circle",
+   "url": "https://lucasforza.github.io/ImpostorGame/",
+   "category": "platform",
+   "players": "2–20",
+   "mode": "one-screen",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Impostor, Bomb, Who am I? and Twit; one phone, offline after caching, shared profiles",
+   "site_kind": "house",
+   "login": false,
+   "genres": [
+    "word",
+    "deduction",
+    "party"
+   ],
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
   }
  ],
  "dead": [
