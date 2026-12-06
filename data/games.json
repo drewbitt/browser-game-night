@@ -302,7 +302,10 @@
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "house",
-   "login": false
+   "login": false,
+   "genres": [
+    "deduction"
+   ]
   },
   {
    "name": "Pro Avalon",
@@ -361,7 +364,8 @@
    "site_kind": "catalog",
    "genres": [
     "deduction",
-    "party"
+    "party",
+    "board"
    ],
    "login": true
   },
@@ -537,7 +541,11 @@
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "house",
-   "login": false
+   "login": false,
+   "genres": [
+    "drawing",
+    "party"
+   ]
   },
   {
    "name": "Tavernly",
@@ -721,7 +729,10 @@
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "catalog",
-   "login": false
+   "login": false,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Board Game Arena",
@@ -755,7 +766,10 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": true
+   "login": true,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Mattle",
@@ -769,7 +783,10 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": false
+   "login": false,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "FreeBoardGames.org",
@@ -783,7 +800,12 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": false
+   "login": false,
+   "genres": [
+    "word",
+    "deduction",
+    "board"
+   ]
   },
   {
    "name": "BoardGamePlay",
@@ -797,7 +819,10 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": true
+   "login": true,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "BrettspielWelt",
@@ -811,7 +836,10 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": true
+   "login": true,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "PlayOK",
@@ -825,7 +853,10 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": true
+   "login": true,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "FunNode",
@@ -872,7 +903,10 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": false
+   "login": false,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Hanab Live",
@@ -968,7 +1002,12 @@
    "link_review": {
     "date": "2026-12-02",
     "finding": "Chess and its friend-play setup opened"
-   }
+   },
+   "genres": [
+    "word",
+    "deduction",
+    "board"
+   ]
   },
   {
    "name": "Boardly",
@@ -1005,7 +1044,11 @@
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "house",
-   "login": true
+   "login": true,
+   "genres": [
+    "board",
+    "party"
+   ]
   },
   {
    "name": "Slorp",
@@ -1041,7 +1084,10 @@
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "house",
-   "login": false
+   "login": false,
+   "genres": [
+    "party"
+   ]
   },
   {
    "name": "SpyPals",
@@ -1150,7 +1196,10 @@
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "catalog",
-   "login": true
+   "login": true,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Simple Card Games",
@@ -1165,7 +1214,10 @@
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "catalog",
-   "login": false
+   "login": false,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "FunClubGroup",
@@ -1180,7 +1232,11 @@
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "mixed",
-   "login": true
+   "login": true,
+   "genres": [
+    "word",
+    "party"
+   ]
   },
   {
    "name": "Multiplayer Quiz",
@@ -1303,6 +1359,8 @@
    "site_kind": "house",
    "genres": [
     "word",
+    "deduction",
+    "drawing",
     "party",
     "board"
    ]
@@ -1320,7 +1378,10 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Playboard",
@@ -1335,7 +1396,10 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Taboo Party",
@@ -1381,7 +1445,13 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "house"
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party"
+   ]
   },
   {
    "name": "GameSocial",
@@ -1396,7 +1466,14 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "site_kind": "house"
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "BS.FYI",
@@ -1415,7 +1492,10 @@
     "date": "2026-12-06",
     "finding": "Dou Dizhu family table created as guest host"
    },
-   "login": false
+   "login": false,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "BuddyBoardGames",
@@ -1430,7 +1510,11 @@
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "catalog",
-   "login": false
+   "login": false,
+   "genres": [
+    "word",
+    "board"
+   ]
   },
   {
    "name": "PaperGames.io",
@@ -1445,7 +1529,10 @@
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "catalog",
-   "login": false
+   "login": false,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Bloob.io",
@@ -1460,7 +1547,12 @@
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "catalog",
-   "login": false
+   "login": false,
+   "genres": [
+    "word",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "PlayNinja",
@@ -1532,7 +1624,12 @@
    "http": 200,
    "last_checked": "2026-11-30",
    "site_kind": "house",
-   "login": false
+   "login": false,
+   "genres": [
+    "word",
+    "drawing",
+    "party"
+   ]
   },
   {
    "name": "Scam With Your Friends",
@@ -1831,7 +1928,10 @@
    "login": true,
    "status": "ok",
    "http": 200,
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "DragnCards",
@@ -2024,7 +2124,10 @@
    "http": 200,
    "last_checked": "2026-11-30",
    "site_kind": "house",
-   "login": true
+   "login": true,
+   "genres": [
+    "drawing"
+   ]
   },
   {
    "name": "Decryptr",
@@ -2100,7 +2203,10 @@
    "http": 200,
    "last_checked": "2026-11-30",
    "site_kind": "catalog",
-   "login": true
+   "login": true,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Rally the Troops",
@@ -2115,7 +2221,10 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Online Board Gamers",
@@ -2130,7 +2239,10 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "site_kind": "catalog"
+   "site_kind": "catalog",
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "lidraughts",
@@ -2294,7 +2406,13 @@
    "http": 200,
    "last_checked": "2026-11-30",
    "site_kind": "house",
-   "login": true
+   "login": true,
+   "genres": [
+    "word",
+    "drawing",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "Greed Island",
@@ -2487,7 +2605,14 @@
    "http": 200,
    "last_checked": "2026-11-30",
    "site_kind": "mixed",
-   "login": true
+   "login": true,
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ]
   },
   {
    "name": "muta.pro",
@@ -2571,7 +2696,11 @@
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "login": true
+   "login": true,
+   "genres": [
+    "word",
+    "board"
+   ]
   },
   {
    "name": "Blazing 8s",
@@ -2785,7 +2914,10 @@
    "login": true,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Tak",
@@ -2990,7 +3122,11 @@
    "login": true,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "word",
+    "board"
+   ]
   },
   {
    "name": "Secret Hitler (.io)",
@@ -3022,7 +3158,10 @@
    "login": true,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "noriboard",
@@ -3057,7 +3196,10 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": false
+   "login": false,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Play Abstract Games",
@@ -3071,7 +3213,10 @@
    "login": true,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "BoardGame Battles",
@@ -3085,7 +3230,10 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": false
+   "login": false,
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "HopLobby",
@@ -3146,7 +3294,11 @@
    "login": true,
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "word",
+    "board"
+   ]
   },
   {
    "name": "Untap.in",
@@ -3248,7 +3400,11 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": false
+   "login": false,
+   "genres": [
+    "word",
+    "board"
+   ]
   },
   {
    "name": "Boardzilla",
@@ -3364,7 +3520,10 @@
    "notes": "Power Grid, Gaia Project, Puerto Rico 1897, Clash of Cultures; leagues",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Board Game Xtreme",
@@ -3378,7 +3537,11 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": false
+   "login": false,
+   "genres": [
+    "deduction",
+    "board"
+   ]
   },
   {
    "name": "ligungi",
@@ -3543,7 +3706,10 @@
    "notes": "Async abstracts: Twixt, Fendo, Meridians, Urbino, King's Valley",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-11-30",
+   "genres": [
+    "board"
+   ]
   },
   {
    "name": "Isle of Sevens",
@@ -4042,6 +4208,164 @@
     "drawing"
    ],
    "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "Drawize",
+   "url": "https://www.drawize.com/",
+   "category": "drawing",
+   "players": "2–100",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Draw-and-guess private rooms to 100, Teams mode and Drawize Phone telephone chains; custom words",
+   "site_kind": "house",
+   "genres": [
+    "drawing",
+    "party"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "Imposter Games",
+   "url": "https://www.impostergames.io/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "17 lobby-code games: drawing, word and question imposters, Guess Who duel-tournament deduction, Battleship and more",
+   "site_kind": "catalog",
+   "genres": [
+    "drawing",
+    "deduction",
+    "word",
+    "party"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "VeryBoringGames",
+   "url": "https://www.veryboringgames.com/",
+   "category": "platform",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Notebook hub in one persistent private room: Paper Telephone drawing, Bluff and Imposter deduction, board classics",
+   "site_kind": "catalog",
+   "genres": [
+    "drawing",
+    "deduction",
+    "word",
+    "party",
+    "board"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "Fake Artist Rooms",
+   "url": "https://impostergames.org/fake-artist",
+   "category": "drawing",
+   "players": "3–8",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "adaptation",
+   "notes": "One-line Fake Artist drawing rooms plus online word-imposter rooms with public listings; share a code",
+   "site_kind": "house",
+   "genres": [
+    "drawing",
+    "deduction",
+    "word",
+    "party"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "Pocket Party",
+   "url": "https://web.pocketparty.app/online-party-games",
+   "category": "platform",
+   "players": "3–12",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Browser room/QR hub: Imposter Artist, Mr White similar-word bluff and Spy location games; guests join on the web",
+   "site_kind": "catalog",
+   "genres": [
+    "drawing",
+    "deduction",
+    "word",
+    "party"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "Play Werewolf",
+   "url": "https://play-werewolf.app/",
+   "category": "deduction",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "classic",
+   "notes": "Moderator deals secret Werewolf roles to each phone; dedicated or temporary moderator, custom role decks",
+   "site_kind": "tool",
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "TeamBridge",
+   "url": "https://teambridge.app/games",
+   "category": "platform",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free+paid",
+   "provenance": "original",
+   "notes": "Scribble, Cosel telephone and Fake Artist drawing for video calls; one lobby link, free plays refill over days",
+   "site_kind": "catalog",
+   "genres": [
+    "drawing",
+    "deduction",
+    "word",
+    "party"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "Boardgames.io",
+   "url": "https://boardgames.io/en/",
+   "category": "platform",
+   "players": "2",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "classic",
+   "notes": "15 two-player classics by invite link, random queue or bot; guest account, ratings and post-game move analysis",
+   "site_kind": "catalog",
+   "genres": [
+    "board"
+   ],
+   "login": false,
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-06"
@@ -4909,13 +5233,6 @@
    ]
   },
   {
-   "name": "Splendor",
-   "bgg": 148228,
-   "versions": [
-    "https://gemerchant.org/"
-   ]
-  },
-  {
    "name": "Scrabble",
    "bgg": 320,
    "versions": [
@@ -4927,7 +5244,8 @@
    "name": "Taboo",
    "bgg": 1111,
    "versions": [
-    "https://tabooparty.online/"
+    "https://tabooparty.online/",
+    "https://wordban.io"
    ]
   },
   {
@@ -4935,6 +5253,56 @@
    "versions": [
     "https://scattergoriesonline.net/",
     "https://stopots.com/en/"
+   ]
+  },
+  {
+   "name": "Boggle",
+   "bgg": 258,
+   "versions": [
+    "https://www.ewordchallenge.net/",
+    "https://bogglewizard.net/",
+    "https://serpentinegame.com/"
+   ]
+  },
+  {
+   "name": "Backgammon",
+   "bgg": 271,
+   "versions": [
+    "https://backgammongalaxy.com/",
+    "https://bgammon.org"
+   ]
+  },
+  {
+   "name": "Checkers and Draughts",
+   "versions": [
+    "https://247checkers.com/",
+    "https://checkersclub.com/lobby",
+    "https://lidraughts.org/",
+    "https://flyingking.vercel.app/"
+   ]
+  },
+  {
+   "name": "Mahjong",
+   "versions": [
+    "https://tablemahjong.com/online-mahjong/",
+    "https://mahjong4friends.com/"
+   ]
+  },
+  {
+   "name": "Cards Against Humanity",
+   "bgg": 50381,
+   "versions": [
+    "https://www.cardsagainstformality.io/",
+    "https://md.rereadgames.com/",
+    "https://pyx-1.pretendyoure.xyz/"
+   ]
+  },
+  {
+   "name": "Monopoly",
+   "bgg": 1406,
+   "versions": [
+    "https://richup.io/",
+    "https://monopoly-game.io/en"
    ]
   }
  ]
