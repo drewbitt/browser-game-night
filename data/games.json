@@ -632,15 +632,15 @@
    "name": "Uno Freak",
    "url": "https://play.unofreak.com/",
    "category": "board",
-   "players": "2–10",
+   "players": "2+",
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "UNO clone; account optional, registration recommended for ranks and nicknames",
+   "notes": "UNO clone; account adds nicknames and ranks",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": true
+   "login": false
   },
   {
    "name": "Set with Friends",
@@ -731,7 +731,7 @@
    "mode": "room",
    "cost": "free+paid",
    "provenance": "official",
-   "notes": "~1,470 licensed games; Premium unlocks some tables",
+   "notes": "Licensed board games; a Premium member must create Premium tables, free players can join",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -751,7 +751,7 @@
    "mode": "async",
    "cost": "free",
    "provenance": "official",
-   "notes": "200+ board and card games; free, ad-free, turn-based since the 90s",
+   "notes": "200+ board and card games; turn-based since 2001",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
@@ -1160,12 +1160,12 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Spades, hearts, euchre, no sign-up",
+   "notes": "Spades, hearts, euchre",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
    "site_kind": "catalog",
-   "login": true
+   "login": false
   },
   {
    "name": "FunClubGroup",
@@ -1409,13 +1409,13 @@
    "notes": "Dou Dizhu, Big 2, Tiến Lên and other card and board classics. Private tables and AI",
    "status": "flaky",
    "http": 406,
-   "last_checked": "2026-11-30",
+   "last_checked": "2026-12-06",
    "site_kind": "catalog",
    "link_review": {
-    "date": "2026-12-02",
-    "finding": "Dou Dizhu and its table-code form opened"
+    "date": "2026-12-06",
+    "finding": "Dou Dizhu family table created as guest host"
    },
-   "login": true
+   "login": false
   },
   {
    "name": "BuddyBoardGames",
@@ -1488,11 +1488,11 @@
    "name": "GameWave",
    "url": "https://gamewave.fun/",
    "category": "platform",
-   "players": "2–10",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Love Letter, Codenames, Spyfall, Resistance, Wavelength; no sign-up",
+   "notes": "Love Letter, Codenames, Spyfall, Resistance, Wavelength",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
@@ -1503,7 +1503,7 @@
     "party",
     "board"
    ],
-   "login": true
+   "login": false
   },
   {
    "name": "Cards Against Formality",
@@ -1711,9 +1711,9 @@
    "cost": "free",
    "provenance": "original",
    "notes": "7 games incl. Spyfall, Wavelength, ITO; 4-digit code",
-   "status": "ok",
-   "http": 200,
-   "last_checked": "2026-11-30",
+   "status": "flaky",
+   "http": 502,
+   "last_checked": "2026-12-06",
    "site_kind": "catalog",
    "genres": [
     "word",
@@ -1745,9 +1745,9 @@
    "cost": "free",
    "provenance": "adaptation",
    "notes": "Two Rooms and a Boom; roles dealt to each phone, in person",
-   "status": "ok",
-   "http": 200,
-   "last_checked": "2026-11-30"
+   "status": "dead",
+   "http": 404,
+   "last_checked": "2026-12-06"
   },
   {
    "name": "Monopoly Online",
@@ -1757,11 +1757,11 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Guest play, no registration; real-time rooms",
+   "notes": "Real-time rooms",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "login": true
+   "login": false
   },
   {
    "name": "opolyx",
@@ -1942,9 +1942,9 @@
    "cost": "free",
    "provenance": "adaptation",
    "notes": "Betting trivia: closest guess wins, no need to be right",
-   "status": "flaky",
-   "http": 0,
-   "last_checked": "2026-11-30",
+   "status": "ok",
+   "http": 200,
+   "last_checked": "2026-12-06",
    "link_review": {
     "date": "2026-12-02",
     "finding": "Game setup opened in browser"
@@ -2497,7 +2497,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "original",
-   "notes": "Mafia (6–16), Alias and Charades (4–16), and board and card classics. English catalog",
+   "notes": "Mafia (6–16), Alias and Charades (4–16), board/classic catalog. Account unlocks room/lobby play; Geogessr needs none",
    "genres": [
     "word",
     "deduction",
@@ -2506,7 +2506,8 @@
    ],
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-12-06"
+   "last_checked": "2026-12-06",
+   "login": true
   },
   {
    "name": "LexiClash",
@@ -2580,11 +2581,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "classic",
-   "notes": "Crazy Eights with avatars and a room code; no login",
+   "notes": "Crazy Eights with avatars and a room code",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-11-30",
-   "login": true
+   "login": false
   },
   {
    "name": "Bluffdeck",
@@ -3002,11 +3003,12 @@
    "notes": "Public lobby and spectator view. An account is required to host",
    "http": 403,
    "status": "flaky",
-   "last_checked": "2026-11-30",
+   "last_checked": "2026-12-06",
    "link_review": {
     "date": "2026-12-06",
-    "finding": "Works; Cloudflare challenges automated probes"
-   }
+    "finding": "Lobby and spectator view opened in browser; hosting prompts log-in"
+   },
+   "login": true
   },
   {
    "name": "Game Park",
@@ -3126,10 +3128,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "classic",
-   "notes": "Koi-Koi; private rooms, ranked seasons, 12 languages",
+   "notes": "Koi-Koi; private rooms need no account, ranked seasons do",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-06",
+   "login": false
   },
   {
    "name": "Arcadia Games",
@@ -3269,11 +3272,11 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Italian; castle card duel, guest play, beta",
+   "notes": "Italian; castle card duel, beta",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-30",
-   "login": true
+   "login": false
   },
   {
    "name": "Lost Atlas Live",
@@ -3881,6 +3884,167 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-06"
+  },
+  {
+   "name": "PartyRoomGames",
+   "url": "https://partyroomgames.com/games",
+   "category": "platform",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "47 live room-code games: bluffing, trivia, Sketch Clues/Relay drawing, votes and closest-guess",
+   "site_kind": "catalog",
+   "genres": [
+    "party",
+    "word",
+    "drawing"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "Party Jam",
+   "url": "https://partyjam.tv/en/games",
+   "category": "platform",
+   "players": "2+",
+   "mode": "screen",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "11 Jackbox-style games on shared screen/TV; phones as controllers via room code",
+   "site_kind": "house",
+   "genres": [
+    "party",
+    "word",
+    "drawing",
+    "deduction"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "PlaywithBuddies",
+   "url": "https://playwithbuddies.com/games",
+   "category": "platform",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "19 browser games in one switchable room: Doodle Dash drawing modes, co-op quests, racing, strategy and sports",
+   "site_kind": "house",
+   "genres": [
+    "party",
+    "drawing",
+    "board"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "Apateon",
+   "url": "https://apateon.app/games",
+   "category": "platform",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "adaptation",
+   "notes": "28 board/party adaptations in one 4-letter room with bots: Impostor, Spyfall, Just One, Flip 7, Gem Duel, chess",
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "deduction",
+    "party",
+    "board",
+    "drawing"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "Time to Play Games",
+   "url": "https://time-to-play.games/",
+   "category": "platform",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "8 games: Oh Hell, Swoop, Deckhand drafting, Evosketch drawing, Liar's Dice, Yatzy",
+   "site_kind": "catalog",
+   "genres": [
+    "board",
+    "party",
+    "drawing"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "JKLM.FUN",
+   "url": "https://jklm.fun/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "lobby",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "BombParty typing-under-pressure, PopSauce image quiz, and Master of the Grid; public rooms",
+   "site_kind": "catalog",
+   "genres": [
+    "word",
+    "party"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "BigBoard Games",
+   "url": "https://bigboard.games/play",
+   "category": "platform",
+   "players": "2+",
+   "mode": "screen",
+   "cost": "free",
+   "provenance": "original",
+   "notes": "Phones edge-to-edge form one board: Tower Defense, Tilt Run maze, Mole Pop, jigsaw, chess, sea battle",
+   "site_kind": "house",
+   "genres": [
+    "party",
+    "board"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
+  },
+  {
+   "name": "CrowdParty",
+   "url": "https://crowdparty.app/quick",
+   "category": "platform",
+   "players": "2–10",
+   "mode": "screen",
+   "cost": "free+paid",
+   "provenance": "original",
+   "notes": "Shared-screen hub: Trivia, Pick Who, Two Truths, With-Draw drawing, Charades, Bingo; free tier 10 players/15 rounds",
+   "site_kind": "house",
+   "genres": [
+    "party",
+    "word",
+    "drawing"
+   ],
+   "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-06"
   }
  ],
  "dead": [
@@ -4394,7 +4558,7 @@
    "players": "2–10+",
    "platform": "iOS + Android",
    "price": "Free, packs $0.99–4.99",
-   "notes": "Publisher's own app; 610 spectrum cards, no ads",
+   "notes": "Publisher's own app; over 610 spectrum cards, 390 app-only, no ads",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-11-28"
@@ -4435,7 +4599,7 @@
   {
    "name": "Codenames",
    "url": "https://www.czechgames.com/games/codenames-app/",
-   "players": "2–8+",
+   "players": "2–4",
    "platform": "iOS + Android",
    "price": "$4.99",
    "notes": "Official CGE app",
@@ -4468,7 +4632,7 @@
   {
    "name": "Jackbox Party Essentials",
    "url": "https://www.netflix.com/games/82089527",
-   "players": "3–8",
+   "players": "2–8",
    "platform": "TV or browser",
    "price": "Netflix plan",
    "notes": "Fibbage 4, Drawful 2, Quiplash 3; phones as controllers",
@@ -4484,7 +4648,8 @@
    "price": "Free",
    "notes": "50+ games: chess, ludo, cards, social deduction",
    "status": "ok",
-   "http": 301
+   "http": 200,
+   "last_checked": "2026-12-06"
   },
   {
    "name": "Charades",
@@ -4494,17 +4659,19 @@
    "price": "Free",
    "notes": "One phone passed around, team scoring",
    "status": "ok",
-   "http": 301
+   "http": 200,
+   "last_checked": "2026-12-06"
   },
   {
    "name": "Heads Up!",
    "url": "https://apps.apple.com/us/app/heads-up/id623592465",
    "players": "2+",
    "platform": "iOS + Android",
-   "price": "$1.99",
+   "price": "$1.99 on iOS; free on Google Play, extra decks about $1.99",
    "notes": "One phone on the forehead, team scoring",
    "status": "ok",
-   "http": 301
+   "http": 200,
+   "last_checked": "2026-12-06"
   }
  ],
  "sdj2026": [
@@ -4715,6 +4882,59 @@
    "versions": [
     "https://longwave.web.app/",
     "https://wavelengthgame.app/"
+   ]
+  },
+  {
+   "name": "Just One",
+   "bgg": 254640,
+   "versions": [
+    "https://just1.herokuapp.com/",
+    "https://oneword.games/"
+   ]
+  },
+  {
+   "name": "The Resistance: Avalon",
+   "bgg": 128882,
+   "versions": [
+    "https://www.proavalon.com",
+    "https://avalon.fun/"
+   ]
+  },
+  {
+   "name": "Secret Hitler",
+   "bgg": 188834,
+   "versions": [
+    "https://secret.ethanl.ee/",
+    "https://secrethitler.io"
+   ]
+  },
+  {
+   "name": "Splendor",
+   "bgg": 148228,
+   "versions": [
+    "https://gemerchant.org/"
+   ]
+  },
+  {
+   "name": "Scrabble",
+   "bgg": 320,
+   "versions": [
+    "https://playscrabble.com/",
+    "https://www.isc.ro/"
+   ]
+  },
+  {
+   "name": "Taboo",
+   "bgg": 1111,
+   "versions": [
+    "https://tabooparty.online/"
+   ]
+  },
+  {
+   "name": "Scattergories",
+   "versions": [
+    "https://scattergoriesonline.net/",
+    "https://stopots.com/en/"
    ]
   }
  ]
