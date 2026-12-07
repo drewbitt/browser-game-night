@@ -31,7 +31,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 <summary>Dots and Boxes · 2 versions</summary>
 
 - [Dots and Boxes (rooms)](https://www.dotboxes.com/) · 2–6 players · room link/code · no signup · Private rooms with a join code. Choose the grid size
-- [Dots and Boxes](https://www.dotsandboxes.online/) · 2 players · room link/code · no signup · Create a room or play a live visitor
+- [Dots and Boxes](https://www.dotsandboxes.online/) · 2 players · room link/code · **link check inconclusive** · Game page opened in browser on 2026-12-02 · no signup · Create a room or play a live visitor
 
 </details>
 
@@ -141,7 +141,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 
 - [247 Checkers](https://247checkers.com/) · 2 players · room link/code · no signup · Play a friend with a private code or share one device. Also has computer opponents and public matchmaking
 - [CheckersClub](https://checkersclub.com/lobby) · 2 players · lobby · no signup · American, Spanish, Brazilian and international. Casual invite links, bots and puzzles. Account for rated play
-- [lidraughts](https://lidraughts.org/) · 2 players · lobby · needs an account · Draughts and checkers variants; free, open source
+- [lidraughts](https://lidraughts.org/) · 2 players · lobby · **link check inconclusive** · needs an account · Draughts and checkers variants; free, open source
 - [Flying Kings Draughts](https://flyingking.vercel.app/) · 2 players · room link/code · needs an account · 8×8, 12×12 and 16×16 draughts with flying kings
 
 </details>
@@ -334,7 +334,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | inspired | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Dicey Deal](https://diceydeal.com/) | 2–8 | room link/code | inspired | no signup · Property trading with custom deals and optional bots. Private rooms |
 | [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official client; base set free, expansions by subscription · paid tier |
-| [Dots and Boxes](https://www.dotsandboxes.online/) | 2 | room link/code | classic rules | no signup · Create a room or play a live visitor |
+| [Dots and Boxes](https://www.dotsandboxes.online/) | 2 | room link/code | classic rules | **link check inconclusive** · Game page opened in browser on 2026-12-02 · no signup · Create a room or play a live visitor |
 | [Dots and Boxes (rooms)](https://www.dotboxes.com/) | 2–6 | room link/code | classic rules | no signup · Private rooms with a join code. Choose the grid size |
 | [Fate of the Fellowship (fan)](https://scottenoc.github.io/Fate-of-the-fellowship/) | 2–7 | one device | adaptation | no signup · Unofficial; campaign modifiers, Firebase room codes |
 | [Flip 7 (Board Game Arena)](https://boardgamearena.com/gamepanel?game=flipseven) | 3–12 | lobby | official | needs an account · Free to host on BGA. Supports larger groups at one table |
@@ -361,7 +361,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Laser Chess](https://gamesnight.me/games/laser-chess) | 2 | room link/code | inspired | needs an account · Khet-style laser duel; casual or ranked, share a link |
 | [Liar's Dice Project](https://liarsdiceproject.com/) | varies | room link/code | classic rules | no signup · Guest seat, create or join a room |
 | [Lichess](https://lichess.org/) | 2 | lobby | classic rules | needs an account · Chess; ad-free and open source, no paywalls |
-| [lidraughts](https://lidraughts.org/) | 2 | lobby | classic rules | needs an account · Draughts and checkers variants; free, open source |
+| [lidraughts](https://lidraughts.org/) | 2 | lobby | classic rules | **link check inconclusive** · needs an account · Draughts and checkers variants; free, open source |
 | [ligungi](https://ligungi.org) | 2 | lobby | adaptation | needs an account · Browser adaptation of Gungi's 2022 rules. Friend games, puzzles and rated play |
 | [Lost Atlas Live](https://play.lostatlas.live/) | 2+ | room link/code | adaptation | no signup · Railways of the Lost Atlas; live or a turn a day, hot-seat too |
 | [Mahjong4Friends](https://mahjong4friends.com/) | 4 | room link/code | classic rules | no signup · American (NMJL) or Chinese mahjong; rooms or bots |
@@ -378,7 +378,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Qwixx Online](https://qwixx.online/) | 2–5 | one device | adaptation | no signup · Roll-and-write sheets on one device; unaffiliated build |
 | [Richup](https://richup.io/) | 2–8 | room link/code | adaptation | no signup · Monopoly with trading |
 | [Set with Friends](https://setwithfriends.com/) | 2+ | room link/code | adaptation | no signup · Real-time Set; join any open room |
-| [Sheriff of Nottingham](https://sheriff-of-nottingham.eastasia.cloudapp.azure.com/) | 3–6 | room link/code | adaptation | no signup · Unofficial; bluffing and bribery, room code, Royal Goods and Black Market modules |
+| [Sheriff of Nottingham](https://sheriff-of-nottingham.eastasia.cloudapp.azure.com/) | 3–6 | room link/code | adaptation | **link check inconclusive** · no signup · Unofficial; bluffing and bribery, room code, Royal Goods and Black Market modules |
 | [SKYJO](https://skyjo-game.vercel.app/) | 2–4 | one device | adaptation | no signup · Local 2–4, or online 2 via a copy-paste code |
 | [Swords and Ravens](https://swordsandravens.net/) | 3–6 | async | adaptation | needs an account · A Game of Thrones BG, 2nd ed plus all three expansions |
 | [Table Mahjong](https://tablemahjong.com/online-mahjong/) | 2–4 | room link/code | classic rules | no signup · Hong Kong mahjong on a four-seat table. Private link or four-letter code. AI fills empty seats |
@@ -592,7 +592,7 @@ Selected titles from the [award jury](https://www.spiel-des-jahres.de/en/bestof2
 
 ## Reading the tables
 
-Link check 2026-12-06 · 34 HTTP 200 · 3 inconclusive · 1 flagged unavailable · 229 older or unchecked.
+Link check 2026-12-07 · 260 HTTP 200 · 6 inconclusive · 1 flagged unavailable.
 
 The weekly probe checks web responses. Dated browser notes describe what opened during manual review. The [archive](data/games.json) records excluded links and their latest probe results.
 
