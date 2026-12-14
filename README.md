@@ -31,7 +31,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 <summary>Dots and Boxes · 2 versions</summary>
 
 - [Dots and Boxes (rooms)](https://www.dotboxes.com/) · 2–6 players · room link/code · no signup · Private rooms with a join code. Choose the grid size
-- [Dots and Boxes](https://www.dotsandboxes.online/) · 2 players · room link/code · **link check inconclusive** · Game page opened in browser on 2026-12-02 · no signup · Create a room or play a live visitor
+- [Dots and Boxes](https://www.dotsandboxes.online/) · 2 players · room link/code · no signup · Create a room or play a live visitor
 
 </details>
 
@@ -141,7 +141,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 
 - [247 Checkers](https://247checkers.com/) · 2 players · room link/code · no signup · Play a friend with a private code or share one device. Also has computer opponents and public matchmaking
 - [CheckersClub](https://checkersclub.com/lobby) · 2 players · lobby · no signup · American, Spanish, Brazilian and international. Casual invite links, bots and puzzles. Account for rated play
-- [lidraughts](https://lidraughts.org/) · 2 players · lobby · **link check inconclusive** · needs an account · Draughts and checkers variants; free, open source
+- [lidraughts](https://lidraughts.org/) · 2 players · lobby · needs an account · Draughts and checkers variants; free, open source
 - [Flying Kings Draughts](https://flyingking.vercel.app/) · 2 players · room link/code · needs an account · 8×8, 12×12 and 16×16 draughts with flying kings
 
 </details>
@@ -159,7 +159,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 
 - [Cards Against Formality](https://www.cardsagainstformality.io/) · 3–10 players · room link/code · needs an account · Unofficial CAH; 3–10 players, room link, 23 languages
 - [Massive Decks](https://md.rereadgames.com/) · 3+ players · room link/code · no signup · Cards Against Humanity with your own imported decks
-- [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) · 3+ players · room link/code · no signup · Cards Against Humanity clone; the long-running one
+- [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) · 3+ players · room link/code · **link check inconclusive** · no signup · Cards Against Humanity clone; the long-running one
 
 [BoardGameGeek entry](https://boardgamegeek.com/boardgame/50381)
 
@@ -297,7 +297,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Most Likely To](https://mostlikelyto.app) | 2+ | one device | classic rules | no signup · Swipe prompts on one device; same content as the app |
 | [Multiplayer Quiz](https://multiplayer-quiz.com/) | varies | room link/code | browser original | no signup · Host-run quiz, join on phone |
 | [NumWit](https://numwit.prajvex.com/) | 3–8 | room link/code | inspired | no signup · Pick the number closest to 80% of the group's average. Private rooms, public play and bots |
-| [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) | 3+ | room link/code | adaptation | no signup · Cards Against Humanity clone; the long-running one |
+| [Pretend You're Xyzzy](https://pyx-1.pretendyoure.xyz/) | 3+ | room link/code | adaptation | **link check inconclusive** · no signup · Cards Against Humanity clone; the long-running one |
 | [Quack Stanley](https://quackstanley.net/) | 3+ | room link/code | inspired | no signup · Snake Oil-style pitch game; phones in the room, 3+ players |
 | [Quiz & Bluff](https://quizandbluff.com/en/) | 3–10 | room link/code | adaptation | no signup · Balderdash by another name; starts at 3 seats, bots fill |
 | [Scam With Your Friends](https://scam.gamefun.world/) | 2–4 | room link/code | adaptation | no signup · Web recreation of the co-op call-centre game. Voice chat for up to four |
@@ -334,7 +334,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Conquer Club](https://www.conquerclub.com/) | varies | async | inspired | needs an account · Risk; hundreds of maps, turn-by-turn or real-time |
 | [Dicey Deal](https://diceydeal.com/) | 2–8 | room link/code | inspired | no signup · Property trading with custom deals and optional bots. Private rooms |
 | [Dominion Online](https://dominion.games/) | 2–4 | lobby | official | needs an account · Official client; base set free, expansions by subscription · paid tier |
-| [Dots and Boxes](https://www.dotsandboxes.online/) | 2 | room link/code | classic rules | **link check inconclusive** · Game page opened in browser on 2026-12-02 · no signup · Create a room or play a live visitor |
+| [Dots and Boxes](https://www.dotsandboxes.online/) | 2 | room link/code | classic rules | no signup · Create a room or play a live visitor |
 | [Dots and Boxes (rooms)](https://www.dotboxes.com/) | 2–6 | room link/code | classic rules | no signup · Private rooms with a join code. Choose the grid size |
 | [Fate of the Fellowship (fan)](https://scottenoc.github.io/Fate-of-the-fellowship/) | 2–7 | one device | adaptation | no signup · Unofficial; campaign modifiers, Firebase room codes |
 | [Flip 7 (Board Game Arena)](https://boardgamearena.com/gamepanel?game=flipseven) | 3–12 | lobby | official | needs an account · Free to host on BGA. Supports larger groups at one table |
@@ -361,7 +361,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Laser Chess](https://gamesnight.me/games/laser-chess) | 2 | room link/code | inspired | needs an account · Khet-style laser duel; casual or ranked, share a link |
 | [Liar's Dice Project](https://liarsdiceproject.com/) | varies | room link/code | classic rules | no signup · Guest seat, create or join a room |
 | [Lichess](https://lichess.org/) | 2 | lobby | classic rules | needs an account · Chess; ad-free and open source, no paywalls |
-| [lidraughts](https://lidraughts.org/) | 2 | lobby | classic rules | **link check inconclusive** · needs an account · Draughts and checkers variants; free, open source |
+| [lidraughts](https://lidraughts.org/) | 2 | lobby | classic rules | needs an account · Draughts and checkers variants; free, open source |
 | [ligungi](https://ligungi.org) | 2 | lobby | adaptation | needs an account · Browser adaptation of Gungi's 2022 rules. Friend games, puzzles and rated play |
 | [Lost Atlas Live](https://play.lostatlas.live/) | 2+ | room link/code | adaptation | no signup · Railways of the Lost Atlas; live or a turn a day, hot-seat too |
 | [Mahjong4Friends](https://mahjong4friends.com/) | 4 | room link/code | classic rules | no signup · American (NMJL) or Chinese mahjong; rooms or bots |
@@ -592,7 +592,7 @@ Selected titles from the [award jury](https://www.spiel-des-jahres.de/en/bestof2
 
 ## Reading the tables
 
-Link check 2026-12-07 · 260 HTTP 200 · 6 inconclusive · 1 flagged unavailable.
+Link check 2026-12-14 · 261 HTTP 200 · 5 inconclusive · 1 flagged unavailable.
 
 The weekly probe checks web responses. Dated browser notes describe what opened during manual review. The [archive](data/games.json) records excluded links and their latest probe results.
 
