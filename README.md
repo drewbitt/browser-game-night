@@ -676,7 +676,9 @@ Phone and tablet apps for in-person nights; the browser list above is the primar
 | [Jackbox Party Essentials](https://www.netflix.com/games/82089527) | 2–8 | TV or browser | Netflix plan | Fibbage 4, Drawful 2, Quiplash 3; phones as controllers |
 | [Keep Talking and Nobody Explodes](https://keeptalkinggame.com/) | 2+ | iOS + Android | $9.99 | Asymmetric bomb-defusal co-op: one player holds the screen, everyone else reads the manual |
 | [One Night Ultimate Werewolf](https://play.google.com/store/apps/details?id=com.mobieos.karan.Wolf_Android14_11_13) | 3–10 | iOS + Android | Free | Official narrator app: deals roles, calls the night and runs the vote; no moderator |
+| [Out of the Loop](https://apps.apple.com/us/app/out-of-the-loop/id1299191826) | 3–9 | iOS + Android | Free, extra packs $1.99 | One phone social deduction: everyone knows the secret word except one; ask questions and vote |
 | [Spaceteam](https://sleepingbeastgames.com/projects/spaceteam/) | 2–4 | iOS + Android | Free | Shout commands at each other over the same Wi-Fi; 2–4 players |
+| [Taboo](https://apps.apple.com/us/app/taboo/id1563932741) | 4+ | iOS + Android | $1.99 on iOS; free with IAP on Google Play | Official Marmalade app: two-team word guessing with timer, buzzers and video chat; customisable rounds |
 | [Wavelength](https://www.wavelength.zone/) | 2–10+ | iOS + Android | Free, packs $0.99–4.99 | Publisher's own app; over 610 spectrum cards, 390 app-only, no ads |
 
 ## Reading the tables

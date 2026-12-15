@@ -6276,6 +6276,28 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15"
+  },
+  {
+   "name": "Out of the Loop",
+   "url": "https://apps.apple.com/us/app/out-of-the-loop/id1299191826",
+   "players": "3–9",
+   "platform": "iOS + Android",
+   "price": "Free, extra packs $1.99",
+   "notes": "One phone social deduction: everyone knows the secret word except one; ask questions and vote",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "Taboo",
+   "url": "https://apps.apple.com/us/app/taboo/id1563932741",
+   "players": "4+",
+   "platform": "iOS + Android",
+   "price": "$1.99 on iOS; free with IAP on Google Play",
+   "notes": "Official Marmalade app: two-team word guessing with timer, buzzers and video chat; customisable rounds",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
   }
  ],
  "sdj2026": [
