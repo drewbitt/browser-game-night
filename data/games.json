@@ -92,7 +92,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Multiplayer Boggle-style word grid with daily challenge and rating; form words from connected letters",
+   "notes": "Multiplayer Boggle-style word grid with friend games, daily challenge and rating; form words from connected letters",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15",
@@ -343,7 +343,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "classic",
-   "notes": "Live Werewolf community with turbo, long-form and strategy games; guides and replays",
+   "notes": "Live Werewolf community with turbo, long-form and strategy games; private sessions, guides and replays",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15",
@@ -1686,7 +1686,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "adaptation",
-   "notes": "Azul; create a game or join the open-games list",
+   "notes": "Azul with friends or bots, quick-play matchmaking, ELO and rematches",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-12-15",
@@ -1700,7 +1700,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "classic",
-   "notes": "Chess; ad-free and open source, no paywalls",
+   "notes": "Chess and variants with friend challenges, open lobbies, bots and analysis; open source, ad-free",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-12-15",
@@ -3617,7 +3617,7 @@
    "mode": "lobby",
    "cost": "free",
    "provenance": "classic",
-   "notes": "Traditional Filipino three-in-a-row; ranked matchmaking",
+   "notes": "Filipino three-in-a-row; play a friend by invite code, the computer, or ranked online",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15",
@@ -5328,6 +5328,104 @@
    "status": "ok",
    "last_checked": "2026-12-15",
    "notes": "50 couch party games with phones, keyboards or controllers; four-letter room code; host may need beta pass"
+  },
+  {
+   "name": "Poker Now",
+   "url": "https://www.pokernow.com/",
+   "category": "board",
+   "players": "2–10",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "classic",
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15",
+   "notes": "Private poker home games for 2–10 with video and voice chat; link invites, clubs, tournaments and quick games"
+  },
+  {
+   "name": "Chess.com",
+   "url": "https://www.chess.com/",
+   "category": "board",
+   "players": "2",
+   "mode": "lobby",
+   "cost": "free+paid",
+   "provenance": "classic",
+   "login": true,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15",
+   "notes": "Chess with 300M+ players; live games, bots, puzzles and variants; account for online play"
+  },
+  {
+   "name": "PuzzleSpree",
+   "url": "https://puzzlespree.com/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "site_kind": "house",
+   "genres": [
+    "word"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15",
+   "notes": "Word game suite: Tangle, Spokes, Turf, Rack, Hunch and Valet; solo or With Friends rooms, groups and codes"
+  },
+  {
+   "name": "WordClash",
+   "url": "https://wordclash.app/",
+   "category": "word",
+   "players": "2",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15",
+   "notes": "Real-time 1v1 word battle on a shared board; friend challenge links, pass-and-play or bot"
+  },
+  {
+   "name": "Lets1UP",
+   "url": "https://lets1up.com/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "screen",
+   "cost": "free+paid",
+   "provenance": "original",
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "deduction",
+    "party"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15",
+   "notes": "TV party kits: Big Brain, Wild Guesses, Werewolf, Grand Slam, Agents of Mischief; Host Pass adds phone buzzers"
+  },
+  {
+   "name": "Deck to Go",
+   "url": "https://play.deck-to-go.com/",
+   "category": "platform",
+   "players": "1–12",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "classic",
+   "site_kind": "catalog",
+   "genres": [
+    "board"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15",
+   "notes": "Seven card games: High Card Duel, Guesstimate, Euchre, Nertz, Solitaire, Cribbage, Last Ship Flying; code, bots"
   }
  ],
  "dead": [
@@ -6223,6 +6321,14 @@
     "https://checkersclub.com/lobby",
     "https://lidraughts.org/",
     "https://flyingking.vercel.app/"
+   ]
+  },
+  {
+   "name": "Chess",
+   "bgg": 171,
+   "versions": [
+    "https://lichess.org/",
+    "https://www.chess.com/"
    ]
   },
   {
