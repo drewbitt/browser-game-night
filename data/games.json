@@ -110,7 +110,7 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15",
-   "login": true
+   "login": false
   },
   {
    "name": "Fishbowl / Salad Bowl",
@@ -146,7 +146,7 @@
   {
    "name": "Taboo (word generator)",
    "url": "https://playtaboo.com/",
-   "category": "word",
+   "category": "platform",
    "players": "2+",
    "mode": "one-screen",
    "cost": "free",
@@ -161,7 +161,7 @@
   {
    "name": "Charades (generator)",
    "url": "https://charades.app/",
-   "category": "word",
+   "category": "platform",
    "players": "2+",
    "mode": "one-screen",
    "cost": "free",
@@ -176,7 +176,7 @@
   {
    "name": "5 Second Rule",
    "url": "https://5second.app/",
-   "category": "word",
+   "category": "platform",
    "players": "2+",
    "mode": "one-screen",
    "cost": "free",
@@ -417,7 +417,7 @@
   {
    "name": "Decrypto (screen-share)",
    "url": "https://whoawhoa.github.io/decrypto/",
-   "category": "deduction",
+   "category": "platform",
    "players": "3–8",
    "mode": "one-screen",
    "cost": "free",
@@ -531,12 +531,12 @@
   {
    "name": "GamingCouch",
    "url": "https://gamingcouch.com/",
-   "category": "party",
-   "players": "2–8",
+   "category": "platform",
+   "players": "1–8",
    "mode": "screen",
    "cost": "free",
    "provenance": "original",
-   "notes": "Arcade party games with a shared screen and phone controllers. Remote groups can screen-share",
+   "notes": "18 arcade party mini-games with shared screen and phone controllers; 1–8 players, remote screen-share",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15",
@@ -689,7 +689,7 @@
   {
    "name": "Deck of Cards",
    "url": "https://deck.of.cards/",
-   "category": "board",
+   "category": "platform",
    "players": "2+",
    "mode": "room",
    "cost": "free",
@@ -704,7 +704,7 @@
   {
    "name": "PlayingCards.io",
    "url": "https://playingcards.io/",
-   "category": "board",
+   "category": "platform",
    "players": "2–20",
    "mode": "room",
    "cost": "free+paid",
@@ -719,7 +719,7 @@
   {
    "name": "Trickster Cards",
    "url": "https://www.trickstercards.com/",
-   "category": "board",
+   "category": "platform",
    "players": "2–8",
    "mode": "room",
    "cost": "free",
@@ -997,12 +997,12 @@
   {
    "name": "Game Night",
    "url": "https://gamenight.zone/",
-   "category": "party",
+   "category": "platform",
    "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Chess, card games and board classics. Share a private link or room code",
+   "notes": "32 board and card games: UNO, Dominoes, Checkers, Battleship, Azul, Yahtzee, Connect 4; room code or AI",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15",
@@ -1043,17 +1043,17 @@
   {
    "name": "PLAYROOM",
    "url": "https://playroom-game.com/en",
-   "category": "party",
-   "players": "2–8",
+   "category": "platform",
+   "players": "1–8",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Japanese arcade puzzle races; 9 games in English",
+   "notes": "Nine English games: arcade puzzle races, two-player duels and co-op; 4-letter code, no account",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15",
    "site_kind": "house",
-   "login": true,
+   "login": false,
    "genres": [
     "board",
     "party"
@@ -1083,12 +1083,12 @@
   {
    "name": "LanPlay",
    "url": "https://lanplays.com/",
-   "category": "party",
-   "players": "2–8",
+   "category": "platform",
+   "players": "1–8",
    "mode": "screen",
    "cost": "free",
    "provenance": "original",
-   "notes": "14 mini-games, TV plus phones as controllers; room code",
+   "notes": "14 mini-games with the TV as arena and phones as controllers; 4–6 character room code, no accounts",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15",
@@ -1195,30 +1195,12 @@
   {
    "name": "Play Lounge",
    "url": "https://playlounge.live/",
-   "category": "board",
-   "players": "2+",
+   "category": "platform",
+   "players": "2",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
    "notes": "Seven two-player games: Tic-Tac-Toe, Connect Four, Gomoku, RPS, Checkers, Mancala, Dominoes",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-12-15",
-   "site_kind": "catalog",
-   "login": true,
-   "genres": [
-    "board"
-   ]
-  },
-  {
-   "name": "Simple Card Games",
-   "url": "https://www.simplecardgames.com/",
-   "category": "board",
-   "players": "2–4",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "original",
-   "notes": "33 card games including Solitaire, Spades, Hearts, Euchre, Cribbage and Mahjong",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15",
@@ -1231,7 +1213,7 @@
   {
    "name": "FunClubGroup",
    "url": "https://funclubgroup.com/",
-   "category": "party",
+   "category": "platform",
    "players": "2–200",
    "mode": "screen",
    "cost": "free",
@@ -1377,12 +1359,12 @@
   {
    "name": "Casual Arena",
    "url": "https://www.casualarena.com/",
-   "category": "board",
+   "category": "platform",
    "players": "2+",
-   "mode": "room",
+   "mode": "lobby",
    "cost": "free",
    "provenance": "original",
-   "notes": "Pool, dominoes, parcheesi, checkers and card games across browser and apps",
+   "notes": "Pool, dominoes, parcheesi, checkers and card games; public matches across browser and apps",
    "login": true,
    "http": 200,
    "status": "ok",
@@ -1395,12 +1377,12 @@
   {
    "name": "Playboard",
    "url": "https://playboard.gg/en",
-   "category": "board",
-   "players": "2–4",
+   "category": "platform",
+   "players": "varies",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Classic games with per-title seat counts and private invite links. Chess, checkers and backgammon",
+   "notes": "42 classic games with private playrooms by link or code; chess, checkers, backgammon, Battleship",
    "login": false,
    "http": 200,
    "status": "ok",
@@ -1444,13 +1426,13 @@
   {
    "name": "Herd Games",
    "url": "https://herdgamesonline.com/",
-   "category": "party",
+   "category": "platform",
    "players": "2–20",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Answer on your phone and match the herd; up to 20 players free, no signup",
-   "login": true,
+   "notes": "Match the Herd, Say Anything, Guesstimate, Clover Clues and Draw and Guess; room codes, up to 20 players",
+   "login": false,
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15",
@@ -1465,12 +1447,12 @@
   {
    "name": "GameSocial",
    "url": "https://gamesocial.io/",
-   "category": "party",
-   "players": "2–8",
+   "category": "platform",
+   "players": "2–100",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Scan a code and play drawing, bluffing, trivia and arcade games for 2–100",
+   "notes": "32 party games for up to 100 plus Duo classics for two; host signs in, players join by QR or room code",
    "login": true,
    "http": 200,
    "status": "ok",
@@ -1487,7 +1469,7 @@
   {
    "name": "BS.FYI",
    "url": "https://bs.fyi/",
-   "category": "board",
+   "category": "platform",
    "players": "2–8",
    "mode": "room",
    "cost": "free",
@@ -1509,7 +1491,7 @@
   {
    "name": "BuddyBoardGames",
    "url": "https://buddyboardgames.com/",
-   "category": "board",
+   "category": "platform",
    "players": "2–8",
    "mode": "room",
    "cost": "free",
@@ -1528,7 +1510,7 @@
   {
    "name": "PaperGames.io",
    "url": "https://papergames.io/en/",
-   "category": "board",
+   "category": "platform",
    "players": "2+",
    "mode": "room",
    "cost": "free",
@@ -1546,7 +1528,7 @@
   {
    "name": "Bloob.io",
    "url": "https://bloob.io/",
-   "category": "board",
+   "category": "platform",
    "players": "2+",
    "mode": "room",
    "cost": "free",
@@ -1623,12 +1605,12 @@
   {
    "name": "Out of Context",
    "url": "https://outofcontext.party/",
-   "category": "party",
+   "category": "platform",
    "players": "2+",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "Jackbox- and Telestrations-style mini-game suite",
+   "notes": "Jackbox- and Telestrations-style party mini-games for 2+ players; free, room codes",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-12-15",
@@ -1946,7 +1928,7 @@
   {
    "name": "DragnCards",
    "url": "https://dragncards.com/",
-   "category": "board",
+   "category": "platform",
    "players": "varies",
    "mode": "room",
    "cost": "free",
@@ -2124,7 +2106,7 @@
   {
    "name": "LetsDrawIt",
    "url": "https://letsdraw.it/",
-   "category": "drawing",
+   "category": "platform",
    "players": "varies",
    "mode": "room",
    "cost": "free",
@@ -2203,7 +2185,7 @@
   {
    "name": "PlayStrategy",
    "url": "https://playstrategy.org/",
-   "category": "board",
+   "category": "platform",
    "players": "2",
    "mode": "lobby",
    "cost": "free",
@@ -2221,7 +2203,7 @@
   {
    "name": "Rally the Troops",
    "url": "https://rally-the-troops.com/",
-   "category": "board",
+   "category": "platform",
    "players": "varies",
    "mode": "async",
    "cost": "free",
@@ -2239,7 +2221,7 @@
   {
    "name": "Online Board Gamers",
    "url": "https://www.onlineboardgamers.com/",
-   "category": "board",
+   "category": "platform",
    "players": "2–6",
    "mode": "async",
    "cost": "free",
@@ -2406,17 +2388,17 @@
   {
    "name": "Beanbag",
    "url": "https://beanbag.joinity.site/",
-   "category": "party",
+   "category": "platform",
    "players": "2–12",
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "11 games incl. Greed Island, Fakeypedia, Hive Mind; 4-letter code",
+   "notes": "11 games incl. Greed Island, Fakeypedia, Hive Mind, Drawn Together; 4-letter room code, no account",
    "status": "ok",
    "http": 200,
    "last_checked": "2026-12-15",
    "site_kind": "house",
-   "login": true,
+   "login": false,
    "genres": [
     "word",
     "drawing",
@@ -2602,7 +2584,7 @@
     "party",
     "board"
    ],
-   "login": true
+   "login": false
   },
   {
    "name": "Asobi Lounge",
@@ -2905,7 +2887,7 @@
   {
    "name": "Quiz Toolkit",
    "url": "https://quiztoolkit.com",
-   "category": "party",
+   "category": "platform",
    "players": "2+",
    "mode": "screen",
    "cost": "free",
@@ -3086,7 +3068,7 @@
   {
    "name": "PsyCat Games",
    "url": "https://www.psycatgames.com/",
-   "category": "party",
+   "category": "platform",
    "players": "2+",
    "mode": "one-screen",
    "cost": "free",
@@ -3477,7 +3459,7 @@
   {
    "name": "Tabletop Games (pass & play)",
    "url": "https://tabletop-games.vercel.app",
-   "category": "board",
+   "category": "platform",
    "players": "2",
    "mode": "one-screen",
    "cost": "free",
@@ -3984,7 +3966,7 @@
   {
    "name": "Drawblins",
    "url": "https://drawblins.com/",
-   "category": "party",
+   "category": "platform",
    "genres": [
     "drawing",
     "word"
@@ -3994,7 +3976,7 @@
    "mode": "room",
    "cost": "free",
    "provenance": "original",
-   "notes": "20 games, rooms to 500, one leaderboard; event mode lets 30 play while the room watches",
+   "notes": "20 party games incl. Draw & Guess, Fake Artist, Telephone Draw, Bluff Trivia and Word Bomb; rooms to 500",
    "login": false,
    "http": 200,
    "status": "ok",
@@ -4245,7 +4227,7 @@
   {
    "name": "Drawize",
    "url": "https://www.drawize.com/",
-   "category": "drawing",
+   "category": "platform",
    "players": "2–100",
    "mode": "room",
    "cost": "free",
@@ -4307,7 +4289,7 @@
   {
    "name": "Fake Artist Rooms",
    "url": "https://impostergames.org/fake-artist",
-   "category": "drawing",
+   "category": "platform",
    "players": "3–8",
    "mode": "room",
    "cost": "free",
@@ -4349,7 +4331,7 @@
   {
    "name": "Play Werewolf",
    "url": "https://play-werewolf.app/",
-   "category": "deduction",
+   "category": "platform",
    "players": "varies",
    "mode": "room",
    "cost": "free",
@@ -5306,6 +5288,46 @@
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15"
+  },
+  {
+   "name": "DD Games",
+   "url": "https://games.duodev.in/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "site_kind": "mixed",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party",
+    "board"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15",
+   "notes": "61 free games: Ludo, Chess, Uno, Carrom, Tambola, Word Duel, Quick Draw; rooms, chat, quick play, pass one phone"
+  },
+  {
+   "name": "Happy Light Arcade",
+   "url": "https://arcade.happylight.io/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "screen",
+   "cost": "free",
+   "provenance": "original",
+   "site_kind": "house",
+   "genres": [
+    "party"
+   ],
+   "login": false,
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15",
+   "notes": "50 couch party games with phones, keyboards or controllers; four-letter room code; host may need beta pass"
   }
  ],
  "dead": [
@@ -5420,17 +5442,6 @@
    }
   },
   {
-   "url": "http://play.boardgamecore.net",
-   "why": "domain gone",
-   "use": "Food Chain Magnate: no free implementation",
-   "status": "dead",
-   "probe": {
-    "status": "dead",
-    "http": 0,
-    "last_checked": "2026-12-14"
-   }
-  },
-  {
    "url": "https://playagricola.com/",
    "why": "connection refused",
    "use": "none",
@@ -5471,17 +5482,6 @@
    "probe": {
     "status": "dead",
     "http": 0,
-    "last_checked": "2026-12-14"
-   }
-  },
-  {
-   "url": "http://www.boiteajeux.net/",
-   "why": "HIJACKED — now casino affiliate spam",
-   "use": "yucata.de",
-   "status": "hijack",
-   "probe": {
-    "status": "hijack",
-    "http": 200,
     "last_checked": "2026-12-14"
    }
   },
