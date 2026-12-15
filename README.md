@@ -2,7 +2,7 @@
 
 [![link probe](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml/badge.svg)](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml) [![CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)
 
-313 browser listings for game night in the room or on a call.
+310 browser listings for game night in the room or on a call.
 
 [Play tonight](#play-tonight) · [Find a title](#find-a-title) · [Browse games](#browse-games) · [Multi-game sites](#multi-game-sites) · [Virtual tables and tools](#virtual-tables-and-tools)
 
@@ -232,8 +232,6 @@ Open a title to compare browser versions. Player counts and setup are per versio
 
 ### Drawing
 
-**Also play** · [Cash & Run](https://fexaqaq.github.io/cash-and-run/)
-
 <details>
 <summary>Browse 45 multi-game sites</summary>
 
@@ -259,7 +257,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 
 ### Deduction
 
-**Also play** · [Cash & Run](https://fexaqaq.github.io/cash-and-run/) · [Chameleon (Find the Fox)](https://find-the-fox.com/) · [Imposketch](https://imposketch.io/) · [Imposter](https://imposter.app/online/) · [Quiz & Bluff](https://quizandbluff.com/en/)
+**Also play** · [Chameleon (Find the Fox)](https://find-the-fox.com/) · [Imposketch](https://imposketch.io/) · [Imposter](https://imposter.app/online/) · [Quiz & Bluff](https://quizandbluff.com/en/)
 
 <details>
 <summary>Browse 46 multi-game sites</summary>
@@ -303,8 +301,6 @@ Open a title to compare browser versions. Player counts and setup are per versio
 |---|---|---|---|---|
 | [Big Brain](https://lets1up.com/big-brain/) | 4+ | screen + phones | browser original | no signup · TV trivia game show: host from a laptop, three teams buzz in on phones; Host Pass adds phone remote · paid tier |
 | [Cards Against Formality](https://www.cardsagainstformality.io/) | 3–10 | room link/code | adaptation | needs an account · Unofficial CAH; 3–10 players, room link, 23 languages |
-| [Case File](https://case-file-flame.vercel.app/) | 4–12 | screen + phones | browser original | no signup · Russian-language party room: Quiplash, Who Did It?, Fibbage and one more; four mini-games, shared score |
-| [Cash & Run](https://fexaqaq.github.io/cash-and-run/) | 4–10 | room link/code | browser original | no signup · Traditional-Chinese party game: draw collateral, write a straight-faced story, spot the debt dodger; P2P rooms |
 | [Dubbltake](https://dubbltake.io/) | 2+ | room link/code | browser original | no signup · Dub over movie scenes: split roles, record lines, watch the reveal, vote for best; P2P room codes |
 | [DUPE](https://play-dupe.vercel.app) | 2+ | room link/code | browser original | no signup · Online multiplayer bluffing; guest rooms |
 | [Flub](https://flub.party) | 2–8 | room link/code | browser original | no signup · Race to name a topic on a shared suit; portrait phone game |
@@ -420,7 +416,6 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [Tak](https://playtak.com) | 2 | lobby | adaptation | no signup · Guest play, lobby, spectators and tournaments |
 | [Tapatan](https://playtapatan.com) | 2 | lobby | classic rules | no signup · Traditional Filipino three-in-a-row; ranked matchmaking |
 | [Tatane](https://playtatane.com) | 2 | room link/code | browser original | no signup · Card duel; invite link or bot; English, French, Spanish |
-| [Teamdoku](https://teamdoku.fun/) | 2–10 | room link/code | classic rules | no signup · Real-time multiplayer Sudoku on one shared board; 1v1 to 5v5, combos, daily challenge, 7 languages; cosmetics only |
 | [Terra Mystica](https://terra.snellman.net/) | 2–5 | async | adaptation | needs an account · Async Terra Mystica with seasonal tournaments; account |
 | [The Iron Throne (AGoT LCG)](https://theironthrone.net) | 2 | lobby | adaptation | needs an account · A Game of Thrones LCG; every house, lobby play |
 | [The Royal Game of Ur](https://goarcade.games/ur/) | 2 | room link/code | classic rules | no signup · 3D Royal Game of Ur and Long Road; private rooms, quick match, async turns or pass-and-play |
@@ -642,7 +637,7 @@ Selected titles from the [award jury](https://www.spiel-des-jahres.de/en/bestof2
 
 ## Reading the tables
 
-Link check 2026-12-15 · 307 HTTP 200 · 5 inconclusive · 1 flagged unavailable.
+Link check 2026-12-15 · 304 HTTP 200 · 5 inconclusive · 1 flagged unavailable.
 
 The weekly probe checks web responses. Dated browser notes describe what opened during manual review. The [archive](data/games.json) records excluded links and their latest probe results.
 

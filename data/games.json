@@ -4697,20 +4697,6 @@
    "last_checked": "2026-12-15"
   },
   {
-   "name": "Case File",
-   "url": "https://case-file-flame.vercel.app/",
-   "category": "party",
-   "players": "4–12",
-   "mode": "screen",
-   "cost": "free",
-   "provenance": "original",
-   "login": false,
-   "notes": "Russian-language party room: Quiplash, Who Did It?, Fibbage and one more; four mini-games, shared score",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-12-15"
-  },
-  {
    "name": "NaProdej",
    "url": "https://naprodej.jakubdolenek.xyz/",
    "category": "board",
@@ -4734,20 +4720,6 @@
    "provenance": "inspired",
    "login": false,
    "notes": "Push-your-luck card game: hit or stay, collect seven numbers, action cards; rooms, quick match and bots",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-12-15"
-  },
-  {
-   "name": "Teamdoku",
-   "url": "https://teamdoku.fun/",
-   "category": "board",
-   "players": "2–10",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "classic",
-   "login": false,
-   "notes": "Real-time multiplayer Sudoku on one shared board; 1v1 to 5v5, combos, daily challenge, 7 languages; cosmetics only",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15"
@@ -4790,24 +4762,6 @@
    "provenance": "original",
    "login": false,
    "notes": "Motor-racing property board game: buy circuits and team towns, charge rent, weather changes rents; lobby link",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-12-15"
-  },
-  {
-   "name": "Cash & Run",
-   "url": "https://fexaqaq.github.io/cash-and-run/",
-   "category": "party",
-   "players": "4–10",
-   "mode": "room",
-   "cost": "free",
-   "provenance": "original",
-   "genres": [
-    "drawing",
-    "deduction"
-   ],
-   "login": false,
-   "notes": "Traditional-Chinese party game: draw collateral, write a straight-faced story, spot the debt dodger; P2P rooms",
    "http": 200,
    "status": "ok",
    "last_checked": "2026-12-15"
