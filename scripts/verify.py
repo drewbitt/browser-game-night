@@ -165,6 +165,9 @@ def main(argv) -> int:
         checked_rows.append((key, field, rows))
         for status, n in probe_rows(rows, key=field, timeout=15, workers=workers).items():
             counts[f"{key}_{status}"] = n
+        if key == "apps":
+            for a in data["apps"]:
+                a["last_checked"] = today
     dead = data.get("dead") or []
     if "--dead" in argv:
         rez = probe_rows(dead, timeout=10, archived=True)

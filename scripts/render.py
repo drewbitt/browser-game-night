@@ -249,7 +249,7 @@ def main() -> None:
 
     apps = data.get("apps") or []
     if apps:
-        out += ["## Apps", "", "| App | Players | Platform | Price | Notes |", "|---|---|---|---|---|"]
+        out += ["## Companion apps", "", "Phone and tablet apps for in-person nights; the browser list above is the primary scope.", "", "| App | Players | Platform | Price | Notes |", "|---|---|---|---|---|"]
         for a in sorted(apps, key=lambda x: (x.get("status") != "ok", x["name"].lower())):
             name = cell(a["name"]) if a.get("status") in UNAVAILABLE else link(a["name"], a["url"])
             note = " · ".join(filter(None, (status_note(a), a["notes"])))

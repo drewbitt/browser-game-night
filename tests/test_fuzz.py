@@ -107,7 +107,7 @@ if out:
     # Game and site tables have different widths.
     rows, width = [], 0
     for line in out.splitlines():
-        if line.startswith("## Apps"):
+        if line.startswith("## Companion apps"):
             break
         if line.startswith(("| Game | Players |", "| Site | Common setup |", "| Site | Notes |")):
             width = line.count("|")

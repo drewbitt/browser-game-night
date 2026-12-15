@@ -5426,6 +5426,290 @@
    "status": "ok",
    "last_checked": "2026-12-15",
    "notes": "Seven card games: High Card Duel, Guesstimate, Euchre, Nertz, Solitaire, Cribbage, Last Ship Flying; code, bots"
+  },
+  {
+   "name": "EggVerse",
+   "url": "https://eggverse.co/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "deduction",
+    "party",
+    "board"
+   ],
+   "login": false,
+   "notes": "32 minigames for up to 8: Volleyball, Tennis, Top Down Shooter, co-op Defence, Cards & Bluffs; room code",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "GameVolt",
+   "url": "https://gamevolt.io/multiplayer-games",
+   "category": "platform",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "site_kind": "house",
+   "genres": [
+    "board",
+    "party"
+   ],
+   "login": false,
+   "notes": "Room-code or invite-link multiplayer: Gridburn light-cycle duels, Connect 4, Mini Mayhem and same-screen co-op",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "PadConsole",
+   "url": "https://padconsole.com/en",
+   "category": "platform",
+   "players": "1–16",
+   "mode": "screen",
+   "cost": "free+paid",
+   "provenance": "original",
+   "site_kind": "house",
+   "genres": [
+    "drawing",
+    "deduction",
+    "party"
+   ],
+   "login": false,
+   "notes": "27 party/co-op games with phones as controllers on a shared screen; QR join, 1–16 players, some free weekly",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "AirConsole",
+   "url": "https://www.airconsole.com/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "screen",
+   "cost": "free+paid",
+   "provenance": "original",
+   "site_kind": "catalog",
+   "genres": [
+    "party"
+   ],
+   "login": false,
+   "notes": "150+ multiplayer games with smartphones as controllers; shared screen, browser console; free tier and Hero subscription",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "JuJu",
+   "url": "https://juju.ing/en/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "site_kind": "house",
+   "genres": [
+    "word",
+    "drawing",
+    "deduction",
+    "party"
+   ],
+   "login": false,
+   "notes": "13 party games: Werewolf, Undercover, Draw & Guess, Truth or Dare, Most Likely To, Trivia, Psych, Heads Up; QR join",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "Taash",
+   "url": "https://taash.in/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "classic",
+   "site_kind": "catalog",
+   "genres": [
+    "board"
+   ],
+   "login": false,
+   "notes": "Indian card games: Dehla Pakad, Judgement, Call Break, Spades, 3-2-5 and Sweep; invite link, bots fill seats",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "Card Games Cafe",
+   "url": "https://cardgamescafe.com/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "classic",
+   "site_kind": "catalog",
+   "genres": [
+    "board"
+   ],
+   "login": false,
+   "notes": "109 classic card games with private tables: Kemps, Swoop, Big Two, Tic, Yaniv, Spoons; invite link or bots",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "Chiby",
+   "url": "https://chiby.io/",
+   "category": "platform",
+   "players": "varies",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "site_kind": "house",
+   "genres": [
+    "drawing",
+    "deduction",
+    "party"
+   ],
+   "login": false,
+   "notes": "Online party mini-games incl Guess the Image and Wordbits; instant rooms, guest play and streamer mode",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "ImposterGame.net",
+   "url": "https://impostergame.net/play",
+   "category": "deduction",
+   "players": "3–99",
+   "mode": "room",
+   "cost": "free+paid",
+   "provenance": "adaptation",
+   "login": false,
+   "notes": "Online imposter word game for 3–99 with 6-character rooms, QR invites, timers and voting; guest rooms",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "WhoDrew.io",
+   "url": "https://whodrew.io/",
+   "category": "drawing",
+   "players": "3–8",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "genres": [
+    "deduction"
+   ],
+   "login": false,
+   "notes": "Impostor drawing: everyone draws the secret word except the Forger; private rooms, voting and public games",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "Pikto.fun",
+   "url": "https://pikto.fun/en",
+   "category": "drawing",
+   "players": "2–30",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "login": false,
+   "notes": "Draw-and-guess with translated chat, AI players, custom rooms and weekly leaderboard",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "Wordzilla",
+   "url": "https://www.wordzilla.xyz/party-mode",
+   "category": "word",
+   "players": "2–10",
+   "mode": "screen",
+   "cost": "free",
+   "provenance": "original",
+   "login": true,
+   "notes": "Host needs free account; up to 10 players join from phones; Wordle Blitz/Ladder and Category Clash",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "Hot & Cold",
+   "url": "https://hotandcold.app/word-game-with-friends",
+   "category": "word",
+   "players": "2+",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "login": false,
+   "notes": "Semantic word game rooms: same secret each round or 2–4 team boards, spoiler-safe chat",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "PlayRafiki",
+   "url": "https://playrafiki.com/multiplayer-card-games-online",
+   "category": "board",
+   "players": "2–6",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "adaptation",
+   "login": false,
+   "notes": "Memory card game with Cambio, Cabo and Kaboo house rules; room code or link, bots fill seats",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "Songless Multiplayer",
+   "url": "https://songless.pro/room",
+   "category": "party",
+   "players": "2–6",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "login": false,
+   "notes": "Guess the song with friends: same clips, 4-letter room codes, 5 rounds and 6 guesses each",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "Quizio",
+   "url": "https://quizio.io/multiplayer",
+   "category": "party",
+   "players": "2–30",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "login": false,
+   "notes": "Multiplayer quiz races: up to 10 on own devices or 30 phones with a presenter; 8 languages, no signup",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "ExplorersMap",
+   "url": "https://explorersmap.net/game/multiplayer",
+   "category": "party",
+   "players": "2–4",
+   "mode": "room",
+   "cost": "free",
+   "provenance": "original",
+   "login": false,
+   "notes": "Geography race: name countries, cities or regions live on your own map; rooms for 2–4, no account",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
   }
  ],
  "dead": [
@@ -5917,59 +6201,26 @@
  ],
  "apps": [
   {
-   "name": "Wavelength",
-   "url": "https://www.wavelength.zone/",
-   "players": "2–10+",
-   "platform": "iOS + Android",
-   "price": "Free, packs $0.99–4.99",
-   "notes": "Publisher's own app; over 610 spectrum cards, 390 app-only, no ads",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
    "name": "Spaceteam",
    "url": "https://sleepingbeastgames.com/projects/spaceteam/",
    "players": "2–4",
    "platform": "iOS + Android",
    "price": "Free",
-   "notes": "Shout commands at each other, same wifi",
+   "notes": "Shout commands at each other over the same Wi-Fi; 2–4 players",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-12-15"
   },
   {
-   "name": "Psych!",
-   "url": "https://play.google.com/store/apps/details?id=com.wb.goog.ellen.psych",
-   "players": "3–8",
+   "name": "Heads Up!",
+   "url": "https://apps.apple.com/us/app/heads-up/id623592465",
+   "players": "2+",
    "platform": "iOS + Android",
-   "price": "Free",
-   "notes": "Bluffing trivia, Warner Bros",
+   "price": "$1.99 on iOS; free on Google Play, extra decks about $1.99",
+   "notes": "One phone on the forehead, team scoring; extra decks about $1.99",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
-   "name": "Evil Apples",
-   "url": "https://www.evilapples.com/",
-   "players": "3+",
-   "platform": "iOS + Android",
-   "price": "Free",
-   "notes": "Cards Against Humanity style, adult",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
-   "name": "Codenames",
-   "url": "https://www.czechgames.com/games/codenames-app/",
-   "players": "2–4",
-   "platform": "iOS + Android",
-   "price": "$4.99",
-   "notes": "Official CGE app",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-12-15"
   },
   {
    "name": "Chwazi",
@@ -5980,18 +6231,7 @@
    "notes": "Fingers on screen, picks who starts",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
-  },
-  {
-   "name": "MiniMix",
-   "url": "https://minimix.games/",
-   "players": "varies",
-   "platform": "Android",
-   "price": "Free",
-   "notes": "12 party mini games, Android only",
-   "http": 200,
-   "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-12-15"
   },
   {
    "name": "Jackbox Party Essentials",
@@ -6002,40 +6242,40 @@
    "notes": "Fibbage 4, Drawful 2, Quiplash 3; phones as controllers",
    "http": 200,
    "status": "ok",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-12-15"
   },
   {
-   "name": "Plato",
-   "url": "https://apps.apple.com/us/app/plato-fun-multiplayer-games/id1054747306",
-   "players": "varies",
-   "platform": "iOS + Android + web",
-   "price": "Free",
-   "notes": "50+ games: chess, ludo, cards, social deduction",
-   "status": "ok",
+   "name": "Wavelength",
+   "url": "https://www.wavelength.zone/",
+   "players": "2–10+",
+   "platform": "iOS + Android",
+   "price": "Free, packs $0.99–4.99",
+   "notes": "Publisher's own app; over 610 spectrum cards, 390 app-only, no ads",
    "http": 200,
-   "last_checked": "2026-12-06"
-  },
-  {
-   "name": "Charades",
-   "url": "https://apps.apple.com/us/app/charades-family-party-game/id1453837845",
-   "players": "2+",
-   "platform": "iOS",
-   "price": "Free",
-   "notes": "One phone passed around, team scoring",
    "status": "ok",
-   "http": 200,
-   "last_checked": "2026-12-06"
+   "last_checked": "2026-12-15"
   },
   {
-   "name": "Heads Up!",
-   "url": "https://apps.apple.com/us/app/heads-up/id623592465",
+   "name": "Keep Talking and Nobody Explodes",
+   "url": "https://keeptalkinggame.com/",
    "players": "2+",
    "platform": "iOS + Android",
-   "price": "$1.99 on iOS; free on Google Play, extra decks about $1.99",
-   "notes": "One phone on the forehead, team scoring",
-   "status": "ok",
+   "price": "$9.99",
+   "notes": "Asymmetric bomb-defusal co-op: one player holds the screen, everyone else reads the manual",
    "http": 200,
-   "last_checked": "2026-12-06"
+   "status": "ok",
+   "last_checked": "2026-12-15"
+  },
+  {
+   "name": "One Night Ultimate Werewolf",
+   "url": "https://play.google.com/store/apps/details?id=com.mobieos.karan.Wolf_Android14_11_13",
+   "players": "3–10",
+   "platform": "iOS + Android",
+   "price": "Free",
+   "notes": "Official narrator app: deals roles, calls the night and runs the vote; no moderator",
+   "http": 200,
+   "status": "ok",
+   "last_checked": "2026-12-15"
   }
  ],
  "sdj2026": [

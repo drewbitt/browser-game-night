@@ -86,7 +86,7 @@ browse = out1.split("## Browse games")[1].split("## Multi-game sites")[0]
 word, drawing, party = (browse.split(f"### {name}\n")[1].split("\n### ")[0]
                         for name in ("Word", "Drawing", "Party"))
 sites = out1.split("## Multi-game sites")[1].split("## Virtual tables and tools")[0]
-tables = out1.split("## Virtual tables and tools")[1].split("## Apps")[0]
+tables = out1.split("## Virtual tables and tools")[1].split("## Companion apps")[0]
 check("cross-genre games link from another genre and have one full row",
       r"**Also play** · [Pipe \| Game](https://a.example/)" in word
       and r"| [Pipe \| Game]" in party and r"| [Pipe \| Game]" not in word
@@ -105,7 +105,7 @@ check("virtual tabletop appears with tools", "[Card Table]" in tables and "[Card
 
 import re as _re
 header = next(l for l in out1.splitlines() if _re.match(r"^\d+ browser listings", l))
-body = out1.split("## Apps")[0]
+body = out1.split("## Companion apps")[0]
 rendered = len([l for l in body.splitlines() if l.startswith("| [") or l.startswith("| Pipe")])
 total = int(header.split()[0])
 check("header total matches rendered rows", total == rendered, f"{header} vs {rendered} rows")
