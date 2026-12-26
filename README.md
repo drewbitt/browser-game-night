@@ -2,7 +2,7 @@
 
 [![link probe](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml/badge.svg)](https://github.com/drewbitt/browser-game-night/actions/workflows/verify.yml) [![CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)
 
-346 browser listings for game night in the room or on a call.
+347 browser listings for game night in the room or on a call.
 
 [Play tonight](#play-tonight) · [Find a title](#find-a-title) · [Browse games](#browse-games) · [Multi-game sites](#multi-game-sites) · [Virtual tables and tools](#virtual-tables-and-tools)
 
@@ -325,6 +325,7 @@ Open a title to compare browser versions. Player counts and setup are per versio
 | [GlobeBlitz](https://globeblitz.org/) | 2–20 | room link/code | browser original | needs an account · Geography race across 199 nations: Head-2-Head, knockout, Frontline, Flag Recon; callsign sign-in, rooms 2–20 |
 | [Greed Island](https://beanbag.joinity.site/games/greedisland/) | 2–12 | room link/code | inspired | no signup · Flip 7-style original, Steal and Greed 3; Extreme adds 5 cards |
 | [Longwave](https://longwave.web.app/) | 2+ | room link/code | adaptation | no signup · Real-time Wavelength. Each player joins the room link and can use voice chat |
+| [Maako Trivia](https://maako.app/trivia/) | 2–300 | room link/code | browser original | no signup · Trivia, live or in a group chat: ready quizzes in 27 categories, or friends write questions about each other; optional TV view |
 | [Massive Decks](https://md.rereadgames.com/) | 3+ | room link/code | adaptation | no signup · Cards Against Humanity with your own imported decks |
 | [McWit Arena](https://mcwitarena.com/) | 2+ | room link/code | browser original | no signup · Live trivia: speed scoring, streaks, 4-letter room codes or QR; 1,000+ free questions plus themed packs · paid tier |
 | [Mintiendo](https://mintiendo.vercel.app) | 3–8 | room link/code | browser original | no signup · Lying game: one truth, everyone else bluffs; one phone each |
@@ -683,7 +684,7 @@ Phone and tablet apps for in-person nights; the browser list above is the primar
 
 ## Reading the tables
 
-Link check 2026-12-21 · 339 HTTP 200 · 1 redirected · 6 inconclusive.
+Link check 2026-12-21 · 339 HTTP 200 · 1 redirected · 6 inconclusive · 1 older or unchecked.
 
 The weekly probe checks web responses. Dated browser notes describe what opened during manual review. The [archive](data/games.json) records excluded links and their latest probe results.
 
